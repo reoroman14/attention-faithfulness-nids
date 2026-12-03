@@ -1,0 +1,13 @@
+# md5 of the frozen design and analysis-choice files of revision 2. Each value equals the one recorded when the
+# file was frozen (date in the comment). Check from the repository root with:
+#   grep -v '^#' results_rev2/FROZEN_MD5.txt | md5sum -c -
+# results_rev2/DECISIONS_rev2.md: frozen Task 55, 2026-11-30
+# results_rev2/AMENDMENT_1_rev2.md: frozen Task 56, 2026-12-01
+# results_rev2/AMENDMENT_2_rev2.md: frozen Task 57, 2026-12-02
+# results_rev2/cpu/final/00_ANALYSIS_CHOICES_before_results.md: frozen Task 58, 2026-12-03
+# results_rev2/cpu/final/00b_EXTENSION_CHOICES_before_results.md: frozen Task 59, 2026-12-03
+9cae6f49972a81a7c9acc9bb0ca95ebb  results_rev2/DECISIONS_rev2.md
+7825190685c1b896a24f33454ce57a2e  results_rev2/AMENDMENT_1_rev2.md
+776fba5027a7b79043aa6dcf3a0ed22f  results_rev2/AMENDMENT_2_rev2.md
+8a17348a526663526d395f1fe311ae67  results_rev2/cpu/final/00_ANALYSIS_CHOICES_before_results.md
+e3323a0be77b9011170ba186b3e086e4  results_rev2/cpu/final/00b_EXTENSION_CHOICES_before_results.md

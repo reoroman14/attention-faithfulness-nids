@@ -1,0 +1,2 @@
+year,rows_attacked,rows_scored,chunk,steps,attack_s,scoring_s,sec_per_iter_all_rows,max_reserved_gb,max_allocated_gb,shared_gb_start,shared_gb_after_attack,shared_gb_after_scoring,shared_gb_max,est_min_per_run,est_hours_9_runs,valid_rows,pass_shared,pass_reserved,pass_run_time
+2017,1494,1044,500,5,1.738966703414917,2.1380810737609863,0.28982778390248615,4.1484375,2.9400501251220703,0.07421875,0.076171875,0.076171875,0.076171875,1.0113882237010532,0.0,1494,True,True,True

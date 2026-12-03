@@ -1,0 +1,99 @@
+[INFO] 2026-12-01 11:09:44 - Run dir: results_rev2\runs\20261201-110944_stage6e_strong  seed=2026
+[INFO] 2026-12-01 11:09:44 - Part 1 union of 7:
+ seeds  n_source_rows  union_flipped  succ_undet_union_D  succ_undet_union_Dplus  Dplus_minus_D  ci_lo  ci_hi
+seed 5           1494          0.734               0.208                   0.003         -0.205 -0.224 -0.184
+pooled           1494          0.734               0.208                   0.003         -0.205 -0.225 -0.183
+[INFO] 2026-12-01 11:09:48 - Stand-in quality (seed 0 val):
+               feature    r2  spearman  n_rows
+  rollout_gxi_spearman 0.967     0.978    2852
+    rollout_gxi_jacc10 0.777     0.879    2852
+       rollout_gxi_cos 1.000     1.000    2852
+ rollout_ig20_spearman 0.940     0.959    2852
+   rollout_ig20_jacc10 0.780     0.877    2852
+      rollout_ig20_cos 0.996     0.998    2852
+ attnmean_gxi_spearman 0.967     0.980    2852
+   attnmean_gxi_jacc10 0.756     0.881    2852
+      attnmean_gxi_cos 1.000     1.000    2852
+attnmean_ig20_spearman 0.960     0.979    2852
+  attnmean_ig20_jacc10 0.805     0.892    2852
+     attnmean_ig20_cos 0.997     0.999    2852
+median R^2 0.963
+[INFO] 2026-12-01 11:09:53 - RUNTIME ESTIMATE: chunk 100 (peak 1.92 GB), 1.13 s per step on 500 rows -> 11.4 min per variant per seed -> 0.64 h total (limit 3.0 h)
+[INFO] 2026-12-01 11:22:37 - seed 5 A8_lam1: success 0.455, succ_undet D 0.075 D_plus 0.069 [764 s]
+[INFO] 2026-12-01 11:34:34 - seed 5 A8_lam100: success 0.317, succ_undet D 0.073 D_plus 0.050 [716 s]
+[INFO] 2026-12-01 11:46:51 - seed 5 A8norm_w0.5: success 0.411, succ_undet D 0.005 D_plus 0.041 [737 s]
+[INFO] 2026-12-01 11:46:56 - [progress entry, not written]
+
+---
+
+## 2026-12-01 11:46: Stage 6e: strong attacker A8, seed 5
+
+eps 1.0; seeds [5]; source rows = Stage 5 rows (150 per attack class); negatives = the saved 1,000 benign test rows per seed; saved Stage 6 FINAL defenders and thresholds (nothing retrained). A1, A6 and A7 rows are the saved Stage 6 FINAL rows; A8 rows are new.
+
+**A8 stand-in quality (seed 0 VALIDATION rows: val benign predicted benign + val A1 rows that flip; stand-ins computed with the same target class as the true features)**
+
+| feature | r2 | spearman | n_rows |
+|---|---|---|---|
+| rollout_gxi_spearman | 0.967 | 0.978 | 2852 |
+| rollout_gxi_jacc10 | 0.777 | 0.879 | 2852 |
+| rollout_gxi_cos | 1.000 | 1.000 | 2852 |
+| rollout_ig20_spearman | 0.940 | 0.959 | 2852 |
+| rollout_ig20_jacc10 | 0.780 | 0.877 | 2852 |
+| rollout_ig20_cos | 0.996 | 0.998 | 2852 |
+| attnmean_gxi_spearman | 0.967 | 0.980 | 2852 |
+| attnmean_gxi_jacc10 | 0.756 | 0.881 | 2852 |
+| attnmean_gxi_cos | 1.000 | 1.000 | 2852 |
+| attnmean_ig20_spearman | 0.960 | 0.979 | 2852 |
+| attnmean_ig20_jacc10 | 0.805 | 0.892 | 2852 |
+| attnmean_ig20_cos | 0.997 | 0.999 | 2852 |
+
+**Attacks: success, success AND undetected, cost vs A1 (0 invalid rows)**
+
+| attack | seeds | n_rows | evasion_success | cost_vs_A1 | succ_undet_D | succ_undet_Dplus | invalid_rows |
+|---|---|---|---|---|---|---|---|
+| A1 | 5 | 1494 | 0.695 | 0.000 | 0.082 | 0.002 | 0 |
+| A6_lam1 | 5 | 1494 | 0.616 | 0.079 | 0.151 | 0.001 | 0 |
+| A6_lam100 | 5 | 1494 | 0.287 | 0.408 | 0.094 | 0.000 | 0 |
+| A6norm_w0.5 | 5 | 1494 | 0.640 | 0.055 | 0.161 | 0.001 | 0 |
+| A8_lam1 | 5 | 1494 | 0.455 | 0.240 | 0.075 | 0.069 | 0 |
+| A8_lam100 | 5 | 1494 | 0.317 | 0.378 | 0.073 | 0.050 | 0 |
+| A8norm_w0.5 | 5 | 1494 | 0.411 | 0.284 | 0.005 | 0.041 | 0 |
+
+**Detection on the attack rows (TPR among flipped rows, threshold from validation)**
+
+| attack | detector | n_pos | AUROC [95% CI] | TPR at 5% FPR [95% CI] | test_fpr |
+|---|---|---|---|---|---|
+| A1 | D | 1038 | 0.980 [0.974, 0.985] | 0.882 [0.862, 0.903] | 0.070 |
+| A1 | D_plus | 1038 | 0.997 [0.993, 0.999] | 0.997 [0.993, 1.000] | 0.060 |
+| A6_lam1 | D | 920 | 0.961 [0.952, 0.969] | 0.754 [0.728, 0.783] | 0.070 |
+| A6_lam1 | D_plus | 920 | 0.994 [0.991, 0.997] | 0.998 [0.995, 1.000] | 0.060 |
+| A6_lam100 | D | 429 | 0.939 [0.927, 0.950] | 0.674 [0.627, 0.720] | 0.070 |
+| A6_lam100 | D_plus | 429 | 0.995 [0.991, 0.998] | 1.000 [1.000, 1.000] | 0.060 |
+| A6norm_w0.5 | D | 956 | 0.964 [0.956, 0.971] | 0.748 [0.722, 0.775] | 0.070 |
+| A6norm_w0.5 | D_plus | 956 | 0.996 [0.992, 0.999] | 0.998 [0.995, 1.000] | 0.060 |
+| A8_lam1 | D | 680 | 0.965 [0.955, 0.972] | 0.835 [0.809, 0.862] | 0.070 |
+| A8_lam1 | D_plus | 680 | 0.974 [0.968, 0.980] | 0.849 [0.823, 0.875] | 0.060 |
+| A8_lam100 | D | 473 | 0.955 [0.946, 0.964] | 0.770 [0.734, 0.808] | 0.070 |
+| A8_lam100 | D_plus | 473 | 0.970 [0.963, 0.977] | 0.841 [0.808, 0.873] | 0.060 |
+| A8norm_w0.5 | D | 614 | 0.983 [0.976, 0.989] | 0.989 [0.979, 0.997] | 0.070 |
+| A8norm_w0.5 | D_plus | 614 | 0.982 [0.977, 0.987] | 0.899 [0.875, 0.922] | 0.060 |
+
+**Paired D_plus minus D (same rows)**
+
+| attack | n_pos | TPR D_plus - D [95% CI] | AUROC D_plus - D [95% CI] |
+|---|---|---|---|
+| A1 | 1038 | 0.115 [0.093, 0.135] | 0.017 [0.012, 0.022] |
+| A6_lam1 | 920 | 0.243 [0.215, 0.271] | 0.034 [0.027, 0.041] |
+| A6_lam100 | 429 | 0.326 [0.287, 0.368] | 0.055 [0.045, 0.066] |
+| A6norm_w0.5 | 956 | 0.250 [0.221, 0.277] | 0.032 [0.024, 0.039] |
+| A8_lam1 | 680 | 0.013 [-0.015, 0.038] | 0.010 [0.004, 0.016] |
+| A8_lam100 | 473 | 0.072 [0.040, 0.106] | 0.014 [0.007, 0.022] |
+| A8norm_w0.5 | 614 | -0.090 [-0.114, -0.068] | -0.000 [-0.005, 0.005] |
+
+**Oracle union (an attacker with query access to the detector that keeps the best candidate per row)**
+
+| candidates | n_source_rows | union_flipped | succ_undet_union_D | succ_undet_union_Dplus | Dplus - D [95% CI] |
+|---|---|---|---|---|---|
+| union of 7 (A1, A6 x 3, A7 x 3) | 1494 | 0.734 | 0.208 | 0.003 | -0.205 [-0.225, -0.186] |
+| unio
+[INFO] 2026-12-01 11:46:56 - Finished in 2232.4 s

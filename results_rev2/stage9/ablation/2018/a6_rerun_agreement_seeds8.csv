@@ -1,0 +1,4 @@
+year,seed,eps,attack,flipped_agree,success_rerun,success_saved,max_abs_diff_score_D,max_abs_diff_score_Dplus,rows_identical_D
+2018,8,1.0,A6_lam1,1.0,0.14619289340101524,0.14619289340101524,0.0,0.0,1.0
+2018,8,1.0,A6_lam100,1.0,0.11269035532994924,0.11269035532994924,0.0,0.0,1.0
+2018,8,1.0,A6norm_w0.5,1.0,0.500507614213198,0.500507614213198,0.0,0.0,1.0

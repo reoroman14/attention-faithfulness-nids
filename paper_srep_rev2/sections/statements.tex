@@ -1,0 +1,49 @@
+% Statements after the references (Task 46), in the order of the journal: Funding, Author contributions, Data
+% availability, Additional information (competing interests). Acknowledgements are omitted (optional; the earlier
+% submission had "Not applicable"). The texts are decision macros in decisions.tex.
+% Revision 1 (Task 51): dataset links added to the Data availability statement at the editor's request; every link
+% was opened with Invoke-WebRequest on 2026-11-03 (handoff/48_revision1.md).
+\section*{Funding}
+\fundingStatement
+
+\section*{Author contributions}
+\contributionsStatement
+
+\section*{Data availability}
+\label{sec:data}
+% Task 52: local group so the long URLs of this paragraph can break at any letter and the lines can stretch; nothing
+% outside the group (preamble, other paragraphs) is affected.
+{\emergencystretch=3em
+\urlstyle{same}%
+\Urlmuskip=0mu plus 1mu\relax
+\def\UrlBreaks{\do\/\do\.\do\-\do\?\do\=\do\:\do\a\do\b\do\c\do\d\do\e\do\f\do\g\do\h\do\i\do\j\do\k\do\l\do\m%
+\do\n\do\o\do\p\do\q\do\r\do\s\do\t\do\u\do\v\do\w\do\x\do\y\do\z\do\A\do\B\do\C\do\D\do\E\do\F\do\G\do\H\do\I%
+\do\J\do\K\do\L\do\M\do\N\do\O\do\P\do\Q\do\R\do\S\do\T\do\U\do\V\do\W\do\X\do\Y\do\Z}%
+The datasets analysed in this study are publicly available from their original sources:
+LYCOS-IDS2017 \cite{rosay2021,rosay2022}, available at
+\url{https://lycos-ids.univ-lemans.fr/download-lycos-ids2017.html};
+LycoS-Unicas-IDS2018 \cite{cantone2024}, available at \url{https://github.com/MarcoCantone/LycoS-Unicas-IDS2018},
+with the data file at \url{https://drive.google.com/file/d/12dQPcqRDJFeJGmqqshzdYN8M5t5tMXbQ/view?usp=sharing};
+CIC-IDS2017 \cite{sharafaldin2018}, available at \url{https://www.unb.ca/cic/datasets/ids-2017.html}, with the
+download form at \url{http://cicresearch.ca/CICDataset/CIC-IDS-2017/}; and
+CSE-CIC-IDS2018 \cite{sharafaldin2018}, available through AWS Open Data \cite{aws_cse_cic_ids2018} at
+\url{https://registry.opendata.aws/cse-cic-ids2018} as the Amazon S3 bucket \texttt{s3://cse-cic-ids2018/} (no AWS
+account required).
+Per-flow rows and features are not redistributed.
+The code, configuration files, summary result files and the scripts that generate every table, figure and number in
+this article are in a GitHub repository at \url{https://github.com/reoroman14/attention-faithfulness-nids}
+\cite{repo_attn_nids}.
+\repositoryStatus{}
+Per-row intermediate files (parquet, npz and pkl) are not in the repository because of their size.\par}
+
+\ifethics
+\section*{Ethics declarations}
+\ethicsStatement
+\fi
+
+\section*{Additional information}
+\textbf{Competing interests.} \competingStatement
+
+\textbf{Supplementary information} accompanies this paper as a separate file (Supplementary Notes
+\suppNoteImpl{} to \suppNoteLimits, Supplementary Tables \suppTabData{} to \suppTabRuns{} and Supplementary Figures
+\suppFigMassRatio{} to \suppFigPerClass).

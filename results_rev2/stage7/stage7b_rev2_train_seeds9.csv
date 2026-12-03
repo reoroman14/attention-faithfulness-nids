@@ -1,0 +1,2 @@
+seed,best_epoch,val_macro_f1,epochs_run,n_params,peak_gpu_mem_gb,nonfinite_steps,train_time_s,test_macro_f1
+9,1,0.9842669395874981,6,239432,3.998,0,477.4,0.9848101689285791

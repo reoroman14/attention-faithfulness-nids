@@ -1,0 +1,92 @@
+start,end,exit,command
+2026-12-01 00:14:48,2026-12-01 00:15:03,0,src_rev2.stage9c_a8x sanity
+2026-12-01 00:15:03,2026-12-01 00:16:42,0,src_rev2.stage9c_a8x pilot
+2026-12-01 00:16:42,2026-12-01 00:17:28,0,src_rev2.stage9d_a6x sanity
+2026-12-01 00:17:28,2026-12-01 00:17:53,0,src_rev2.stage9d_a6x pilot
+2026-12-01 00:24:24,2026-12-01 00:47:01,0,src_rev2.stage2_train --set stage2.ftt.seeds=[3]
+2026-12-01 00:47:01,2026-12-01 01:14:26,0,src_rev2.stage7b_prepare_train_2018 --seeds 3
+2026-12-01 01:14:26,2026-12-01 01:15:20,0,src_rev2.stage5_fullrun --set stage5.seeds=[3]
+2026-12-01 01:15:20,2026-12-01 01:15:56,0,src_rev2.stage7d_attack_2018 --set stage7d.seeds=[3]
+2026-12-01 01:15:56,2026-12-01 01:22:59,0,src_rev2.stage6d_final --set stage6d.seeds=[3]
+2026-12-01 01:22:59,2026-12-01 02:06:33,0,src_rev2.stage6e_strong --set stage6e.seeds_e=[3]
+2026-12-01 02:06:33,2026-12-01 02:41:56,0,src_rev2.stage7e_defense_2018 --set stage7e.seeds=[3]
+2026-12-01 02:41:56,2026-12-01 02:48:50,0,src_rev2.stage9_dplus_ablation gate0 --seeds 3 --max-hours 3
+2026-12-01 02:48:50,2026-12-01 03:09:21,0,src_rev2.stage9_dplus_ablation stageA --seeds 3 --max-hours 3
+2026-12-01 03:09:21,2026-12-01 05:30:12,0,src_rev2.stage9c_a8x attack --seeds 3 --max-hours 5
+2026-12-01 05:30:12,2026-12-01 05:35:53,0,src_rev2.stage9d_a6x attack --seeds 3 --max-hours 3
+2026-12-01 05:35:53,2026-12-01 05:46:12,0,src_rev2.stage2_train --set stage2.ftt.seeds=[4]
+2026-12-01 05:46:12,2026-12-01 06:13:13,0,src_rev2.stage7b_prepare_train_2018 --seeds 4
+2026-12-01 06:13:13,2026-12-01 06:14:01,0,src_rev2.stage5_fullrun --set stage5.seeds=[4]
+2026-12-01 06:14:01,2026-12-01 06:14:41,0,src_rev2.stage7d_attack_2018 --set stage7d.seeds=[4]
+2026-12-01 06:14:41,2026-12-01 06:21:30,0,src_rev2.stage6d_final --set stage6d.seeds=[4]
+2026-12-01 06:21:30,2026-12-01 06:57:11,0,src_rev2.stage6e_strong --set stage6e.seeds_e=[4]
+2026-12-01 06:57:11,2026-12-01 07:27:05,0,src_rev2.stage7e_defense_2018 --set stage7e.seeds=[4]
+2026-12-01 07:27:05,2026-12-01 07:33:41,0,src_rev2.stage9_dplus_ablation gate0 --seeds 4 --max-hours 3
+2026-12-01 07:33:41,2026-12-01 07:54:03,0,src_rev2.stage9_dplus_ablation stageA --seeds 4 --max-hours 3
+2026-12-01 07:54:03,2026-12-01 10:15:11,0,src_rev2.stage9c_a8x attack --seeds 4 --max-hours 5
+2026-12-01 10:15:11,2026-12-01 10:21:11,0,src_rev2.stage9d_a6x attack --seeds 4 --max-hours 3
+2026-12-01 10:21:11,2026-12-01 10:36:56,0,src_rev2.stage2_train --set stage2.ftt.seeds=[5]
+2026-12-01 10:36:56,2026-12-01 11:01:24,0,src_rev2.stage7b_prepare_train_2018 --seeds 5
+2026-12-01 11:01:24,2026-12-01 11:02:15,0,src_rev2.stage5_fullrun --set stage5.seeds=[5]
+2026-12-01 11:02:15,2026-12-01 11:02:51,0,src_rev2.stage7d_attack_2018 --set stage7d.seeds=[5]
+2026-12-01 11:02:51,2026-12-01 11:09:41,0,src_rev2.stage6d_final --set stage6d.seeds=[5]
+2026-12-01 11:09:41,2026-12-01 11:46:56,0,src_rev2.stage6e_strong --set stage6e.seeds_e=[5]
+2026-12-01 11:46:56,2026-12-01 12:17:37,0,src_rev2.stage7e_defense_2018 --set stage7e.seeds=[5]
+2026-12-01 12:17:37,2026-12-01 12:24:17,0,src_rev2.stage9_dplus_ablation gate0 --seeds 5 --max-hours 3
+2026-12-01 12:24:17,2026-12-01 12:44:44,0,src_rev2.stage9_dplus_ablation stageA --seeds 5 --max-hours 3
+2026-12-01 12:44:44,2026-12-01 15:04:50,0,src_rev2.stage9c_a8x attack --seeds 5 --max-hours 5
+2026-12-01 15:04:50,2026-12-01 15:10:41,0,src_rev2.stage9d_a6x attack --seeds 5 --max-hours 3
+2026-12-01 15:10:41,2026-12-01 15:23:23,0,src_rev2.stage2_train --set stage2.ftt.seeds=[6]
+2026-12-01 15:23:23,2026-12-01 15:50:43,0,src_rev2.stage7b_prepare_train_2018 --seeds 6
+2026-12-01 15:50:43,2026-12-01 15:51:36,0,src_rev2.stage5_fullrun --set stage5.seeds=[6]
+2026-12-01 15:51:36,2026-12-01 15:52:13,0,src_rev2.stage7d_attack_2018 --set stage7d.seeds=[6]
+2026-12-01 15:52:13,2026-12-01 15:59:07,0,src_rev2.stage6d_final --set stage6d.seeds=[6]
+2026-12-01 15:59:07,2026-12-01 16:38:16,0,src_rev2.stage6e_strong --set stage6e.seeds_e=[6]
+2026-12-01 16:38:16,2026-12-01 17:08:24,0,src_rev2.stage7e_defense_2018 --set stage7e.seeds=[6]
+2026-12-01 17:08:24,2026-12-01 17:15:02,0,src_rev2.stage9_dplus_ablation gate0 --seeds 6 --max-hours 3
+2026-12-01 17:15:02,2026-12-01 17:35:10,0,src_rev2.stage9_dplus_ablation stageA --seeds 6 --max-hours 3
+2026-12-01 17:35:10,2026-12-01 19:55:24,0,src_rev2.stage9c_a8x attack --seeds 6 --max-hours 5
+2026-12-01 19:55:24,2026-12-01 20:01:10,0,src_rev2.stage9d_a6x attack --seeds 6 --max-hours 3
+2026-12-01 20:01:11,2026-12-01 20:10:31,0,src_rev2.stage2_train --set stage2.ftt.seeds=[7]
+2026-12-01 20:10:31,2026-12-01 20:37:51,0,src_rev2.stage7b_prepare_train_2018 --seeds 7
+2026-12-01 20:37:51,2026-12-01 20:38:44,0,src_rev2.stage5_fullrun --set stage5.seeds=[7]
+2026-12-01 20:38:44,2026-12-01 20:39:22,0,src_rev2.stage7d_attack_2018 --set stage7d.seeds=[7]
+2026-12-01 20:39:22,2026-12-01 20:46:17,0,src_rev2.stage6d_final --set stage6d.seeds=[7]
+2026-12-01 20:46:17,2026-12-01 21:27:11,0,src_rev2.stage6e_strong --set stage6e.seeds_e=[7]
+2026-12-01 21:27:11,2026-12-01 22:02:18,0,src_rev2.stage7e_defense_2018 --set stage7e.seeds=[7]
+2026-12-01 22:02:18,2026-12-01 22:09:32,0,src_rev2.stage9_dplus_ablation gate0 --seeds 7 --max-hours 3
+2026-12-01 22:09:32,2026-12-01 22:31:39,0,src_rev2.stage9_dplus_ablation stageA --seeds 7 --max-hours 3
+2026-12-01 22:31:39,2026-12-02 00:54:47,0,src_rev2.stage9c_a8x attack --seeds 7 --max-hours 5
+2026-12-02 00:54:47,2026-12-02 01:00:04,0,src_rev2.stage9d_a6x attack --seeds 7 --max-hours 3
+2026-12-02 01:00:04,2026-12-02 01:08:07,0,src_rev2.stage2_train --set stage2.ftt.seeds=[8]
+2026-12-02 01:08:07,2026-12-02 01:16:30,0,src_rev2.stage7b_prepare_train_2018 --seeds 8
+2026-12-02 01:16:30,2026-12-02 01:17:15,0,src_rev2.stage5_fullrun --set stage5.seeds=[8]
+2026-12-02 01:17:15,2026-12-02 01:17:53,0,src_rev2.stage7d_attack_2018 --set stage7d.seeds=[8]
+2026-12-02 01:17:53,2026-12-02 01:24:08,0,src_rev2.stage6d_final --set stage6d.seeds=[8]
+2026-12-02 01:24:08,2026-12-02 01:57:21,0,src_rev2.stage6e_strong --set stage6e.seeds_e=[8]
+2026-12-02 01:57:21,2026-12-02 02:25:06,0,src_rev2.stage7e_defense_2018 --set stage7e.seeds=[8]
+2026-12-02 02:25:06,2026-12-02 02:31:19,0,src_rev2.stage9_dplus_ablation gate0 --seeds 8 --max-hours 3
+2026-12-02 02:31:19,2026-12-02 02:50:47,0,src_rev2.stage9_dplus_ablation stageA --seeds 8 --max-hours 3
+2026-12-02 02:50:47,2026-12-02 05:07:16,0,src_rev2.stage9c_a8x attack --seeds 8 --max-hours 5
+2026-12-02 05:07:16,2026-12-02 05:12:28,0,src_rev2.stage9d_a6x attack --seeds 8 --max-hours 3
+2026-12-02 05:12:28,2026-12-02 05:30:23,0,src_rev2.stage2_train --set stage2.ftt.seeds=[9]
+2026-12-02 05:30:23,2026-12-02 05:38:45,0,src_rev2.stage7b_prepare_train_2018 --seeds 9
+2026-12-02 05:38:45,2026-12-02 05:39:31,0,src_rev2.stage5_fullrun --set stage5.seeds=[9]
+2026-12-02 05:39:31,2026-12-02 05:40:01,0,src_rev2.stage7d_attack_2018 --set stage7d.seeds=[9]
+2026-12-02 05:40:01,2026-12-02 05:46:20,0,src_rev2.stage6d_final --set stage6d.seeds=[9]
+2026-12-02 05:46:20,2026-12-02 06:19:20,0,src_rev2.stage6e_strong --set stage6e.seeds_e=[9]
+2026-12-02 06:19:20,2026-12-02 06:47:01,0,src_rev2.stage7e_defense_2018 --set stage7e.seeds=[9]
+2026-12-02 06:47:01,2026-12-02 06:53:12,0,src_rev2.stage9_dplus_ablation gate0 --seeds 9 --max-hours 3
+2026-12-02 06:53:12,2026-12-02 07:12:46,0,src_rev2.stage9_dplus_ablation stageA --seeds 9 --max-hours 3
+2026-12-02 07:12:46,2026-12-02 09:29:13,0,src_rev2.stage9c_a8x attack --seeds 9 --max-hours 5
+2026-12-02 09:29:13,2026-12-02 09:34:32,0,src_rev2.stage9d_a6x attack --seeds 9 --max-hours 3
+2026-12-02 09:34:32,2026-12-02 09:50:46,0,src_rev2.stage9d_a6x draw2_base --rank-range 150 300 --seeds 0 1 2 --max-hours 3
+2026-12-02 09:50:46,2026-12-02 10:03:47,0,src_rev2.stage9d_a6x attack --rank-range 150 300 --seeds 0 1 2 --max-hours 3
+2026-12-02 10:03:47,2026-12-02 16:09:07,0,src_rev2.stage9c_a8x attack --rank-range 150 300 --seeds 0 1 2 --max-hours 10
+2026-12-02 16:09:07,2026-12-02 16:09:54,2,src_rev2.stage9b_dplus_adaptive bpilot --chunk 25 --rows-per-class 50
+2026-12-02 16:09:54,2026-12-02 16:10:54,2,src_rev2.stage9b_dplus_adaptive bpilot --chunk 10 --rows-per-class 50
+2026-12-02 16:10:55,2026-12-02 16:11:55,2,src_rev2.stage9b_dplus_adaptive bpilot --chunk 10 --rows-per-class 50
+2026-12-02 16:11:55,2026-12-02 16:12:57,2,src_rev2.stage9b_dplus_adaptive bpilot --chunk 10 --rows-per-class 50
+2026-12-02 20:46:58,2026-12-02 20:48:15,0,src_rev2.stage9b_dplus_adaptive bpilot --chunk 25 --rows-per-class 50
+2026-12-02 20:48:15,2026-12-03 01:46:55,0,src_rev2.stage9b_dplus_adaptive attack --chunk 25 --rows-per-class 50 --seeds 0 1 2 --max-hours 8
+2026-12-03 01:46:55,2026-12-03 01:47:11,0,src_rev2.stage9b_dplus_adaptive summary --seeds 0 1 2

@@ -1,0 +1,29 @@
+[INFO] 2026-12-01 21:27:14 - Run dir: results_rev2\runs\20261201-212714_stage7e_defense_2018  seed=2026
+[INFO] 2026-12-01 21:27:18 - 985 test source rows, 684 val source rows; classes ['benign', 'bot', 'ddos', 'dos_goldeneye', 'dos_hulk', 'dos_slowloris', 'ssh_patator', 'webattack']
+[INFO] 2026-12-01 21:27:18 - A8 STAND-IN QUALITY (validation rows), before the attacks:
+ seed                feature    r2  spearman  n_rows  n_val_benign  n_val_a1_flipped
+    3   rollout_gxi_spearman 0.873     0.921    2501          2000               501
+    3     rollout_gxi_jacc10 0.616     0.828    2501          2000               501
+    3        rollout_gxi_cos 1.000     1.000    2501          2000               501
+    3  rollout_ig20_spearman 0.900     0.942    2501          2000               501
+    3    rollout_ig20_jacc10 0.704     0.819    2501          2000               501
+    3       rollout_ig20_cos 0.964     0.978    2501          2000               501
+    3  attnmean_gxi_spearman 0.847     0.876    2501          2000               501
+    3    attnmean_gxi_jacc10 0.686     0.856    2501          2000               501
+    3       attnmean_gxi_cos 1.000     1.000    2501          2000               501
+    3 attnmean_ig20_spearman 0.893     0.928    2501          2000               501
+    3   attnmean_ig20_jacc10 0.702     0.835    2501          2000               501
+    3      attnmean_ig20_cos 0.974     0.986    2501          2000               501
+median R^2 per seed: {3: 0.883}
+[INFO] 2026-12-01 21:29:48 - seed 7: negatives scored in 140 s
+[INFO] 2026-12-01 21:31:26 - seed 7 eps 1.0 A6_lam1: success 0.450, succ_undet D 0.049 D_plus 0.004 [52 s, peak 2.93 GB]
+[INFO] 2026-12-01 21:41:48 - seed 7 eps 1.0 A8_lam1: success 0.547, succ_undet D 0.040 D_plus 0.014 [622 s, peak 3.51 GB]
+[INFO] 2026-12-01 21:41:48 - RUNTIME ESTIMATE: negatives 140 s, defenders 45 s, A6_lam1 52 s, A8_lam1 (chunk 100) 622 s per setting on seed 7, eps 1.0; full run about 0.70 h (limit 5.0 h)
+[INFO] 2026-12-01 21:41:49 - seed 7 eps 1.0 A1: success 0.770, succ_undet D 0.003 D_plus 0.000 [2 s, peak 2.93 GB]
+[INFO] 2026-12-01 21:42:37 - seed 7 eps 1.0 A6_lam100: success 0.396, succ_undet D 0.032 D_plus 0.003 [48 s, peak 2.93 GB]
+[INFO] 2026-12-01 21:43:31 - seed 7 eps 1.0 A6norm_w0.5: success 0.734, succ_undet D 0.077 D_plus 0.007 [54 s, peak 2.93 GB]
+[INFO] 2026-12-01 21:52:22 - seed 7 eps 1.0 A8_lam100: success 0.491, succ_undet D 0.040 D_plus 0.015 [531 s, peak 3.51 GB]
+[INFO] 2026-12-01 22:01:55 - seed 7 eps 1.0 A8norm_w0.5: success 0.795, succ_undet D 0.006 D_plus 0.007 [573 s, peak 3.51 GB]
+[INFO] 2026-12-01 22:01:59 - seed 7 finished in 34.7 min
+[INFO] 2026-12-01 22:02:17 - done; total 0.58 h
+[INFO] 2026-12-01 22:02:17 - Finished in 2103.7 s

@@ -1,0 +1,11 @@
+year,seed,eps,check,value,cons12_max_diff,n,pass,saved
+2018,8,,negatives val_train: 18 scores max |diff|,0.0,0.0,20000.0,True,
+2018,8,,negatives val_held: 18 scores max |diff|,0.0,0.0,50000.0,True,
+2018,8,,negatives test: 18 scores max |diff|,0.0,0.0,1000.0,True,
+2018,8,1.0,n_val_pos regenerated vs saved,462.0,,,True,462.0
+2018,8,1.0,D refit threshold |diff|,0.0,,,True,-0.5715234869453433
+2018,8,1.0,D refit val AUROC |diff|,0.0,,,True,0.9909591341991342
+2018,8,1.0,Dplus refit threshold |diff|,0.0,,,True,-2.605206182039393
+2018,8,1.0,Dplus refit val AUROC |diff|,0.0,,,True,0.9965061904761905
+2018,8,1.0,A1 test score_Dplus (refitted D_plus) max |diff|,0.0,,,True,
+2018,8,1.0,A1 test flipped equal to saved,1.0,,,True,

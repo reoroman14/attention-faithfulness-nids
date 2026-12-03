@@ -1,0 +1,21 @@
+[2026-12-02 09:50:48] start attack years ['2017', '2018'] seeds [0, 1, 2] rank_range [150, 300] chunk 500 cap 3.0 h pid 33368
+[2026-12-02 09:50:48] second draw: 2018 DoS Slowloris rule of results_rev2/AMENDMENT_1_rev2.md (stage9b DRAW2_AMENDMENT_1 = True)
+[2026-12-02 09:51:41] 2017 seed 0 A6x_lam1: success 0.714, succ+undet D 0.210 [attack 48 s, total 50 s, max reserved 4.20 GB]
+[2026-12-02 09:52:29] 2017 seed 0 A6x_lam100: success 0.450, succ+undet D 0.101 [attack 46 s, total 48 s, max reserved 4.20 GB]
+[2026-12-02 09:53:30] 2017 seed 0 A6x_norm_w0.5: success 0.727, succ+undet D 0.166 [attack 59 s, total 61 s, max reserved 4.20 GB]
+[2026-12-02 09:54:19] 2017 seed 1 A6x_lam1: success 0.207, succ+undet D 0.001 [attack 47 s, total 49 s, max reserved 4.20 GB]
+[2026-12-02 09:55:07] 2017 seed 1 A6x_lam100: success 0.116, succ+undet D 0.000 [attack 47 s, total 48 s, max reserved 4.20 GB]
+[2026-12-02 09:56:06] 2017 seed 1 A6x_norm_w0.5: success 0.576, succ+undet D 0.001 [attack 57 s, total 59 s, max reserved 4.20 GB]
+[2026-12-02 09:56:54] 2017 seed 2 A6x_lam1: success 0.478, succ+undet D 0.049 [attack 47 s, total 49 s, max reserved 4.20 GB]
+[2026-12-02 09:57:43] 2017 seed 2 A6x_lam100: success 0.296, succ+undet D 0.044 [attack 46 s, total 48 s, max reserved 4.20 GB]
+[2026-12-02 09:58:43] 2017 seed 2 A6x_norm_w0.5: success 0.538, succ+undet D 0.032 [attack 58 s, total 60 s, max reserved 4.20 GB]
+[2026-12-02 09:59:15] 2018 seed 0 A6x_lam1: success 0.094, succ+undet D 0.030 [attack 27 s, total 29 s, max reserved 4.21 GB]
+[2026-12-02 09:59:44] 2018 seed 0 A6x_lam100: success 0.073, succ+undet D 0.018 [attack 28 s, total 30 s, max reserved 4.21 GB]
+[2026-12-02 10:00:23] 2018 seed 0 A6x_norm_w0.5: success 0.244, succ+undet D 0.030 [attack 37 s, total 39 s, max reserved 4.21 GB]
+[2026-12-02 10:00:54] 2018 seed 1 A6x_lam1: success 0.506, succ+undet D 0.001 [attack 29 s, total 31 s, max reserved 4.21 GB]
+[2026-12-02 10:01:25] 2018 seed 1 A6x_lam100: success 0.477, succ+undet D 0.001 [attack 30 s, total 31 s, max reserved 4.21 GB]
+[2026-12-02 10:02:05] 2018 seed 1 A6x_norm_w0.5: success 0.703, succ+undet D 0.001 [attack 38 s, total 40 s, max reserved 4.21 GB]
+[2026-12-02 10:02:36] 2018 seed 2 A6x_lam1: success 0.239, succ+undet D 0.006 [attack 30 s, total 31 s, max reserved 4.21 GB]
+[2026-12-02 10:03:07] 2018 seed 2 A6x_lam100: success 0.232, succ+undet D 0.003 [attack 29 s, total 31 s, max reserved 4.21 GB]
+[2026-12-02 10:03:46] 2018 seed 2 A6x_norm_w0.5: success 0.454, succ+undet D 0.015 [attack 37 s, total 39 s, max reserved 4.21 GB]
+[2026-12-02 10:03:46] finished attack in 778 s

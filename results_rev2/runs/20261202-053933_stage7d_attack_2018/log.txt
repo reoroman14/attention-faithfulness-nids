@@ -1,0 +1,15 @@
+[INFO] 2026-12-02 05:39:33 - Run dir: results_rev2\runs\20261202-053933_stage7d_attack_2018  seed=2026
+[INFO] 2026-12-02 05:39:33 - class families: {'benign': 'benign', 'bot': 'botnet', 'ddos': 'volumetric_dos', 'dos_goldeneye': 'volumetric_dos', 'dos_hulk': 'volumetric_dos', 'dos_slowloris': 'slow_dos', 'ssh_patator': 'brute_force', 'webattack': 'web'}
+[INFO] 2026-12-02 05:39:35 - A1b targets 2018: {'bot': 'webattack', 'ddos': 'dos_hulk', 'dos_goldeneye': 'dos_hulk', 'dos_hulk': 'dos_slowloris', 'dos_slowloris': 'dos_goldeneye', 'ssh_patator': 'webattack', 'webattack': 'bot'}
+[INFO] 2026-12-02 05:39:35 - source rows:
+        class  selection_rows  excluded_neardup_lt_1e-3  invariant_violators_all_candidates  invariant_violators_after_neardup_rule  eligible  used  below_min_rows    flag
+          bot             500                         0                                   0                                       0       500   150           False        
+         ddos             500                         0                                   0                                       0       500   150           False        
+dos_goldeneye             500                         0                                   0                                       0       500   150           False        
+     dos_hulk             500                         0                                   0                                       0       500   150           False        
+dos_slowloris             500                       234                                   0                                       0       266   150           False        
+  ssh_patator             500                         0                                   0                                       0       500   150           False        
+    webattack              85                         0                                   0                                       0        85    85           False n < 100
+[INFO] 2026-12-02 05:39:36 - seed 9: 985 source rows, clean predicted as label: 980
+[INFO] 2026-12-02 05:40:01 - seed 9 constrained_A1_eps1: success 0.524, valid 1.000 [25 s]
+[INFO] 2026-12-02 05:40:01 - Finished in 28.3 s

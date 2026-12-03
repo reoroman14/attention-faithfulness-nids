@@ -1,0 +1,13 @@
+[INFO] 2026-12-02 01:08:10 - Run dir: results_rev2\runs\20261202-010809_stage7b_prepare_train_2018  seed=2026
+[INFO] 2026-12-02 01:08:12 - RUNTIME ESTIMATE (upper bound, 20 epochs per seed): 0.66 h
+[INFO] 2026-12-02 01:08:13 - [ftt seed=8] params=239,432 steps/epoch=1070 amp=True
+[INFO] 2026-12-02 01:09:33 - [ftt seed=8] epoch  1 loss=0.1989 val_macroF1=0.9781 (70.3s) *
+[INFO] 2026-12-02 01:10:52 - [ftt seed=8] epoch  2 loss=0.0092 val_macroF1=0.9466 (70.0s)
+[INFO] 2026-12-02 01:12:12 - [ftt seed=8] epoch  3 loss=0.0076 val_macroF1=0.9528 (70.0s)
+[INFO] 2026-12-02 01:13:31 - [ftt seed=8] epoch  4 loss=0.0067 val_macroF1=0.9764 (70.1s)
+[INFO] 2026-12-02 01:14:50 - [ftt seed=8] epoch  5 loss=0.0064 val_macroF1=0.9702 (70.0s)
+[INFO] 2026-12-02 01:16:10 - [ftt seed=8] epoch  6 loss=0.0061 val_macroF1=0.9550 (70.1s)
+[INFO] 2026-12-02 01:16:10 - [ftt seed=8] early stop at epoch 6 (best epoch 1)
+[INFO] 2026-12-02 01:16:10 - [ftt seed=8] best epoch 1 val macro-F1 0.9781, peak GPU mem 4.00 GB
+[INFO] 2026-12-02 01:16:29 - seed 8: test macro-F1 0.9791 (478 s)
+[INFO] 2026-12-02 01:16:29 - Finished in 499.4 s

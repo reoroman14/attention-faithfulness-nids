@@ -1,0 +1,2 @@
+eps,seeds,n_source_rows,union_flipped_D_candidates,union_flipped_Dplus_candidates,succ_undet_union_D,succ_undet_union_Dplus,Dplus_minus_D,ci_lo,ci_hi
+1.0,seed 4,985,0.4578680203045685,0.4619289340101523,0.0,0.0010152284263959391,0.0010152284263959391,0.0,0.003045685279187817

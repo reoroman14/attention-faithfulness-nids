@@ -1,0 +1,3 @@
+[2026-12-03 01:46:59] start summary years ['2017', '2018'] controls ['b'] seeds [0, 1, 2] rows/class 50 chunk None cap 4.0 h pid 15552
+[2026-12-03 01:47:11] summary written: 24 union rows, 18 TPR rows
+[2026-12-03 01:47:11] finished summary in 11 s

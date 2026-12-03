@@ -1,0 +1,12 @@
+{
+  "n_boot": 10000,
+  "seconds_regression": 1.6219491958618164,
+  "seconds_extension": 22.021661043167114,
+  "n_input_files": 262,
+  "written": [
+    "F_regression_check_seeds0-2.csv",
+    "F_extension_summary.csv",
+    "F_extension_per_seed.csv",
+    "F_input_md5.csv"
+  ]
+}

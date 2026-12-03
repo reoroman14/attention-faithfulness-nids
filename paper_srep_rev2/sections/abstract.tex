@@ -1,0 +1,20 @@
+% Abstract (revision 2, Task 59): unstructured, no citations, at most 200 words. The A6x sentence of revision 1 was
+% deleted for room (decision 8 of results_rev2/DECISIONS_rev2.md); A6 wording option A of plan 51 section 7.
+\begin{abstract}
+Attention weights of transformer-based network intrusion detectors are often read as explanations, and agreement
+between attention and attribution methods has been proposed as a signal of attack.
+We tested both readings on feature-tokenizer transformers trained on LYCOS-IDS2017 and LycoS-Unicas-IDS2018,
+without near-duplicate rows.
+Rollout attention agreed weakly to moderately with attribution, was less faithful than integrated gradients
+and occlusion, and changed little under protocol-constrained attacks that targeted it.
+Consistency scores added to a confidence-and-distance detector helped against an attacker of the base detector that
+was unaware of them, as did controls without attention.
+Against attackers that optimised the exact score of each detector, with surrogate gradients only for \nRankScores{}
+rank-based scores, the consistency scores gave no gain or loss that held across \nSeedsAll{} training seeds: the share
+of successful and undetected attack rows changed by \rvHeadVoneSeventeen{} on 2017 (interval across seeds \rvHeadVoneSeventeenCI, \rvHeadVoneSeventeenAbove{} of \nSeedsAll{} seeds above zero) and by
+\rvHeadVoneEighteen{} on 2018 (\rvHeadVoneEighteenCI).
+At a \rvFprLow{} false-positive rate, with the same candidates, the extended detector left fewer rows undetected on
+both datasets.
+Stand-ins for these scores found fewer undetected rows than the exact objective in every 2017 seed.
+Evaluations of explanation-based attack detectors need exact-objective attackers and several training seeds.
+\end{abstract}

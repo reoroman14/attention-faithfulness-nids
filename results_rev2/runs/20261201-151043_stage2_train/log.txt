@@ -1,0 +1,44 @@
+[INFO] 2026-12-01 15:10:43 - Run dir: results_rev2\runs\20261201-151043_stage2_train  seed=2026
+[INFO] 2026-12-01 15:10:43 - Loaded train: 906981 rows
+[INFO] 2026-12-01 15:10:43 - Loaded val: 302329 rows
+[INFO] 2026-12-01 15:10:43 - Loaded test: 302327 rows
+[INFO] 2026-12-01 15:10:45 - Preprocess train: clipped 3335 of 65302632 values, negatives into log1p 0
+[INFO] 2026-12-01 15:10:46 - Preprocess val: clipped 602 of 21767688 values, negatives into log1p 0
+[INFO] 2026-12-01 15:10:47 - Preprocess test: clipped 1257 of 21767544 values, negatives into log1p 0
+[INFO] 2026-12-01 15:10:47 - Class weights (sqrt_inv), sampler=none:
+           class  train_count    weight
+          benign       740728  0.601669
+             bot          431 24.943002
+            ddos        56261  2.183150
+   dos_goldeneye         3977  8.211255
+        dos_hulk        93476  1.693703
+dos_slowhttptest         2770  9.838921
+   dos_slowloris         3080  9.330652
+     ftp_patator         2351 10.679749
+        portscan          981 16.533045
+     ssh_patator         1739 12.417597
+       webattack         1187 15.030104
+[INFO] 2026-12-01 15:10:48 - [ftt seed=6] params=239,723 steps/epoch=886 amp=True
+[INFO] 2026-12-01 15:11:54 - [ftt seed=6] epoch  1 loss=0.3550 val_macroF1=0.9748 (58.8s) *
+[INFO] 2026-12-01 15:13:02 - [ftt seed=6] epoch  2 loss=0.0200 val_macroF1=0.9546 (59.3s)
+[INFO] 2026-12-01 15:14:09 - [ftt seed=6] epoch  3 loss=0.0132 val_macroF1=0.9678 (59.0s)
+[INFO] 2026-12-01 15:15:16 - [ftt seed=6] epoch  4 loss=0.0124 val_macroF1=0.9726 (59.1s)
+[INFO] 2026-12-01 15:16:22 - [ftt seed=6] epoch  5 loss=0.0104 val_macroF1=0.9716 (58.6s)
+[INFO] 2026-12-01 15:17:29 - [ftt seed=6] epoch  6 loss=0.0101 val_macroF1=0.9787 (58.7s) *
+[INFO] 2026-12-01 15:18:36 - [ftt seed=6] epoch  7 loss=0.0091 val_macroF1=0.9770 (59.2s)
+[INFO] 2026-12-01 15:19:43 - [ftt seed=6] epoch  8 loss=0.0082 val_macroF1=0.9756 (59.4s)
+[INFO] 2026-12-01 15:20:51 - [ftt seed=6] epoch  9 loss=0.0083 val_macroF1=0.9616 (59.4s)
+[INFO] 2026-12-01 15:21:58 - [ftt seed=6] epoch 10 loss=0.0077 val_macroF1=0.9716 (59.5s)
+[INFO] 2026-12-01 15:23:06 - [ftt seed=6] epoch 11 loss=0.0071 val_macroF1=0.9776 (59.4s)
+[INFO] 2026-12-01 15:23:06 - [ftt seed=6] early stop at epoch 11 (best epoch 6)
+[INFO] 2026-12-01 15:23:06 - [ftt seed=6] best epoch 6 val macro-F1 0.9787, peak GPU mem 3.91 GB
+[INFO] 2026-12-01 15:23:22 - [ftt seed=6] val macro-F1 0.9787  test macro-F1 0.9277
+[INFO] 2026-12-01 15:23:22 - Summary:
+model split      metric  n_seeds     mean  std per_seed
+  ftt  test    macro_f1        1 0.927686  NaN   0.9277
+  ftt  test weighted_f1        1 0.997191  NaN   0.9972
+  ftt  test    accuracy        1 0.997050  NaN   0.9970
+  ftt   val    macro_f1        1 0.978729  NaN   0.9787
+  ftt   val weighted_f1        1 0.999091  NaN   0.9991
+  ftt   val    accuracy        1 0.999080  NaN   0.9991
+[INFO] 2026-12-01 15:23:22 - Finished in 758.5 s

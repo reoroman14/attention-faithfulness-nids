@@ -1,0 +1,2 @@
+seed,eps,n_val_src,n_val_pos,val_auroc_D,val_auroc_Dplus,thr_D,thr_Dplus,D_coef_msp,D_coef_margin,D_coef_mahalanobis_benign,D_coef_knn5_benign,Dplus_coef_abs_sum_consistency,Dplus_coef_abs_sum_baselines
+6,1.0,684,221,0.9971054298642534,0.9992731221719457,-1.5106305953539176,-4.226023628169525,-1.7625285,4.902698,-1.1532886,1.7890807,13.32310161420995,5.307257662493997

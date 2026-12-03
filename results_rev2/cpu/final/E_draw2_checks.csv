@@ -1,0 +1,7 @@
+dataset,seed,n_attack_files,rows_per_file,same_pos_set_all_files_and_seeds,n_missing,thresholds_equal_saved,overlap_with_draw1,ok
+2017,0,10,900,True,0,True,0,True
+2017,1,10,900,True,0,True,0,True
+2017,2,10,900,True,0,True,0,True
+2018,0,10,866,True,0,True,0,True
+2018,1,10,866,True,0,True,0,True
+2018,2,10,866,True,0,True,0,True

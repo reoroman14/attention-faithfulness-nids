@@ -1,0 +1,40 @@
+[INFO] 2026-12-02 01:00:06 - Run dir: results_rev2\runs\20261202-010006_stage2_train  seed=2026
+[INFO] 2026-12-02 01:00:06 - Loaded train: 906981 rows
+[INFO] 2026-12-02 01:00:06 - Loaded val: 302329 rows
+[INFO] 2026-12-02 01:00:06 - Loaded test: 302327 rows
+[INFO] 2026-12-02 01:00:08 - Preprocess train: clipped 3335 of 65302632 values, negatives into log1p 0
+[INFO] 2026-12-02 01:00:09 - Preprocess val: clipped 602 of 21767688 values, negatives into log1p 0
+[INFO] 2026-12-02 01:00:09 - Preprocess test: clipped 1257 of 21767544 values, negatives into log1p 0
+[INFO] 2026-12-02 01:00:09 - Class weights (sqrt_inv), sampler=none:
+           class  train_count    weight
+          benign       740728  0.601669
+             bot          431 24.943002
+            ddos        56261  2.183150
+   dos_goldeneye         3977  8.211255
+        dos_hulk        93476  1.693703
+dos_slowhttptest         2770  9.838921
+   dos_slowloris         3080  9.330652
+     ftp_patator         2351 10.679749
+        portscan          981 16.533045
+     ssh_patator         1739 12.417597
+       webattack         1187 15.030104
+[INFO] 2026-12-02 01:00:10 - [ftt seed=8] params=239,723 steps/epoch=886 amp=True
+[INFO] 2026-12-02 01:01:16 - [ftt seed=8] epoch  1 loss=0.3173 val_macroF1=0.9436 (58.3s) *
+[INFO] 2026-12-02 01:02:22 - [ftt seed=8] epoch  2 loss=0.0173 val_macroF1=0.9716 (58.0s) *
+[INFO] 2026-12-02 01:03:28 - [ftt seed=8] epoch  3 loss=0.0136 val_macroF1=0.9682 (58.0s)
+[INFO] 2026-12-02 01:04:34 - [ftt seed=8] epoch  4 loss=0.0108 val_macroF1=0.9683 (58.0s)
+[INFO] 2026-12-02 01:05:39 - [ftt seed=8] epoch  5 loss=0.0103 val_macroF1=0.9685 (58.0s)
+[INFO] 2026-12-02 01:06:45 - [ftt seed=8] epoch  6 loss=0.0103 val_macroF1=0.9698 (58.0s)
+[INFO] 2026-12-02 01:07:51 - [ftt seed=8] epoch  7 loss=0.0088 val_macroF1=0.9702 (58.0s)
+[INFO] 2026-12-02 01:07:51 - [ftt seed=8] early stop at epoch 7 (best epoch 2)
+[INFO] 2026-12-02 01:07:51 - [ftt seed=8] best epoch 2 val macro-F1 0.9716, peak GPU mem 3.91 GB
+[INFO] 2026-12-02 01:08:07 - [ftt seed=8] val macro-F1 0.9716  test macro-F1 0.9150
+[INFO] 2026-12-02 01:08:07 - Summary:
+model split      metric  n_seeds     mean  std per_seed
+  ftt  test    macro_f1        1 0.915019  NaN   0.9150
+  ftt  test weighted_f1        1 0.996530  NaN   0.9965
+  ftt  test    accuracy        1 0.996388  NaN   0.9964
+  ftt   val    macro_f1        1 0.971565  NaN   0.9716
+  ftt   val weighted_f1        1 0.998910  NaN   0.9989
+  ftt   val    accuracy        1 0.998889  NaN   0.9989
+[INFO] 2026-12-02 01:08:07 - Finished in 480.7 s

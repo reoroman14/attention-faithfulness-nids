@@ -1,0 +1,2517 @@
+{
+ "nSeedsAll": {
+  "value": "10",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "A_headline n_seeds"
+ },
+ "nSeedsAllWord": {
+  "value": "ten",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "A_headline n_seeds in words"
+ },
+ "rvTdf": {
+  "value": "9",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "A_headline t_df"
+ },
+ "rvBoot": {
+  "value": "10{,}000",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "A_headline n_boot"
+ },
+ "nSeedsOld": {
+  "value": "3",
+  "source": "results_rev2/cpu/final/C_bsubset_rates.csv",
+  "selection": "number of seeds of the b subset (seeds 0 to 2)"
+ },
+ "nSeedsOldWord": {
+  "value": "three",
+  "source": "results_rev2/cpu/final/C_bsubset_rates.csv",
+  "selection": "same, in words"
+ },
+ "nSeedsNew": {
+  "value": "7",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "seeds of A_per_seed not in the b subset"
+ },
+ "rvSeedsOld": {
+  "value": "seeds 0 to 2",
+  "source": "results_rev2/cpu/final/C_bsubset_rates.csv",
+  "selection": "seed list of the b subset"
+ },
+ "rvSeedsNew": {
+  "value": "seeds 3 to 9",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "seeds 3 to 9"
+ },
+ "rvSeedsAll": {
+  "value": "seeds 0 to 9",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "all seeds"
+ },
+ "rvHeadVoneSeventeen": {
+  "value": "\\ensuremath{+0.051}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V1, row_rule primary, union headline; seed_mean"
+ },
+ "rvHeadVoneSeventeenAbs": {
+  "value": "\\ensuremath{0.051}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V1, row_rule primary, union headline; |seed_mean|"
+ },
+ "rvHeadVoneSeventeenCI": {
+  "value": "\\ensuremath{[-0.011, +0.117]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V1, row_rule primary, union headline; crossed_boot_lo/hi"
+ },
+ "rvHeadVoneSeventeenT": {
+  "value": "\\ensuremath{[-0.026, +0.127]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V1, row_rule primary, union headline; seed_t_lo/hi"
+ },
+ "rvHeadVoneSeventeenCond": {
+  "value": "\\ensuremath{[+0.039, +0.062]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V1, row_rule primary, union headline; cond_rows_lo/hi"
+ },
+ "rvHeadVoneSeventeenAbove": {
+  "value": "5",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V1, row_rule primary, union headline; n_seeds_above_0"
+ },
+ "rvHeadVoneSeventeenBelow": {
+  "value": "5",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V1, row_rule primary, union headline; n_seeds_below_0"
+ },
+ "rvHeadVoneSeventeenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V1, row_rule primary, union headline; n_seeds_equal_0"
+ },
+ "rvHeadVoneSeventeenD": {
+  "value": "\\ensuremath{0.221}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V1, row_rule primary, union headline; undet_D_seed_mean"
+ },
+ "rvHeadVoneSeventeenDplus": {
+  "value": "\\ensuremath{0.272}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V1, row_rule primary, union headline; undet_Dplus_seed_mean"
+ },
+ "rvHeadVoneSeventeenPooled": {
+  "value": "\\ensuremath{+0.051}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V1, row_rule primary, union headline; cell_pooled"
+ },
+ "rvHeadVoneSeventeenSD": {
+  "value": "\\ensuremath{0.107}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V1, row_rule primary, union headline; seed_sd"
+ },
+ "rvHeadVoneSeventeenMin": {
+  "value": "\\ensuremath{-0.083}",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "dataset 2017, rowset V1, row_rule primary, union headline; min delta over seeds"
+ },
+ "rvHeadVoneSeventeenMax": {
+  "value": "\\ensuremath{+0.228}",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "dataset 2017, rowset V1, row_rule primary, union headline; max delta over seeds"
+ },
+ "rvHeadDSeventeenMin": {
+  "value": "\\ensuremath{0.088}",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "dataset 2017, rowset V1, row_rule primary, union headline; min undet_D"
+ },
+ "rvHeadDSeventeenMax": {
+  "value": "\\ensuremath{0.450}",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "dataset 2017, rowset V1, row_rule primary, union headline; max undet_D"
+ },
+ "rvHeadRowsSeventeen": {
+  "value": "901",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V1, row_rule primary, union headline; n_rows_fixed_set"
+ },
+ "rvHeadVzeroSeventeen": {
+  "value": "\\ensuremath{+0.069}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V0, row_rule primary, union headline; seed_mean"
+ },
+ "rvHeadVzeroSeventeenAbs": {
+  "value": "\\ensuremath{0.069}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V0, row_rule primary, union headline; |seed_mean|"
+ },
+ "rvHeadVzeroSeventeenCI": {
+  "value": "\\ensuremath{[+0.011, +0.134]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V0, row_rule primary, union headline; crossed_boot_lo/hi"
+ },
+ "rvHeadVzeroSeventeenT": {
+  "value": "\\ensuremath{[-0.004, +0.142]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V0, row_rule primary, union headline; seed_t_lo/hi"
+ },
+ "rvHeadVzeroSeventeenCond": {
+  "value": "\\ensuremath{[+0.058, +0.081]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V0, row_rule primary, union headline; cond_rows_lo/hi"
+ },
+ "rvHeadVzeroSeventeenAbove": {
+  "value": "7",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V0, row_rule primary, union headline; n_seeds_above_0"
+ },
+ "rvHeadVzeroSeventeenBelow": {
+  "value": "3",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V0, row_rule primary, union headline; n_seeds_below_0"
+ },
+ "rvHeadVzeroSeventeenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V0, row_rule primary, union headline; n_seeds_equal_0"
+ },
+ "rvHeadVzeroSeventeenD": {
+  "value": "\\ensuremath{0.205}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V0, row_rule primary, union headline; undet_D_seed_mean"
+ },
+ "rvHeadVzeroSeventeenDplus": {
+  "value": "\\ensuremath{0.274}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V0, row_rule primary, union headline; undet_Dplus_seed_mean"
+ },
+ "rvHeadVzeroSeventeenPooled": {
+  "value": "\\ensuremath{+0.069}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V0, row_rule primary, union headline; cell_pooled"
+ },
+ "rvHeadVzeroSeventeenSD": {
+  "value": "\\ensuremath{0.102}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, rowset V0, row_rule primary, union headline; seed_sd"
+ },
+ "rvHeadVzeroSeventeenMin": {
+  "value": "\\ensuremath{-0.032}",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "dataset 2017, rowset V0, row_rule primary, union headline; min delta over seeds"
+ },
+ "rvHeadVzeroSeventeenMax": {
+  "value": "\\ensuremath{+0.254}",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "dataset 2017, rowset V0, row_rule primary, union headline; max delta over seeds"
+ },
+ "rvHeadInterSeventeen": {
+  "value": "\\ensuremath{+0.050}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, V1, row_rule intersection_10_seeds, headline; seed_mean"
+ },
+ "rvHeadInterSeventeenCI": {
+  "value": "\\ensuremath{[-0.013, +0.117]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, V1, row_rule intersection_10_seeds, headline; crossed_boot_lo/hi"
+ },
+ "rvInterRowsSeventeen": {
+  "value": "900",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, V1, row_rule intersection_10_seeds, headline; rows_per_seed"
+ },
+ "rvStandinSeventeen": {
+  "value": "\\ensuremath{-0.017}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, V1, primary, stand-in row; seed_mean"
+ },
+ "rvStandinSeventeenAbs": {
+  "value": "\\ensuremath{0.017}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, V1, primary, stand-in row; |seed_mean|"
+ },
+ "rvStandinSeventeenCI": {
+  "value": "\\ensuremath{[-0.079, +0.049]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, V1, primary, stand-in row; crossed_boot_lo/hi"
+ },
+ "rvStandinSeventeenT": {
+  "value": "\\ensuremath{[-0.094, +0.059]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, V1, primary, stand-in row; seed_t_lo/hi"
+ },
+ "rvStandinSeventeenCond": {
+  "value": "\\ensuremath{[-0.028, -0.007]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, V1, primary, stand-in row; cond_rows_lo/hi"
+ },
+ "rvStandinSeventeenAbove": {
+  "value": "4",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, V1, primary, stand-in row; n_seeds_above_0"
+ },
+ "rvStandinSeventeenBelow": {
+  "value": "6",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, V1, primary, stand-in row; n_seeds_below_0"
+ },
+ "rvStandinSeventeenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, V1, primary, stand-in row; n_seeds_equal_0"
+ },
+ "rvStandinSeventeenDplus": {
+  "value": "\\ensuremath{0.204}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, V1, primary, stand-in row; undet_Dplus_seed_mean"
+ },
+ "rvAsixXSeventeen": {
+  "value": "\\ensuremath{+0.051}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, V1, primary, D faces A1+A6x x3; seed_mean"
+ },
+ "rvAsixXSeventeenAbs": {
+  "value": "\\ensuremath{0.051}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, V1, primary, D faces A1+A6x x3; |seed_mean|"
+ },
+ "rvAsixXSeventeenCI": {
+  "value": "\\ensuremath{[-0.013, +0.117]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, V1, primary, D faces A1+A6x x3; crossed_boot_lo/hi"
+ },
+ "rvAsixXSeventeenT": {
+  "value": "\\ensuremath{[-0.026, +0.127]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, V1, primary, D faces A1+A6x x3; seed_t_lo/hi"
+ },
+ "rvAsixXSeventeenCond": {
+  "value": "\\ensuremath{[+0.039, +0.062]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, V1, primary, D faces A1+A6x x3; cond_rows_lo/hi"
+ },
+ "rvAsixXSeventeenAbove": {
+  "value": "5",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, V1, primary, D faces A1+A6x x3; n_seeds_above_0"
+ },
+ "rvAsixXSeventeenBelow": {
+  "value": "5",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, V1, primary, D faces A1+A6x x3; n_seeds_below_0"
+ },
+ "rvAsixXSeventeenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2017, V1, primary, D faces A1+A6x x3; n_seeds_equal_0"
+ },
+ "rvAsixXMaxAbsSeventeen": {
+  "value": "\\ensuremath{0.000}",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "2017: max over seeds and row rules of |undet_D(A6) - undet_D(A6x)|"
+ },
+ "rvContrastSeventeen": {
+  "value": "\\ensuremath{+0.068}",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "2017 V1 primary: per seed undet_Dplus(headline) - undet_Dplus(stand-in), A_per_seed; mean"
+ },
+ "rvContrastSeventeenT": {
+  "value": "\\ensuremath{[+0.023, +0.113]}",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "2017 V1 primary: per seed undet_Dplus(headline) - undet_Dplus(stand-in), A_per_seed; seed t interval"
+ },
+ "rvContrastSeventeenAbove": {
+  "value": "10",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "2017 V1 primary: per seed undet_Dplus(headline) - undet_Dplus(stand-in), A_per_seed; seeds above 0"
+ },
+ "rvContrastSeventeenBelow": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "2017 V1 primary: per seed undet_Dplus(headline) - undet_Dplus(stand-in), A_per_seed; seeds below 0"
+ },
+ "rvContrastSeventeenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "2017 V1 primary: per seed undet_Dplus(headline) - undet_Dplus(stand-in), A_per_seed; seeds equal to 0"
+ },
+ "rvHeadVoneEighteen": {
+  "value": "\\ensuremath{-0.0005}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V1, row_rule primary, union headline; seed_mean"
+ },
+ "rvHeadVoneEighteenAbs": {
+  "value": "\\ensuremath{0.001}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V1, row_rule primary, union headline; |seed_mean|"
+ },
+ "rvHeadVoneEighteenCI": {
+  "value": "\\ensuremath{[-0.023, +0.020]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V1, row_rule primary, union headline; crossed_boot_lo/hi"
+ },
+ "rvHeadVoneEighteenT": {
+  "value": "\\ensuremath{[-0.025, +0.024]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V1, row_rule primary, union headline; seed_t_lo/hi"
+ },
+ "rvHeadVoneEighteenCond": {
+  "value": "\\ensuremath{[-0.004, +0.003]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V1, row_rule primary, union headline; cond_rows_lo/hi"
+ },
+ "rvHeadVoneEighteenAbove": {
+  "value": "7",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V1, row_rule primary, union headline; n_seeds_above_0"
+ },
+ "rvHeadVoneEighteenBelow": {
+  "value": "3",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V1, row_rule primary, union headline; n_seeds_below_0"
+ },
+ "rvHeadVoneEighteenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V1, row_rule primary, union headline; n_seeds_equal_0"
+ },
+ "rvHeadVoneEighteenD": {
+  "value": "\\ensuremath{0.051}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V1, row_rule primary, union headline; undet_D_seed_mean"
+ },
+ "rvHeadVoneEighteenDplus": {
+  "value": "\\ensuremath{0.050}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V1, row_rule primary, union headline; undet_Dplus_seed_mean"
+ },
+ "rvHeadVoneEighteenPooled": {
+  "value": "\\ensuremath{-0.0005}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V1, row_rule primary, union headline; cell_pooled"
+ },
+ "rvHeadVoneEighteenSD": {
+  "value": "\\ensuremath{0.035}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V1, row_rule primary, union headline; seed_sd"
+ },
+ "rvHeadVoneEighteenMin": {
+  "value": "\\ensuremath{-0.056}",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "dataset 2018, rowset V1, row_rule primary, union headline; min delta over seeds"
+ },
+ "rvHeadVoneEighteenMax": {
+  "value": "\\ensuremath{+0.040}",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "dataset 2018, rowset V1, row_rule primary, union headline; max delta over seeds"
+ },
+ "rvHeadDEighteenMin": {
+  "value": "\\ensuremath{0.000}",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "dataset 2018, rowset V1, row_rule primary, union headline; min undet_D"
+ },
+ "rvHeadDEighteenMax": {
+  "value": "\\ensuremath{0.151}",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "dataset 2018, rowset V1, row_rule primary, union headline; max undet_D"
+ },
+ "rvHeadRowsEighteen": {
+  "value": "985",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V1, row_rule primary, union headline; n_rows_fixed_set"
+ },
+ "rvHeadVzeroEighteen": {
+  "value": "\\ensuremath{-0.0005}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V0, row_rule primary, union headline; seed_mean"
+ },
+ "rvHeadVzeroEighteenAbs": {
+  "value": "\\ensuremath{0.001}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V0, row_rule primary, union headline; |seed_mean|"
+ },
+ "rvHeadVzeroEighteenCI": {
+  "value": "\\ensuremath{[-0.022, +0.020]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V0, row_rule primary, union headline; crossed_boot_lo/hi"
+ },
+ "rvHeadVzeroEighteenT": {
+  "value": "\\ensuremath{[-0.025, +0.024]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V0, row_rule primary, union headline; seed_t_lo/hi"
+ },
+ "rvHeadVzeroEighteenCond": {
+  "value": "\\ensuremath{[-0.004, +0.003]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V0, row_rule primary, union headline; cond_rows_lo/hi"
+ },
+ "rvHeadVzeroEighteenAbove": {
+  "value": "7",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V0, row_rule primary, union headline; n_seeds_above_0"
+ },
+ "rvHeadVzeroEighteenBelow": {
+  "value": "3",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V0, row_rule primary, union headline; n_seeds_below_0"
+ },
+ "rvHeadVzeroEighteenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V0, row_rule primary, union headline; n_seeds_equal_0"
+ },
+ "rvHeadVzeroEighteenD": {
+  "value": "\\ensuremath{0.051}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V0, row_rule primary, union headline; undet_D_seed_mean"
+ },
+ "rvHeadVzeroEighteenDplus": {
+  "value": "\\ensuremath{0.050}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V0, row_rule primary, union headline; undet_Dplus_seed_mean"
+ },
+ "rvHeadVzeroEighteenPooled": {
+  "value": "\\ensuremath{-0.0005}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V0, row_rule primary, union headline; cell_pooled"
+ },
+ "rvHeadVzeroEighteenSD": {
+  "value": "\\ensuremath{0.035}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, rowset V0, row_rule primary, union headline; seed_sd"
+ },
+ "rvHeadVzeroEighteenMin": {
+  "value": "\\ensuremath{-0.056}",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "dataset 2018, rowset V0, row_rule primary, union headline; min delta over seeds"
+ },
+ "rvHeadVzeroEighteenMax": {
+  "value": "\\ensuremath{+0.040}",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "dataset 2018, rowset V0, row_rule primary, union headline; max delta over seeds"
+ },
+ "rvHeadInterEighteen": {
+  "value": "\\ensuremath{-0.0006}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, V1, row_rule intersection_10_seeds, headline; seed_mean"
+ },
+ "rvHeadInterEighteenCI": {
+  "value": "\\ensuremath{[-0.023, +0.020]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, V1, row_rule intersection_10_seeds, headline; crossed_boot_lo/hi"
+ },
+ "rvInterRowsEighteen": {
+  "value": "979",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, V1, row_rule intersection_10_seeds, headline; rows_per_seed"
+ },
+ "rvStandinEighteen": {
+  "value": "\\ensuremath{-0.013}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, V1, primary, stand-in row; seed_mean"
+ },
+ "rvStandinEighteenAbs": {
+  "value": "\\ensuremath{0.013}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, V1, primary, stand-in row; |seed_mean|"
+ },
+ "rvStandinEighteenCI": {
+  "value": "\\ensuremath{[-0.035, +0.007]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, V1, primary, stand-in row; crossed_boot_lo/hi"
+ },
+ "rvStandinEighteenT": {
+  "value": "\\ensuremath{[-0.037, +0.011]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, V1, primary, stand-in row; seed_t_lo/hi"
+ },
+ "rvStandinEighteenCond": {
+  "value": "\\ensuremath{[-0.018, -0.009]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, V1, primary, stand-in row; cond_rows_lo/hi"
+ },
+ "rvStandinEighteenAbove": {
+  "value": "5",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, V1, primary, stand-in row; n_seeds_above_0"
+ },
+ "rvStandinEighteenBelow": {
+  "value": "5",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, V1, primary, stand-in row; n_seeds_below_0"
+ },
+ "rvStandinEighteenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, V1, primary, stand-in row; n_seeds_equal_0"
+ },
+ "rvStandinEighteenDplus": {
+  "value": "\\ensuremath{0.038}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, V1, primary, stand-in row; undet_Dplus_seed_mean"
+ },
+ "rvAsixXEighteen": {
+  "value": "\\ensuremath{-0.0005}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, V1, primary, D faces A1+A6x x3; seed_mean"
+ },
+ "rvAsixXEighteenAbs": {
+  "value": "\\ensuremath{0.001}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, V1, primary, D faces A1+A6x x3; |seed_mean|"
+ },
+ "rvAsixXEighteenCI": {
+  "value": "\\ensuremath{[-0.022, +0.020]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, V1, primary, D faces A1+A6x x3; crossed_boot_lo/hi"
+ },
+ "rvAsixXEighteenT": {
+  "value": "\\ensuremath{[-0.025, +0.024]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, V1, primary, D faces A1+A6x x3; seed_t_lo/hi"
+ },
+ "rvAsixXEighteenCond": {
+  "value": "\\ensuremath{[-0.004, +0.003]}",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, V1, primary, D faces A1+A6x x3; cond_rows_lo/hi"
+ },
+ "rvAsixXEighteenAbove": {
+  "value": "7",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, V1, primary, D faces A1+A6x x3; n_seeds_above_0"
+ },
+ "rvAsixXEighteenBelow": {
+  "value": "3",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, V1, primary, D faces A1+A6x x3; n_seeds_below_0"
+ },
+ "rvAsixXEighteenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/A_headline.csv",
+  "selection": "dataset 2018, V1, primary, D faces A1+A6x x3; n_seeds_equal_0"
+ },
+ "rvAsixXMaxAbsEighteen": {
+  "value": "\\ensuremath{0.000}",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "2018: max over seeds and row rules of |undet_D(A6) - undet_D(A6x)|"
+ },
+ "rvContrastEighteen": {
+  "value": "\\ensuremath{+0.012}",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "2018 V1 primary: per seed undet_Dplus(headline) - undet_Dplus(stand-in), A_per_seed; mean"
+ },
+ "rvContrastEighteenT": {
+  "value": "\\ensuremath{[+0.002, +0.023]}",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "2018 V1 primary: per seed undet_Dplus(headline) - undet_Dplus(stand-in), A_per_seed; seed t interval"
+ },
+ "rvContrastEighteenAbove": {
+  "value": "6",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "2018 V1 primary: per seed undet_Dplus(headline) - undet_Dplus(stand-in), A_per_seed; seeds above 0"
+ },
+ "rvContrastEighteenBelow": {
+  "value": "1",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "2018 V1 primary: per seed undet_Dplus(headline) - undet_Dplus(stand-in), A_per_seed; seeds below 0"
+ },
+ "rvContrastEighteenEqual": {
+  "value": "3",
+  "source": "results_rev2/cpu/final/A_per_seed.csv",
+  "selection": "2018 V1 primary: per seed undet_Dplus(headline) - undet_Dplus(stand-in), A_per_seed; seeds equal to 0"
+ },
+ "rvSeedShareSeventeen": {
+  "value": "97\\%",
+  "source": "results_rev2/cpu/final/A_variance_components.csv",
+  "selection": "2017 V1 primary; share_seed in percent"
+ },
+ "rvSeedShareEighteen": {
+  "value": "96\\%",
+  "source": "results_rev2/cpu/final/A_variance_components.csv",
+  "selection": "2018 V1 primary; share_seed in percent"
+ },
+ "rvExclRowsSeventeen": {
+  "value": "1",
+  "source": "results_rev2/cpu/final/A_exclusions_per_seed_class.csv",
+  "selection": "2017 V1: sum of dropped_misclassified"
+ },
+ "rvExclSeedsSeventeen": {
+  "value": "seed 4",
+  "source": "results_rev2/cpu/final/A_exclusions_per_seed_class.csv",
+  "selection": "2017 V1: seeds with a dropped row"
+ },
+ "rvExclClassesSeventeen": {
+  "value": "DoS GoldenEye",
+  "source": "results_rev2/cpu/final/A_exclusions_per_seed_class.csv",
+  "selection": "2017 V1: classes with a dropped row"
+ },
+ "rvExclSlowlorisSeventeen": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/A_exclusions_per_seed_class.csv",
+  "selection": "2017 V1: dropped DoS Slowloris rows over seeds"
+ },
+ "rvExclRowsEighteen": {
+  "value": "10",
+  "source": "results_rev2/cpu/final/A_exclusions_per_seed_class.csv",
+  "selection": "2018 V1: sum of dropped_misclassified"
+ },
+ "rvExclSeedsEighteen": {
+  "value": "seeds 8 and 9",
+  "source": "results_rev2/cpu/final/A_exclusions_per_seed_class.csv",
+  "selection": "2018 V1: seeds with a dropped row"
+ },
+ "rvExclClassesEighteen": {
+  "value": "DoS GoldenEye and web attack",
+  "source": "results_rev2/cpu/final/A_exclusions_per_seed_class.csv",
+  "selection": "2018 V1: classes with a dropped row"
+ },
+ "rvExclSlowlorisEighteen": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/A_exclusions_per_seed_class.csv",
+  "selection": "2018 V1: dropped DoS Slowloris rows over seeds"
+ },
+ "rvDrawTwoSeventeen": {
+  "value": "\\ensuremath{+0.115}",
+  "source": "results_rev2/cpu/final/B_second_draw.csv",
+  "selection": "2017 draw 2; seed_mean"
+ },
+ "rvDrawTwoSeventeenCond": {
+  "value": "\\ensuremath{[+0.097, +0.133]}",
+  "source": "results_rev2/cpu/final/B_second_draw.csv",
+  "selection": "2017 draw 2; cond_rows_lo/hi"
+ },
+ "rvDrawTwoSeventeenRows": {
+  "value": "771",
+  "source": "results_rev2/cpu/final/B_second_draw.csv",
+  "selection": "2017 draw 2; n_rows_fixed_set"
+ },
+ "rvDrawTwoSeventeenSeeds": {
+  "value": "\\ensuremath{+0.143 / +0.009 / +0.193}",
+  "source": "results_rev2/cpu/final/B_second_draw.csv",
+  "selection": "2017 draw 2; per_seed"
+ },
+ "rvDrawOneLikeSeventeen": {
+  "value": "\\ensuremath{+0.109}",
+  "source": "results_rev2/cpu/final/B_second_draw.csv",
+  "selection": "2017 draw 1, classes of draw 2; seed_mean"
+ },
+ "rvDrawOneLikeSeventeenSeeds": {
+  "value": "\\ensuremath{+0.136 / +0.007 / +0.185}",
+  "source": "results_rev2/cpu/final/B_second_draw.csv",
+  "selection": "2017 draw 1, classes of draw 2; per_seed"
+ },
+ "rvDrawOneLikeSeventeenRows": {
+  "value": "757",
+  "source": "results_rev2/cpu/final/B_second_draw.csv",
+  "selection": "2017 draw 1 like for like; rows"
+ },
+ "rvDrawOneAllSeventeen": {
+  "value": "\\ensuremath{+0.075}",
+  "source": "results_rev2/cpu/final/B_second_draw.csv",
+  "selection": "2017 draw 1, all classes; seed_mean"
+ },
+ "rvDrawDiffSeventeen": {
+  "value": "\\ensuremath{+0.006}",
+  "source": "results_rev2/cpu/final/B_draw_agreement.csv",
+  "selection": "B_draw_agreement 2017; mean_diff"
+ },
+ "rvDrawDiffSeventeenCond": {
+  "value": "\\ensuremath{[-0.019, +0.030]}",
+  "source": "results_rev2/cpu/final/B_draw_agreement.csv",
+  "selection": "B_draw_agreement 2017; cond_rows_lo/hi"
+ },
+ "rvDrawDiffSeventeenT": {
+  "value": "\\ensuremath{[-0.002, +0.013]}",
+  "source": "results_rev2/cpu/final/B_draw_agreement.csv",
+  "selection": "B_draw_agreement 2017; seed_t"
+ },
+ "rvDrawSameSignSeventeen": {
+  "value": "3",
+  "source": "results_rev2/cpu/final/B_draw_agreement.csv",
+  "selection": "B_draw_agreement 2017; same_sign_seeds (count)"
+ },
+ "rvDrawTwoEighteen": {
+  "value": "\\ensuremath{+0.005}",
+  "source": "results_rev2/cpu/final/B_second_draw.csv",
+  "selection": "2018 draw 2; seed_mean"
+ },
+ "rvDrawTwoEighteenCond": {
+  "value": "\\ensuremath{[-0.001, +0.012]}",
+  "source": "results_rev2/cpu/final/B_second_draw.csv",
+  "selection": "2018 draw 2; cond_rows_lo/hi"
+ },
+ "rvDrawTwoEighteenRows": {
+  "value": "866",
+  "source": "results_rev2/cpu/final/B_second_draw.csv",
+  "selection": "2018 draw 2; n_rows_fixed_set"
+ },
+ "rvDrawTwoEighteenSeeds": {
+  "value": "\\ensuremath{-0.048 / +0.039 / +0.025}",
+  "source": "results_rev2/cpu/final/B_second_draw.csv",
+  "selection": "2018 draw 2; per_seed"
+ },
+ "rvDrawOneLikeEighteen": {
+  "value": "\\ensuremath{+0.010}",
+  "source": "results_rev2/cpu/final/B_second_draw.csv",
+  "selection": "2018 draw 1, classes of draw 2; seed_mean"
+ },
+ "rvDrawOneLikeEighteenSeeds": {
+  "value": "\\ensuremath{-0.054 / +0.043 / +0.040}",
+  "source": "results_rev2/cpu/final/B_second_draw.csv",
+  "selection": "2018 draw 1, classes of draw 2; per_seed"
+ },
+ "rvDrawOneLikeEighteenRows": {
+  "value": "900",
+  "source": "results_rev2/cpu/final/B_second_draw.csv",
+  "selection": "2018 draw 1 like for like; rows"
+ },
+ "rvDrawOneAllEighteen": {
+  "value": "\\ensuremath{+0.009}",
+  "source": "results_rev2/cpu/final/B_second_draw.csv",
+  "selection": "2018 draw 1, all classes; seed_mean"
+ },
+ "rvDrawDiffEighteen": {
+  "value": "\\ensuremath{-0.004}",
+  "source": "results_rev2/cpu/final/B_draw_agreement.csv",
+  "selection": "B_draw_agreement 2018; mean_diff"
+ },
+ "rvDrawDiffEighteenCond": {
+  "value": "\\ensuremath{[-0.014, +0.005]}",
+  "source": "results_rev2/cpu/final/B_draw_agreement.csv",
+  "selection": "B_draw_agreement 2018; cond_rows_lo/hi"
+ },
+ "rvDrawDiffEighteenT": {
+  "value": "\\ensuremath{[-0.030, +0.021]}",
+  "source": "results_rev2/cpu/final/B_draw_agreement.csv",
+  "selection": "B_draw_agreement 2018; seed_t"
+ },
+ "rvDrawSameSignEighteen": {
+  "value": "3",
+  "source": "results_rev2/cpu/final/B_draw_agreement.csv",
+  "selection": "B_draw_agreement 2018; same_sign_seeds (count)"
+ },
+ "rvDrawTwoSlowlorisEighteen": {
+  "value": "116",
+  "source": "results_rev2/cpu/final/B_second_draw_per_class.csv",
+  "selection": "2018 draw 2 DoS Slowloris rows_per_seed"
+ },
+ "rvDrawSshOne": {
+  "value": "\\ensuremath{+0.416}",
+  "source": "results_rev2/cpu/final/B_second_draw_per_class.csv",
+  "selection": "2017 SSH-Patator draw 1 delta"
+ },
+ "rvDrawSshTwo": {
+  "value": "\\ensuremath{+0.438}",
+  "source": "results_rev2/cpu/final/B_second_draw_per_class.csv",
+  "selection": "2017 SSH-Patator draw 2 delta"
+ },
+ "rvBsubBAdaptSeventeen": {
+  "value": "\\ensuremath{0.205}",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2017 V1 subset b adaptive: A1 + B_b x3; seed_mean"
+ },
+ "rvBsubBAdaptSeventeenCond": {
+  "value": "\\ensuremath{[+0.177, +0.236]}",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2017 V1 subset b adaptive: A1 + B_b x3; cond"
+ },
+ "rvBsubBScoredSeventeen": {
+  "value": "\\ensuremath{0.150}",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2017 V1 subset b non-adaptive (original): A1 + A6 x3; seed_mean"
+ },
+ "rvBsubBScoredSeventeenCond": {
+  "value": "\\ensuremath{[+0.126, +0.175]}",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2017 V1 subset b non-adaptive (original): A1 + A6 x3; cond"
+ },
+ "rvBsubDSeventeen": {
+  "value": "\\ensuremath{0.263}",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2017 V1 subset D: A1 + A6 x3; seed_mean"
+ },
+ "rvBsubDSeventeenCond": {
+  "value": "\\ensuremath{[+0.225, +0.303]}",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2017 V1 subset D: A1 + A6 x3; cond"
+ },
+ "rvBsubDplusStandinSeventeen": {
+  "value": "\\ensuremath{0.226}",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2017 V1 subset D+ stand-in (Table 5): A1 + A8 x3; seed_mean"
+ },
+ "rvBsubDplusStandinSeventeenCond": {
+  "value": "\\ensuremath{[+0.195, +0.257]}",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2017 V1 subset D+ stand-in (Table 5): A1 + A8 x3; cond"
+ },
+ "rvBsubDplusExactSeventeen": {
+  "value": "\\ensuremath{0.352}",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2017 V1 subset D+ exact: A1 + A8x x3; seed_mean"
+ },
+ "rvBsubDplusExactSeventeenCond": {
+  "value": "\\ensuremath{[+0.311, +0.393]}",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2017 V1 subset D+ exact: A1 + A8x x3; cond"
+ },
+ "rvBsubRowsSeventeen": {
+  "value": "307",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2017 V1 subset; n_rows_fixed_set"
+ },
+ "rvBsubRowsVzeroSeventeen": {
+  "value": "350",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2017 V0 subset; n_rows_fixed_set"
+ },
+ "rvBsubMinusDSeventeen": {
+  "value": "\\ensuremath{-0.058}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus D: A1 + A6 x3; seed_mean"
+ },
+ "rvBsubMinusDSeventeenAbs": {
+  "value": "\\ensuremath{0.058}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus D: A1 + A6 x3; |seed_mean|"
+ },
+ "rvBsubMinusDSeventeenT": {
+  "value": "\\ensuremath{[-0.343, +0.227]}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus D: A1 + A6 x3; seed_t_lo/hi"
+ },
+ "rvBsubMinusDSeventeenCond": {
+  "value": "\\ensuremath{[-0.096, -0.021]}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus D: A1 + A6 x3; cond_rows_lo/hi"
+ },
+ "rvBsubMinusDSeventeenAbove": {
+  "value": "1",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus D: A1 + A6 x3; n_seeds_above_0"
+ },
+ "rvBsubMinusDSeventeenBelow": {
+  "value": "2",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus D: A1 + A6 x3; n_seeds_below_0"
+ },
+ "rvBsubMinusDSeventeenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus D: A1 + A6 x3; n_seeds_equal_0"
+ },
+ "rvBsubMinusDplusSeventeen": {
+  "value": "\\ensuremath{-0.147}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus D+ exact: A1 + A8x x3; seed_mean"
+ },
+ "rvBsubMinusDplusSeventeenAbs": {
+  "value": "\\ensuremath{0.147}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus D+ exact: A1 + A8x x3; |seed_mean|"
+ },
+ "rvBsubMinusDplusSeventeenT": {
+  "value": "\\ensuremath{[-0.572, +0.279]}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus D+ exact: A1 + A8x x3; seed_t_lo/hi"
+ },
+ "rvBsubMinusDplusSeventeenCond": {
+  "value": "\\ensuremath{[-0.179, -0.113]}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus D+ exact: A1 + A8x x3; cond_rows_lo/hi"
+ },
+ "rvBsubMinusDplusSeventeenAbove": {
+  "value": "1",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus D+ exact: A1 + A8x x3; n_seeds_above_0"
+ },
+ "rvBsubMinusDplusSeventeenBelow": {
+  "value": "2",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus D+ exact: A1 + A8x x3; n_seeds_below_0"
+ },
+ "rvBsubMinusDplusSeventeenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus D+ exact: A1 + A8x x3; n_seeds_equal_0"
+ },
+ "rvBsubMinusStandinSeventeen": {
+  "value": "\\ensuremath{-0.021}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus D+ stand-in (Table 5): A1 + A8 x3; seed_mean"
+ },
+ "rvBsubMinusStandinSeventeenAbs": {
+  "value": "\\ensuremath{0.021}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus D+ stand-in (Table 5): A1 + A8 x3; |seed_mean|"
+ },
+ "rvBsubMinusStandinSeventeenT": {
+  "value": "\\ensuremath{[-0.467, +0.426]}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus D+ stand-in (Table 5): A1 + A8 x3; seed_t_lo/hi"
+ },
+ "rvBsubMinusStandinSeventeenCond": {
+  "value": "\\ensuremath{[-0.049, +0.008]}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus D+ stand-in (Table 5): A1 + A8 x3; cond_rows_lo/hi"
+ },
+ "rvBsubMinusStandinSeventeenAbove": {
+  "value": "2",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus D+ stand-in (Table 5): A1 + A8 x3; n_seeds_above_0"
+ },
+ "rvBsubMinusStandinSeventeenBelow": {
+  "value": "1",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus D+ stand-in (Table 5): A1 + A8 x3; n_seeds_below_0"
+ },
+ "rvBsubMinusStandinSeventeenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus D+ stand-in (Table 5): A1 + A8 x3; n_seeds_equal_0"
+ },
+ "rvBsubMinusScoredSeventeen": {
+  "value": "\\ensuremath{+0.055}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus b non-adaptive (original): A1 + A6 x3; seed_mean"
+ },
+ "rvBsubMinusScoredSeventeenAbs": {
+  "value": "\\ensuremath{0.055}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus b non-adaptive (original): A1 + A6 x3; |seed_mean|"
+ },
+ "rvBsubMinusScoredSeventeenT": {
+  "value": "\\ensuremath{[-0.112, +0.223]}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus b non-adaptive (original): A1 + A6 x3; seed_t_lo/hi"
+ },
+ "rvBsubMinusScoredSeventeenCond": {
+  "value": "\\ensuremath{[+0.031, +0.080]}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus b non-adaptive (original): A1 + A6 x3; cond_rows_lo/hi"
+ },
+ "rvBsubMinusScoredSeventeenAbove": {
+  "value": "2",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus b non-adaptive (original): A1 + A6 x3; n_seeds_above_0"
+ },
+ "rvBsubMinusScoredSeventeenBelow": {
+  "value": "1",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus b non-adaptive (original): A1 + A6 x3; n_seeds_below_0"
+ },
+ "rvBsubMinusScoredSeventeenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2017 V1 b adaptive minus b non-adaptive (original): A1 + A6 x3; n_seeds_equal_0"
+ },
+ "rvBsubSuccSeventeenMin": {
+  "value": "\\ensuremath{0.508}",
+  "source": "results_rev2/cpu/final/C_bsubset_rates.csv",
+  "selection": "2017 V1: min over settings of the seed-mean success"
+ },
+ "rvBsubSuccSeventeenMax": {
+  "value": "\\ensuremath{0.654}",
+  "source": "results_rev2/cpu/final/C_bsubset_rates.csv",
+  "selection": "2017 V1: max over settings"
+ },
+ "rvBsubBAdaptEighteen": {
+  "value": "\\ensuremath{0.004}",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2018 V1 subset b adaptive: A1 + B_b x3; seed_mean"
+ },
+ "rvBsubBAdaptEighteenCond": {
+  "value": "\\ensuremath{[+0.001, +0.008]}",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2018 V1 subset b adaptive: A1 + B_b x3; cond"
+ },
+ "rvBsubBScoredEighteen": {
+  "value": "\\ensuremath{0.002}",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2018 V1 subset b non-adaptive (original): A1 + A6 x3; seed_mean"
+ },
+ "rvBsubBScoredEighteenCond": {
+  "value": "\\ensuremath{[+0.000, +0.005]}",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2018 V1 subset b non-adaptive (original): A1 + A6 x3; cond"
+ },
+ "rvBsubDEighteen": {
+  "value": "\\ensuremath{0.022}",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2018 V1 subset D: A1 + A6 x3; seed_mean"
+ },
+ "rvBsubDEighteenCond": {
+  "value": "\\ensuremath{[+0.014, +0.030]}",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2018 V1 subset D: A1 + A6 x3; cond"
+ },
+ "rvBsubDplusStandinEighteen": {
+  "value": "\\ensuremath{0.018}",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2018 V1 subset D+ stand-in (Table 5): A1 + A8 x3; seed_mean"
+ },
+ "rvBsubDplusStandinEighteenCond": {
+  "value": "\\ensuremath{[+0.009, +0.029]}",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2018 V1 subset D+ stand-in (Table 5): A1 + A8 x3; cond"
+ },
+ "rvBsubDplusExactEighteen": {
+  "value": "\\ensuremath{0.029}",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2018 V1 subset D+ exact: A1 + A8x x3; seed_mean"
+ },
+ "rvBsubDplusExactEighteenCond": {
+  "value": "\\ensuremath{[+0.018, +0.041]}",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2018 V1 subset D+ exact: A1 + A8x x3; cond"
+ },
+ "rvBsubRowsEighteen": {
+  "value": "350",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2018 V1 subset; n_rows_fixed_set"
+ },
+ "rvBsubRowsVzeroEighteen": {
+  "value": "350",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "2018 V0 subset; n_rows_fixed_set"
+ },
+ "rvBsubMinusDEighteen": {
+  "value": "\\ensuremath{-0.018}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus D: A1 + A6 x3; seed_mean"
+ },
+ "rvBsubMinusDEighteenAbs": {
+  "value": "\\ensuremath{0.018}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus D: A1 + A6 x3; |seed_mean|"
+ },
+ "rvBsubMinusDEighteenT": {
+  "value": "\\ensuremath{[-0.090, +0.054]}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus D: A1 + A6 x3; seed_t_lo/hi"
+ },
+ "rvBsubMinusDEighteenCond": {
+  "value": "\\ensuremath{[-0.028, -0.009]}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus D: A1 + A6 x3; cond_rows_lo/hi"
+ },
+ "rvBsubMinusDEighteenAbove": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus D: A1 + A6 x3; n_seeds_above_0"
+ },
+ "rvBsubMinusDEighteenBelow": {
+  "value": "2",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus D: A1 + A6 x3; n_seeds_below_0"
+ },
+ "rvBsubMinusDEighteenEqual": {
+  "value": "1",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus D: A1 + A6 x3; n_seeds_equal_0"
+ },
+ "rvBsubMinusDplusEighteen": {
+  "value": "\\ensuremath{-0.025}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus D+ exact: A1 + A8x x3; seed_mean"
+ },
+ "rvBsubMinusDplusEighteenAbs": {
+  "value": "\\ensuremath{0.025}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus D+ exact: A1 + A8x x3; |seed_mean|"
+ },
+ "rvBsubMinusDplusEighteenT": {
+  "value": "\\ensuremath{[-0.085, +0.036]}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus D+ exact: A1 + A8x x3; seed_t_lo/hi"
+ },
+ "rvBsubMinusDplusEighteenCond": {
+  "value": "\\ensuremath{[-0.038, -0.013]}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus D+ exact: A1 + A8x x3; cond_rows_lo/hi"
+ },
+ "rvBsubMinusDplusEighteenAbove": {
+  "value": "1",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus D+ exact: A1 + A8x x3; n_seeds_above_0"
+ },
+ "rvBsubMinusDplusEighteenBelow": {
+  "value": "2",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus D+ exact: A1 + A8x x3; n_seeds_below_0"
+ },
+ "rvBsubMinusDplusEighteenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus D+ exact: A1 + A8x x3; n_seeds_equal_0"
+ },
+ "rvBsubMinusStandinEighteen": {
+  "value": "\\ensuremath{-0.014}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus D+ stand-in (Table 5): A1 + A8 x3; seed_mean"
+ },
+ "rvBsubMinusStandinEighteenAbs": {
+  "value": "\\ensuremath{0.014}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus D+ stand-in (Table 5): A1 + A8 x3; |seed_mean|"
+ },
+ "rvBsubMinusStandinEighteenT": {
+  "value": "\\ensuremath{[-0.052, +0.023]}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus D+ stand-in (Table 5): A1 + A8 x3; seed_t_lo/hi"
+ },
+ "rvBsubMinusStandinEighteenCond": {
+  "value": "\\ensuremath{[-0.025, -0.005]}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus D+ stand-in (Table 5): A1 + A8 x3; cond_rows_lo/hi"
+ },
+ "rvBsubMinusStandinEighteenAbove": {
+  "value": "1",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus D+ stand-in (Table 5): A1 + A8 x3; n_seeds_above_0"
+ },
+ "rvBsubMinusStandinEighteenBelow": {
+  "value": "2",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus D+ stand-in (Table 5): A1 + A8 x3; n_seeds_below_0"
+ },
+ "rvBsubMinusStandinEighteenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus D+ stand-in (Table 5): A1 + A8 x3; n_seeds_equal_0"
+ },
+ "rvBsubMinusScoredEighteen": {
+  "value": "\\ensuremath{+0.002}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus b non-adaptive (original): A1 + A6 x3; seed_mean"
+ },
+ "rvBsubMinusScoredEighteenAbs": {
+  "value": "\\ensuremath{0.002}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus b non-adaptive (original): A1 + A6 x3; |seed_mean|"
+ },
+ "rvBsubMinusScoredEighteenT": {
+  "value": "\\ensuremath{[-0.009, +0.013]}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus b non-adaptive (original): A1 + A6 x3; seed_t_lo/hi"
+ },
+ "rvBsubMinusScoredEighteenCond": {
+  "value": "\\ensuremath{[-0.003, +0.007]}",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus b non-adaptive (original): A1 + A6 x3; cond_rows_lo/hi"
+ },
+ "rvBsubMinusScoredEighteenAbove": {
+  "value": "2",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus b non-adaptive (original): A1 + A6 x3; n_seeds_above_0"
+ },
+ "rvBsubMinusScoredEighteenBelow": {
+  "value": "1",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus b non-adaptive (original): A1 + A6 x3; n_seeds_below_0"
+ },
+ "rvBsubMinusScoredEighteenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/C_bsubset_differences.csv",
+  "selection": "2018 V1 b adaptive minus b non-adaptive (original): A1 + A6 x3; n_seeds_equal_0"
+ },
+ "rvBsubSuccEighteenMin": {
+  "value": "\\ensuremath{0.352}",
+  "source": "results_rev2/cpu/final/C_bsubset_rates.csv",
+  "selection": "2018 V1: min over settings of the seed-mean success"
+ },
+ "rvBsubSuccEighteenMax": {
+  "value": "\\ensuremath{0.622}",
+  "source": "results_rev2/cpu/final/C_bsubset_rates.csv",
+  "selection": "2018 V1: max over settings"
+ },
+ "rvBsubPerClass": {
+  "value": "50",
+  "source": "results_rev2/cpu/final/E_bsubset_checks.csv",
+  "selection": "rows per class of the b subset (per_class)"
+ },
+ "rvPilotFailTwentyFiveReserved": {
+  "value": "\\ensuremath{8.10}",
+  "source": "results_rev2/stage9/adaptive_bsubset/2017/bpilot_chunk25_20261202_1609_failed.csv",
+  "selection": "max_reserved_gb"
+ },
+ "rvPilotFailTwentyFiveShared": {
+  "value": "\\ensuremath{1.01}",
+  "source": "results_rev2/stage9/adaptive_bsubset/2017/bpilot_chunk25_20261202_1609_failed.csv",
+  "selection": "shared_gb_max"
+ },
+ "rvPilotFailTwentyFiveChunk": {
+  "value": "25",
+  "source": "results_rev2/stage9/adaptive_bsubset/2017/bpilot_chunk25_20261202_1609_failed.csv",
+  "selection": "chunk"
+ },
+ "rvPilotFailTenReserved": {
+  "value": "\\ensuremath{7.54}",
+  "source": "results_rev2/stage9/adaptive_bsubset/2017/bpilot_chunk10_20261202_1612_failed.csv",
+  "selection": "max_reserved_gb"
+ },
+ "rvPilotFailTenShared": {
+  "value": "\\ensuremath{0.45}",
+  "source": "results_rev2/stage9/adaptive_bsubset/2017/bpilot_chunk10_20261202_1612_failed.csv",
+  "selection": "shared_gb_max"
+ },
+ "rvPilotFailTenChunk": {
+  "value": "10",
+  "source": "results_rev2/stage9/adaptive_bsubset/2017/bpilot_chunk10_20261202_1612_failed.csv",
+  "selection": "chunk"
+ },
+ "rvPilotPassSeventeenReserved": {
+  "value": "\\ensuremath{5.02}",
+  "source": "results_rev2/stage9/adaptive_bsubset/2017/bpilot_chunk25.csv",
+  "selection": "max_reserved_gb"
+ },
+ "rvPilotPassSeventeenShared": {
+  "value": "\\ensuremath{0.08}",
+  "source": "results_rev2/stage9/adaptive_bsubset/2017/bpilot_chunk25.csv",
+  "selection": "shared_gb_max"
+ },
+ "rvPilotPassSeventeenChunk": {
+  "value": "25",
+  "source": "results_rev2/stage9/adaptive_bsubset/2017/bpilot_chunk25.csv",
+  "selection": "chunk"
+ },
+ "rvPilotPassEighteenReserved": {
+  "value": "\\ensuremath{5.00}",
+  "source": "results_rev2/stage9/adaptive_bsubset/2018/bpilot_chunk25.csv",
+  "selection": "max_reserved_gb"
+ },
+ "rvPilotPassEighteenShared": {
+  "value": "\\ensuremath{0.08}",
+  "source": "results_rev2/stage9/adaptive_bsubset/2018/bpilot_chunk25.csv",
+  "selection": "shared_gb_max"
+ },
+ "rvPilotPassEighteenChunk": {
+  "value": "25",
+  "source": "results_rev2/stage9/adaptive_bsubset/2018/bpilot_chunk25.csv",
+  "selection": "chunk"
+ },
+ "rvPilotLimShared": {
+  "value": "\\ensuremath{0.5}",
+  "source": "src_rev2/stage9c_a8x.py",
+  "selection": "LIM_SHARED_GB (pilot gate, line 'LIM_SHARED_GB, LIM_RESERVED_GB, STOP_SHARED_GB, STOP_POLLS = 0.5, 6.5, 1.0, 3')"
+ },
+ "rvPilotLimReserved": {
+  "value": "\\ensuremath{6.5}",
+  "source": "src_rev2/stage9c_a8x.py",
+  "selection": "LIM_RESERVED_GB (pilot gate, line 'LIM_SHARED_GB, LIM_RESERVED_GB, STOP_SHARED_GB, STOP_POLLS = 0.5, 6.5, 1.0, 3')"
+ },
+ "rvPilotStopShared": {
+  "value": "\\ensuremath{1.0}",
+  "source": "src_rev2/stage9c_a8x.py",
+  "selection": "STOP_SHARED_GB (pilot gate, line 'LIM_SHARED_GB, LIM_RESERVED_GB, STOP_SHARED_GB, STOP_POLLS = 0.5, 6.5, 1.0, 3')"
+ },
+ "rvBsubRuns": {
+  "value": "18",
+  "source": "results_rev2/stage9/adaptive_bsubset",
+  "selection": "number of rows_B_b_*.parquet files"
+ },
+ "rvBsubRowsAll": {
+  "value": "6{,}300",
+  "source": "results_rev2/stage9/adaptive_bsubset",
+  "selection": "rows over all rows_B_b_*.parquet files"
+ },
+ "rvBsubInvalid": {
+  "value": "0",
+  "source": "results_rev2/stage9/adaptive_bsubset",
+  "selection": "rows with valid False"
+ },
+ "rvGsStandinSamples": {
+  "value": "8",
+  "source": "src_rev2/stage9b_dplus_adaptive.py",
+  "selection": "GS_M (GradientSHAP samples of the stand-in attacker of b)"
+ },
+ "rvBsubRowsPerSeed": {
+  "value": "350",
+  "source": "results_rev2/cpu/final/C_bsubset_unions.csv",
+  "selection": "V0 subset n_rows_fixed_set (rows per seed)"
+ },
+ "rvBsubAttackShared": {
+  "value": "\\ensuremath{0.08}",
+  "source": "results_rev2/stage9/adaptive_bsubset/memlog.csv",
+  "selection": "max shared_gb, phase attack"
+ },
+ "rvBsubAttackReserved": {
+  "value": "\\ensuremath{5.48}",
+  "source": "results_rev2/stage9/adaptive_bsubset/memlog.csv",
+  "selection": "max reserved_gb, phase attack"
+ },
+ "rvBsubHours": {
+  "value": "\\ensuremath{5.0}",
+  "source": "results_rev2/stage9/adaptive_bsubset/log_attack.txt",
+  "selection": "finished attack in ... s, in hours"
+ },
+ "rvFprLow": {
+  "value": "1\\%",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "smallest fpr_target"
+ },
+ "rvFprMain": {
+  "value": "5\\%",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "middle fpr_target"
+ },
+ "rvFprHigh": {
+  "value": "10\\%",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "largest fpr_target"
+ },
+ "rvFprLowDSeventeen": {
+  "value": "\\ensuremath{0.012}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2017 D target 0.01; pooled_fpr"
+ },
+ "rvFprLowDSeventeenCI": {
+  "value": "\\ensuremath{[0.010, 0.015]}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2017 D target 0.01; pooled_cp_lo/hi (Clopper-Pearson)"
+ },
+ "rvFprMainDSeventeen": {
+  "value": "\\ensuremath{0.052}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2017 D target 0.05; pooled_fpr"
+ },
+ "rvFprMainDSeventeenCI": {
+  "value": "\\ensuremath{[0.048, 0.056]}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2017 D target 0.05; pooled_cp_lo/hi (Clopper-Pearson)"
+ },
+ "rvFprHighDSeventeen": {
+  "value": "\\ensuremath{0.107}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2017 D target 0.1; pooled_fpr"
+ },
+ "rvFprHighDSeventeenCI": {
+  "value": "\\ensuremath{[0.101, 0.113]}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2017 D target 0.1; pooled_cp_lo/hi (Clopper-Pearson)"
+ },
+ "rvFprLowDplusSeventeen": {
+  "value": "\\ensuremath{0.011}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2017 Dplus target 0.01; pooled_fpr"
+ },
+ "rvFprLowDplusSeventeenCI": {
+  "value": "\\ensuremath{[0.009, 0.014]}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2017 Dplus target 0.01; pooled_cp_lo/hi (Clopper-Pearson)"
+ },
+ "rvFprMainDplusSeventeen": {
+  "value": "\\ensuremath{0.052}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2017 Dplus target 0.05; pooled_fpr"
+ },
+ "rvFprMainDplusSeventeenCI": {
+  "value": "\\ensuremath{[0.048, 0.057]}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2017 Dplus target 0.05; pooled_cp_lo/hi (Clopper-Pearson)"
+ },
+ "rvFprHighDplusSeventeen": {
+  "value": "\\ensuremath{0.104}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2017 Dplus target 0.1; pooled_fpr"
+ },
+ "rvFprHighDplusSeventeenCI": {
+  "value": "\\ensuremath{[0.098, 0.110]}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2017 Dplus target 0.1; pooled_cp_lo/hi (Clopper-Pearson)"
+ },
+ "rvFprNegSeventeen": {
+  "value": "10{,}000",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2017 D 5%: pooled_n (test negatives over seeds)"
+ },
+ "rvFprLowDEighteen": {
+  "value": "\\ensuremath{0.010}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2018 D target 0.01; pooled_fpr"
+ },
+ "rvFprLowDEighteenCI": {
+  "value": "\\ensuremath{[0.008, 0.012]}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2018 D target 0.01; pooled_cp_lo/hi (Clopper-Pearson)"
+ },
+ "rvFprMainDEighteen": {
+  "value": "\\ensuremath{0.052}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2018 D target 0.05; pooled_fpr"
+ },
+ "rvFprMainDEighteenCI": {
+  "value": "\\ensuremath{[0.048, 0.056]}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2018 D target 0.05; pooled_cp_lo/hi (Clopper-Pearson)"
+ },
+ "rvFprHighDEighteen": {
+  "value": "\\ensuremath{0.106}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2018 D target 0.1; pooled_fpr"
+ },
+ "rvFprHighDEighteenCI": {
+  "value": "\\ensuremath{[0.100, 0.113]}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2018 D target 0.1; pooled_cp_lo/hi (Clopper-Pearson)"
+ },
+ "rvFprLowDplusEighteen": {
+  "value": "\\ensuremath{0.010}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2018 Dplus target 0.01; pooled_fpr"
+ },
+ "rvFprLowDplusEighteenCI": {
+  "value": "\\ensuremath{[0.008, 0.012]}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2018 Dplus target 0.01; pooled_cp_lo/hi (Clopper-Pearson)"
+ },
+ "rvFprMainDplusEighteen": {
+  "value": "\\ensuremath{0.047}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2018 Dplus target 0.05; pooled_fpr"
+ },
+ "rvFprMainDplusEighteenCI": {
+  "value": "\\ensuremath{[0.043, 0.051]}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2018 Dplus target 0.05; pooled_cp_lo/hi (Clopper-Pearson)"
+ },
+ "rvFprHighDplusEighteen": {
+  "value": "\\ensuremath{0.101}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2018 Dplus target 0.1; pooled_fpr"
+ },
+ "rvFprHighDplusEighteenCI": {
+  "value": "\\ensuremath{[0.095, 0.107]}",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2018 Dplus target 0.1; pooled_cp_lo/hi (Clopper-Pearson)"
+ },
+ "rvFprNegEighteen": {
+  "value": "10{,}000",
+  "source": "results_rev2/cpu/final/D_fpr_targets_summary.csv",
+  "selection": "2018 D 5%: pooled_n (test negatives over seeds)"
+ },
+ "rvFprNonflagDSeventeen": {
+  "value": "\\ensuremath{0.059}",
+  "source": "results_rev2/cpu/final/D_fpr5_all_detectors_summary.csv",
+  "selection": "2017 D non_flagged pooled_fpr"
+ },
+ "rvFprNonflagDSeventeenCI": {
+  "value": "\\ensuremath{[0.054, 0.064]}",
+  "source": "results_rev2/cpu/final/D_fpr5_all_detectors_summary.csv",
+  "selection": "2017 D non_flagged CP"
+ },
+ "rvFprCtlMin": {
+  "value": "\\ensuremath{0.048}",
+  "source": "results_rev2/cpu/final/D_fpr5_all_detectors_summary.csv",
+  "selection": "min pooled_fpr of the controls, all negatives"
+ },
+ "rvFprCtlMax": {
+  "value": "\\ensuremath{0.055}",
+  "source": "results_rev2/cpu/final/D_fpr5_all_detectors_summary.csv",
+  "selection": "max pooled_fpr of the controls, all negatives"
+ },
+ "rvNegTestPerSeed": {
+  "value": "1{,}000",
+  "source": "results_rev2/cpu/final/D_fpr_targets_per_seed.csv",
+  "selection": "n_test_negatives per seed"
+ },
+ "rvNegHeld": {
+  "value": "50{,}000",
+  "source": "results_rev2/cpu/final/D_thresholds_targets.csv",
+  "selection": "n_held_negatives"
+ },
+ "rvThrEqual": {
+  "value": "40",
+  "source": "results_rev2/cpu/final/D_thresholds_targets.csv",
+  "selection": "5% thresholds equal to the saved ones"
+ },
+ "rvThrAll": {
+  "value": "40",
+  "source": "results_rev2/cpu/final/D_thresholds_targets.csv",
+  "selection": "5% thresholds checked"
+ },
+ "rvTargetLowSeventeen": {
+  "value": "\\ensuremath{-0.075}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2017 target 0.01; seed_mean"
+ },
+ "rvTargetLowSeventeenAbs": {
+  "value": "\\ensuremath{0.075}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2017 target 0.01; |seed_mean|"
+ },
+ "rvTargetLowSeventeenCI": {
+  "value": "\\ensuremath{[-0.126, -0.033]}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2017 target 0.01; crossed_boot_lo/hi"
+ },
+ "rvTargetLowSeventeenT": {
+  "value": "\\ensuremath{[-0.131, -0.020]}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2017 target 0.01; seed_t_lo/hi"
+ },
+ "rvTargetLowSeventeenCond": {
+  "value": "\\ensuremath{[-0.083, -0.067]}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2017 target 0.01; cond_rows_lo/hi"
+ },
+ "rvTargetLowSeventeenAbove": {
+  "value": "2",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2017 target 0.01; n_seeds_above_0"
+ },
+ "rvTargetLowSeventeenBelow": {
+  "value": "8",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2017 target 0.01; n_seeds_below_0"
+ },
+ "rvTargetLowSeventeenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2017 target 0.01; n_seeds_equal_0"
+ },
+ "rvTargetLowSeventeenD": {
+  "value": "\\ensuremath{0.525}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2017 target 0.01; undet_D_seed_mean"
+ },
+ "rvTargetLowSeventeenDplus": {
+  "value": "\\ensuremath{0.450}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2017 target 0.01; undet_Dplus_seed_mean"
+ },
+ "rvTargetHighSeventeen": {
+  "value": "\\ensuremath{+0.012}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2017 target 0.1; seed_mean"
+ },
+ "rvTargetHighSeventeenAbs": {
+  "value": "\\ensuremath{0.012}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2017 target 0.1; |seed_mean|"
+ },
+ "rvTargetHighSeventeenCI": {
+  "value": "\\ensuremath{[-0.048, +0.074]}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2017 target 0.1; crossed_boot_lo/hi"
+ },
+ "rvTargetHighSeventeenT": {
+  "value": "\\ensuremath{[-0.061, +0.086]}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2017 target 0.1; seed_t_lo/hi"
+ },
+ "rvTargetHighSeventeenCond": {
+  "value": "\\ensuremath{[+0.000, +0.024]}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2017 target 0.1; cond_rows_lo/hi"
+ },
+ "rvTargetHighSeventeenAbove": {
+  "value": "4",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2017 target 0.1; n_seeds_above_0"
+ },
+ "rvTargetHighSeventeenBelow": {
+  "value": "6",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2017 target 0.1; n_seeds_below_0"
+ },
+ "rvTargetHighSeventeenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2017 target 0.1; n_seeds_equal_0"
+ },
+ "rvTargetHighSeventeenD": {
+  "value": "\\ensuremath{0.150}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2017 target 0.1; undet_D_seed_mean"
+ },
+ "rvTargetHighSeventeenDplus": {
+  "value": "\\ensuremath{0.162}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2017 target 0.1; undet_Dplus_seed_mean"
+ },
+ "rvTargetLowEighteen": {
+  "value": "\\ensuremath{-0.065}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2018 target 0.01; seed_mean"
+ },
+ "rvTargetLowEighteenAbs": {
+  "value": "\\ensuremath{0.065}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2018 target 0.01; |seed_mean|"
+ },
+ "rvTargetLowEighteenCI": {
+  "value": "\\ensuremath{[-0.112, -0.021]}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2018 target 0.01; crossed_boot_lo/hi"
+ },
+ "rvTargetLowEighteenT": {
+  "value": "\\ensuremath{[-0.120, -0.009]}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2018 target 0.01; seed_t_lo/hi"
+ },
+ "rvTargetLowEighteenCond": {
+  "value": "\\ensuremath{[-0.071, -0.058]}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2018 target 0.01; cond_rows_lo/hi"
+ },
+ "rvTargetLowEighteenAbove": {
+  "value": "1",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2018 target 0.01; n_seeds_above_0"
+ },
+ "rvTargetLowEighteenBelow": {
+  "value": "9",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2018 target 0.01; n_seeds_below_0"
+ },
+ "rvTargetLowEighteenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2018 target 0.01; n_seeds_equal_0"
+ },
+ "rvTargetLowEighteenD": {
+  "value": "\\ensuremath{0.185}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2018 target 0.01; undet_D_seed_mean"
+ },
+ "rvTargetLowEighteenDplus": {
+  "value": "\\ensuremath{0.121}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2018 target 0.01; undet_Dplus_seed_mean"
+ },
+ "rvTargetHighEighteen": {
+  "value": "\\ensuremath{+0.007}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2018 target 0.1; seed_mean"
+ },
+ "rvTargetHighEighteenAbs": {
+  "value": "\\ensuremath{0.007}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2018 target 0.1; |seed_mean|"
+ },
+ "rvTargetHighEighteenCI": {
+  "value": "\\ensuremath{[-0.017, +0.030]}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2018 target 0.1; crossed_boot_lo/hi"
+ },
+ "rvTargetHighEighteenT": {
+  "value": "\\ensuremath{[-0.020, +0.035]}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2018 target 0.1; seed_t_lo/hi"
+ },
+ "rvTargetHighEighteenCond": {
+  "value": "\\ensuremath{[+0.004, +0.011]}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2018 target 0.1; cond_rows_lo/hi"
+ },
+ "rvTargetHighEighteenAbove": {
+  "value": "6",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2018 target 0.1; n_seeds_above_0"
+ },
+ "rvTargetHighEighteenBelow": {
+  "value": "3",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2018 target 0.1; n_seeds_below_0"
+ },
+ "rvTargetHighEighteenEqual": {
+  "value": "1",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2018 target 0.1; n_seeds_equal_0"
+ },
+ "rvTargetHighEighteenD": {
+  "value": "\\ensuremath{0.029}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2018 target 0.1; undet_D_seed_mean"
+ },
+ "rvTargetHighEighteenDplus": {
+  "value": "\\ensuremath{0.036}",
+  "source": "results_rev2/cpu/final/D_delta_at_targets.csv",
+  "selection": "2018 target 0.1; undet_Dplus_seed_mean"
+ },
+ "rvSetLamOneSeventeen": {
+  "value": "\\ensuremath{+0.031}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting lam1; seed_mean"
+ },
+ "rvSetLamOneSeventeenAbs": {
+  "value": "\\ensuremath{0.031}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting lam1; |seed_mean|"
+ },
+ "rvSetLamOneSeventeenCI": {
+  "value": "\\ensuremath{[-0.021, +0.084]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting lam1; crossed_boot_lo/hi"
+ },
+ "rvSetLamOneSeventeenT": {
+  "value": "\\ensuremath{[-0.031, +0.092]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting lam1; seed_t_lo/hi"
+ },
+ "rvSetLamOneSeventeenCond": {
+  "value": "\\ensuremath{[+0.019, +0.042]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting lam1; cond_rows_lo/hi"
+ },
+ "rvSetLamOneSeventeenAbove": {
+  "value": "6",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting lam1; n_seeds_above_0"
+ },
+ "rvSetLamOneSeventeenBelow": {
+  "value": "4",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting lam1; n_seeds_below_0"
+ },
+ "rvSetLamOneSeventeenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting lam1; n_seeds_equal_0"
+ },
+ "rvSetLamHundredSeventeen": {
+  "value": "\\ensuremath{+0.028}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting lam100; seed_mean"
+ },
+ "rvSetLamHundredSeventeenAbs": {
+  "value": "\\ensuremath{0.028}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting lam100; |seed_mean|"
+ },
+ "rvSetLamHundredSeventeenCI": {
+  "value": "\\ensuremath{[-0.026, +0.087]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting lam100; crossed_boot_lo/hi"
+ },
+ "rvSetLamHundredSeventeenT": {
+  "value": "\\ensuremath{[-0.040, +0.095]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting lam100; seed_t_lo/hi"
+ },
+ "rvSetLamHundredSeventeenCond": {
+  "value": "\\ensuremath{[+0.016, +0.039]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting lam100; cond_rows_lo/hi"
+ },
+ "rvSetLamHundredSeventeenAbove": {
+  "value": "6",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting lam100; n_seeds_above_0"
+ },
+ "rvSetLamHundredSeventeenBelow": {
+  "value": "4",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting lam100; n_seeds_below_0"
+ },
+ "rvSetLamHundredSeventeenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting lam100; n_seeds_equal_0"
+ },
+ "rvSetNormSeventeen": {
+  "value": "\\ensuremath{+0.050}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting norm_w0.5; seed_mean"
+ },
+ "rvSetNormSeventeenAbs": {
+  "value": "\\ensuremath{0.050}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting norm_w0.5; |seed_mean|"
+ },
+ "rvSetNormSeventeenCI": {
+  "value": "\\ensuremath{[-0.025, +0.131]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting norm_w0.5; crossed_boot_lo/hi"
+ },
+ "rvSetNormSeventeenT": {
+  "value": "\\ensuremath{[-0.044, +0.143]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting norm_w0.5; seed_t_lo/hi"
+ },
+ "rvSetNormSeventeenCond": {
+  "value": "\\ensuremath{[+0.037, +0.063]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting norm_w0.5; cond_rows_lo/hi"
+ },
+ "rvSetNormSeventeenAbove": {
+  "value": "5",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting norm_w0.5; n_seeds_above_0"
+ },
+ "rvSetNormSeventeenBelow": {
+  "value": "5",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting norm_w0.5; n_seeds_below_0"
+ },
+ "rvSetNormSeventeenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 per setting norm_w0.5; n_seeds_equal_0"
+ },
+ "rvHeadVtwoSeventeen": {
+  "value": "\\ensuremath{+0.025}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V2 headline; seed_mean"
+ },
+ "rvHeadVtwoSeventeenAbs": {
+  "value": "\\ensuremath{0.025}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V2 headline; |seed_mean|"
+ },
+ "rvHeadVtwoSeventeenCI": {
+  "value": "\\ensuremath{[-0.056, +0.103]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V2 headline; crossed_boot_lo/hi"
+ },
+ "rvHeadVtwoSeventeenT": {
+  "value": "\\ensuremath{[-0.071, +0.121]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V2 headline; seed_t_lo/hi"
+ },
+ "rvHeadVtwoSeventeenCond": {
+  "value": "\\ensuremath{[+0.013, +0.037]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V2 headline; cond_rows_lo/hi"
+ },
+ "rvHeadVtwoSeventeenAbove": {
+  "value": "5",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V2 headline; n_seeds_above_0"
+ },
+ "rvHeadVtwoSeventeenBelow": {
+  "value": "5",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V2 headline; n_seeds_below_0"
+ },
+ "rvHeadVtwoSeventeenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V2 headline; n_seeds_equal_0"
+ },
+ "rvStandinVzeroSeventeen": {
+  "value": "\\ensuremath{-0.001}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V0 stand-in; seed_mean"
+ },
+ "rvStandinVzeroSeventeenAbs": {
+  "value": "\\ensuremath{0.001}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V0 stand-in; |seed_mean|"
+ },
+ "rvStandinVzeroSeventeenCI": {
+  "value": "\\ensuremath{[-0.061, +0.070]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V0 stand-in; crossed_boot_lo/hi"
+ },
+ "rvStandinVzeroSeventeenT": {
+  "value": "\\ensuremath{[-0.080, +0.077]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V0 stand-in; seed_t_lo/hi"
+ },
+ "rvStandinVzeroSeventeenCond": {
+  "value": "\\ensuremath{[-0.011, +0.008]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V0 stand-in; cond_rows_lo/hi"
+ },
+ "rvStandinVzeroSeventeenAbove": {
+  "value": "3",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V0 stand-in; n_seeds_above_0"
+ },
+ "rvStandinVzeroSeventeenBelow": {
+  "value": "7",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V0 stand-in; n_seeds_below_0"
+ },
+ "rvStandinVzeroSeventeenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V0 stand-in; n_seeds_equal_0"
+ },
+ "rvStandinVtwoSeventeen": {
+  "value": "\\ensuremath{-0.037}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V2 stand-in; seed_mean"
+ },
+ "rvStandinVtwoSeventeenAbs": {
+  "value": "\\ensuremath{0.037}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V2 stand-in; |seed_mean|"
+ },
+ "rvStandinVtwoSeventeenCI": {
+  "value": "\\ensuremath{[-0.108, +0.035]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V2 stand-in; crossed_boot_lo/hi"
+ },
+ "rvStandinVtwoSeventeenT": {
+  "value": "\\ensuremath{[-0.123, +0.049]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V2 stand-in; seed_t_lo/hi"
+ },
+ "rvStandinVtwoSeventeenCond": {
+  "value": "\\ensuremath{[-0.048, -0.026]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V2 stand-in; cond_rows_lo/hi"
+ },
+ "rvStandinVtwoSeventeenAbove": {
+  "value": "3",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V2 stand-in; n_seeds_above_0"
+ },
+ "rvStandinVtwoSeventeenBelow": {
+  "value": "7",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V2 stand-in; n_seeds_below_0"
+ },
+ "rvStandinVtwoSeventeenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V2 stand-in; n_seeds_equal_0"
+ },
+ "rvUnequalSeventeen": {
+  "value": "\\ensuremath{+0.068}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 unequal effort; seed_mean"
+ },
+ "rvUnequalSeventeenAbs": {
+  "value": "\\ensuremath{0.068}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 unequal effort; |seed_mean|"
+ },
+ "rvUnequalSeventeenCI": {
+  "value": "\\ensuremath{[+0.009, +0.129]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 unequal effort; crossed_boot_lo/hi"
+ },
+ "rvUnequalSeventeenT": {
+  "value": "\\ensuremath{[-0.004, +0.139]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 unequal effort; seed_t_lo/hi"
+ },
+ "rvUnequalSeventeenCond": {
+  "value": "\\ensuremath{[+0.056, +0.080]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 unequal effort; cond_rows_lo/hi"
+ },
+ "rvUnequalSeventeenAbove": {
+  "value": "6",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 unequal effort; n_seeds_above_0"
+ },
+ "rvUnequalSeventeenBelow": {
+  "value": "4",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 unequal effort; n_seeds_below_0"
+ },
+ "rvUnequalSeventeenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 unequal effort; n_seeds_equal_0"
+ },
+ "rvTprAxOneSeventeen": {
+  "value": "\\ensuremath{-0.110}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 paired TPR difference A8x_lam1; seed_mean"
+ },
+ "rvTprAxOneSeventeenAbs": {
+  "value": "\\ensuremath{0.110}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 paired TPR difference A8x_lam1; |seed_mean|"
+ },
+ "rvTprAxOneSeventeenCI": {
+  "value": "\\ensuremath{[-0.194, -0.024]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 paired TPR difference A8x_lam1; crossed_boot_lo/hi"
+ },
+ "rvTprAxOneSeventeenT": {
+  "value": "\\ensuremath{[-0.211, -0.009]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 paired TPR difference A8x_lam1; seed_t_lo/hi"
+ },
+ "rvTprAxOneSeventeenCond": {
+  "value": "\\ensuremath{[-0.127, -0.093]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 paired TPR difference A8x_lam1; cond_rows_lo/hi"
+ },
+ "rvTprAxOneSeventeenAbove": {
+  "value": "2",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 paired TPR difference A8x_lam1; n_seeds_above_0"
+ },
+ "rvTprAxOneSeventeenBelow": {
+  "value": "7",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 paired TPR difference A8x_lam1; n_seeds_below_0"
+ },
+ "rvTprAxOneSeventeenEqual": {
+  "value": "1",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 paired TPR difference A8x_lam1; n_seeds_equal_0"
+ },
+ "rvTprAxOneSeventeenD": {
+  "value": "\\ensuremath{0.737}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 A8x_lam1 mean TPR of D"
+ },
+ "rvTprAxOneSeventeenDplus": {
+  "value": "\\ensuremath{0.627}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1 A8x_lam1 mean TPR of D+"
+ },
+ "rvTprAxMaxSeventeen": {
+  "value": "\\ensuremath{-0.056}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 all row sets and A8x settings: max seed_mean"
+ },
+ "rvTprAxMinSeventeen": {
+  "value": "\\ensuremath{-0.134}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 all row sets and A8x settings: min seed_mean"
+ },
+ "rvTprAxNegSeventeen": {
+  "value": "9",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017: A8x TPR differences with seed_mean below 0"
+ },
+ "rvTprAxCIBelowSeventeen": {
+  "value": "6",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017: A8x TPR differences whose crossed interval lies below 0"
+ },
+ "rvTprAxNSeventeen": {
+  "value": "9",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017: number of A8x TPR differences (settings x row sets)"
+ },
+ "rvTprAxCIBelowVzeroSeventeen": {
+  "value": "3",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V0: A8x settings whose crossed interval lies below 0"
+ },
+ "rvTprAxCIBelowVoneSeventeen": {
+  "value": "3",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V1: A8x settings whose crossed interval lies below 0"
+ },
+ "rvTprAxCIBelowVtwoSeventeen": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2017 V2: A8x settings whose crossed interval lies below 0"
+ },
+ "rvSetLamOneEighteen": {
+  "value": "\\ensuremath{-0.002}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting lam1; seed_mean"
+ },
+ "rvSetLamOneEighteenAbs": {
+  "value": "\\ensuremath{0.002}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting lam1; |seed_mean|"
+ },
+ "rvSetLamOneEighteenCI": {
+  "value": "\\ensuremath{[-0.019, +0.016]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting lam1; crossed_boot_lo/hi"
+ },
+ "rvSetLamOneEighteenT": {
+  "value": "\\ensuremath{[-0.022, +0.018]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting lam1; seed_t_lo/hi"
+ },
+ "rvSetLamOneEighteenCond": {
+  "value": "\\ensuremath{[-0.006, +0.002]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting lam1; cond_rows_lo/hi"
+ },
+ "rvSetLamOneEighteenAbove": {
+  "value": "5",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting lam1; n_seeds_above_0"
+ },
+ "rvSetLamOneEighteenBelow": {
+  "value": "4",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting lam1; n_seeds_below_0"
+ },
+ "rvSetLamOneEighteenEqual": {
+  "value": "1",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting lam1; n_seeds_equal_0"
+ },
+ "rvSetLamHundredEighteen": {
+  "value": "\\ensuremath{-0.003}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting lam100; seed_mean"
+ },
+ "rvSetLamHundredEighteenAbs": {
+  "value": "\\ensuremath{0.003}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting lam100; |seed_mean|"
+ },
+ "rvSetLamHundredEighteenCI": {
+  "value": "\\ensuremath{[-0.017, +0.012]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting lam100; crossed_boot_lo/hi"
+ },
+ "rvSetLamHundredEighteenT": {
+  "value": "\\ensuremath{[-0.019, +0.014]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting lam100; seed_t_lo/hi"
+ },
+ "rvSetLamHundredEighteenCond": {
+  "value": "\\ensuremath{[-0.006, +0.001]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting lam100; cond_rows_lo/hi"
+ },
+ "rvSetLamHundredEighteenAbove": {
+  "value": "5",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting lam100; n_seeds_above_0"
+ },
+ "rvSetLamHundredEighteenBelow": {
+  "value": "5",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting lam100; n_seeds_below_0"
+ },
+ "rvSetLamHundredEighteenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting lam100; n_seeds_equal_0"
+ },
+ "rvSetNormEighteen": {
+  "value": "\\ensuremath{-0.0006}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting norm_w0.5; seed_mean"
+ },
+ "rvSetNormEighteenAbs": {
+  "value": "\\ensuremath{0.001}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting norm_w0.5; |seed_mean|"
+ },
+ "rvSetNormEighteenCI": {
+  "value": "\\ensuremath{[-0.020, +0.016]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting norm_w0.5; crossed_boot_lo/hi"
+ },
+ "rvSetNormEighteenT": {
+  "value": "\\ensuremath{[-0.021, +0.020]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting norm_w0.5; seed_t_lo/hi"
+ },
+ "rvSetNormEighteenCond": {
+  "value": "\\ensuremath{[-0.004, +0.003]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting norm_w0.5; cond_rows_lo/hi"
+ },
+ "rvSetNormEighteenAbove": {
+  "value": "6",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting norm_w0.5; n_seeds_above_0"
+ },
+ "rvSetNormEighteenBelow": {
+  "value": "3",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting norm_w0.5; n_seeds_below_0"
+ },
+ "rvSetNormEighteenEqual": {
+  "value": "1",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 per setting norm_w0.5; n_seeds_equal_0"
+ },
+ "rvHeadVtwoEighteen": {
+  "value": "\\ensuremath{-0.001}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V2 headline; seed_mean"
+ },
+ "rvHeadVtwoEighteenAbs": {
+  "value": "\\ensuremath{0.001}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V2 headline; |seed_mean|"
+ },
+ "rvHeadVtwoEighteenCI": {
+  "value": "\\ensuremath{[-0.030, +0.027]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V2 headline; crossed_boot_lo/hi"
+ },
+ "rvHeadVtwoEighteenT": {
+  "value": "\\ensuremath{[-0.034, +0.032]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V2 headline; seed_t_lo/hi"
+ },
+ "rvHeadVtwoEighteenCond": {
+  "value": "\\ensuremath{[-0.006, +0.004]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V2 headline; cond_rows_lo/hi"
+ },
+ "rvHeadVtwoEighteenAbove": {
+  "value": "6",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V2 headline; n_seeds_above_0"
+ },
+ "rvHeadVtwoEighteenBelow": {
+  "value": "3",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V2 headline; n_seeds_below_0"
+ },
+ "rvHeadVtwoEighteenEqual": {
+  "value": "1",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V2 headline; n_seeds_equal_0"
+ },
+ "rvStandinVzeroEighteen": {
+  "value": "\\ensuremath{-0.013}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V0 stand-in; seed_mean"
+ },
+ "rvStandinVzeroEighteenAbs": {
+  "value": "\\ensuremath{0.013}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V0 stand-in; |seed_mean|"
+ },
+ "rvStandinVzeroEighteenCI": {
+  "value": "\\ensuremath{[-0.035, +0.006]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V0 stand-in; crossed_boot_lo/hi"
+ },
+ "rvStandinVzeroEighteenT": {
+  "value": "\\ensuremath{[-0.037, +0.011]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V0 stand-in; seed_t_lo/hi"
+ },
+ "rvStandinVzeroEighteenCond": {
+  "value": "\\ensuremath{[-0.017, -0.009]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V0 stand-in; cond_rows_lo/hi"
+ },
+ "rvStandinVzeroEighteenAbove": {
+  "value": "5",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V0 stand-in; n_seeds_above_0"
+ },
+ "rvStandinVzeroEighteenBelow": {
+  "value": "5",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V0 stand-in; n_seeds_below_0"
+ },
+ "rvStandinVzeroEighteenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V0 stand-in; n_seeds_equal_0"
+ },
+ "rvStandinVtwoEighteen": {
+  "value": "\\ensuremath{-0.017}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V2 stand-in; seed_mean"
+ },
+ "rvStandinVtwoEighteenAbs": {
+  "value": "\\ensuremath{0.017}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V2 stand-in; |seed_mean|"
+ },
+ "rvStandinVtwoEighteenCI": {
+  "value": "\\ensuremath{[-0.046, +0.010]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V2 stand-in; crossed_boot_lo/hi"
+ },
+ "rvStandinVtwoEighteenT": {
+  "value": "\\ensuremath{[-0.049, +0.015]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V2 stand-in; seed_t_lo/hi"
+ },
+ "rvStandinVtwoEighteenCond": {
+  "value": "\\ensuremath{[-0.023, -0.011]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V2 stand-in; cond_rows_lo/hi"
+ },
+ "rvStandinVtwoEighteenAbove": {
+  "value": "5",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V2 stand-in; n_seeds_above_0"
+ },
+ "rvStandinVtwoEighteenBelow": {
+  "value": "5",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V2 stand-in; n_seeds_below_0"
+ },
+ "rvStandinVtwoEighteenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V2 stand-in; n_seeds_equal_0"
+ },
+ "rvUnequalEighteen": {
+  "value": "\\ensuremath{+0.007}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 unequal effort; seed_mean"
+ },
+ "rvUnequalEighteenAbs": {
+  "value": "\\ensuremath{0.007}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 unequal effort; |seed_mean|"
+ },
+ "rvUnequalEighteenCI": {
+  "value": "\\ensuremath{[-0.014, +0.028]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 unequal effort; crossed_boot_lo/hi"
+ },
+ "rvUnequalEighteenT": {
+  "value": "\\ensuremath{[-0.017, +0.031]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 unequal effort; seed_t_lo/hi"
+ },
+ "rvUnequalEighteenCond": {
+  "value": "\\ensuremath{[+0.003, +0.011]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 unequal effort; cond_rows_lo/hi"
+ },
+ "rvUnequalEighteenAbove": {
+  "value": "7",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 unequal effort; n_seeds_above_0"
+ },
+ "rvUnequalEighteenBelow": {
+  "value": "3",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 unequal effort; n_seeds_below_0"
+ },
+ "rvUnequalEighteenEqual": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 unequal effort; n_seeds_equal_0"
+ },
+ "rvTprAxOneEighteen": {
+  "value": "\\ensuremath{-0.007}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 paired TPR difference A8x_lam1; seed_mean"
+ },
+ "rvTprAxOneEighteenAbs": {
+  "value": "\\ensuremath{0.007}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 paired TPR difference A8x_lam1; |seed_mean|"
+ },
+ "rvTprAxOneEighteenCI": {
+  "value": "\\ensuremath{[-0.050, +0.041]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 paired TPR difference A8x_lam1; crossed_boot_lo/hi"
+ },
+ "rvTprAxOneEighteenT": {
+  "value": "\\ensuremath{[-0.058, +0.045]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 paired TPR difference A8x_lam1; seed_t_lo/hi"
+ },
+ "rvTprAxOneEighteenCond": {
+  "value": "\\ensuremath{[-0.017, +0.004]}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 paired TPR difference A8x_lam1; cond_rows_lo/hi"
+ },
+ "rvTprAxOneEighteenAbove": {
+  "value": "3",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 paired TPR difference A8x_lam1; n_seeds_above_0"
+ },
+ "rvTprAxOneEighteenBelow": {
+  "value": "5",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 paired TPR difference A8x_lam1; n_seeds_below_0"
+ },
+ "rvTprAxOneEighteenEqual": {
+  "value": "2",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 paired TPR difference A8x_lam1; n_seeds_equal_0"
+ },
+ "rvTprAxOneEighteenD": {
+  "value": "\\ensuremath{0.935}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 A8x_lam1 mean TPR of D"
+ },
+ "rvTprAxOneEighteenDplus": {
+  "value": "\\ensuremath{0.928}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1 A8x_lam1 mean TPR of D+"
+ },
+ "rvTprAxMaxEighteen": {
+  "value": "\\ensuremath{+0.001}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 all row sets and A8x settings: max seed_mean"
+ },
+ "rvTprAxMinEighteen": {
+  "value": "\\ensuremath{-0.041}",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 all row sets and A8x settings: min seed_mean"
+ },
+ "rvTprAxNegEighteen": {
+  "value": "7",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018: A8x TPR differences with seed_mean below 0"
+ },
+ "rvTprAxCIBelowEighteen": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018: A8x TPR differences whose crossed interval lies below 0"
+ },
+ "rvTprAxNEighteen": {
+  "value": "9",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018: number of A8x TPR differences (settings x row sets)"
+ },
+ "rvTprAxCIBelowVzeroEighteen": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V0: A8x settings whose crossed interval lies below 0"
+ },
+ "rvTprAxCIBelowVoneEighteen": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V1: A8x settings whose crossed interval lies below 0"
+ },
+ "rvTprAxCIBelowVtwoEighteen": {
+  "value": "0",
+  "source": "results_rev2/cpu/final/F_extension_summary.csv",
+  "selection": "2018 V2: A8x settings whose crossed interval lies below 0"
+ },
+ "rvEligSlowSeventeen": {
+  "value": "70.7\\%",
+  "source": "results_rev2/cpu/d_eligible_share.csv",
+  "selection": "2017 dos_slowloris eligible_share"
+ },
+ "rvEligSlowSeventeenRows": {
+  "value": "726",
+  "source": "results_rev2/cpu/d_eligible_share.csv",
+  "selection": "2017 dos_slowloris correct_all_3_seeds"
+ },
+ "rvEligSlowSeventeenTest": {
+  "value": "1{,}027",
+  "source": "results_rev2/cpu/d_eligible_share.csv",
+  "selection": "2017 dos_slowloris test_rows"
+ },
+ "rvEligOtherMinSeventeen": {
+  "value": "94.0\\%",
+  "source": "results_rev2/cpu/d_eligible_share.csv",
+  "selection": "2017 other common classes: min eligible_share"
+ },
+ "rvEligMinEighteen": {
+  "value": "100.0\\%",
+  "source": "results_rev2/cpu/d_eligible_share.csv",
+  "selection": "2018 common classes: min eligible_share"
+ },
+ "rvRandomOrderRows": {
+  "value": "500",
+  "source": "results_rev2/cpu/d_eligible_share.csv",
+  "selection": "random_order_rows (max: rows per class drawn)"
+ },
+ "rvDrawSize": {
+  "value": "150",
+  "source": "results_rev2/cpu/d_second_draw_counts.csv",
+  "selection": "draw1_rows (max over classes)"
+ },
+ "rvDrawTwoFirstRank": {
+  "value": "150",
+  "source": "results_rev2/cpu/d_second_draw_counts.csv",
+  "selection": "draw2_rank_min (min)"
+ },
+ "rvDrawTwoLastRank": {
+  "value": "299",
+  "source": "results_rev2/cpu/d_second_draw_counts.csv",
+  "selection": "draw2_rank_max (max)"
+ }
+}

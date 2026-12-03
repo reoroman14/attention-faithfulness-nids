@@ -1,0 +1,2316 @@
+[run_all 2026-12-01 00:24:24] decisions md5 9cae6f49972a81a7c9acc9bb0ca95ebb (expected 9cae6f49972a81a7c9acc9bb0ca95ebb)
+[run_all 2026-12-01 00:24:24] plan (fixed order):
+[run_all 2026-12-01 00:24:24]   seed3            todo      run_rev2.ps1 -Step seed -Seed 3
+[run_all 2026-12-01 00:24:24]   seed4            todo      run_rev2.ps1 -Step seed -Seed 4
+[run_all 2026-12-01 00:24:24]   seed5            todo      run_rev2.ps1 -Step seed -Seed 5
+[run_all 2026-12-01 00:24:24]   seed6            todo      run_rev2.ps1 -Step seed -Seed 6
+[run_all 2026-12-01 00:24:24]   seed7            todo      run_rev2.ps1 -Step seed -Seed 7
+[run_all 2026-12-01 00:24:24]   seed8            todo      run_rev2.ps1 -Step seed -Seed 8
+[run_all 2026-12-01 00:24:24]   seed9            todo      run_rev2.ps1 -Step seed -Seed 9
+[run_all 2026-12-01 00:24:24]   draw2            todo      run_rev2.ps1 -Step draw2
+[run_all 2026-12-01 00:24:24]   bsubset_chunk25  todo      run_rev2.ps1 -Step bsubset -Chunk 25
+[run_all 2026-12-01 00:24:24]   fallback: bsubset_chunk10 run_rev2.ps1 -Step bsubset -Chunk 10 (only if the chunk-25 bpilot fails)
+[run_all 2026-12-01 00:24:24] cut-off check: now 2026-12-01 00:24:24, cut-off 2026-12-08 18:00:00, a new step may start: True
+[run_all 2026-12-01 00:24:24] start seed3 attempt 1: run_rev2.ps1 -Step seed -Seed 3
+[2026-12-01 00:24:24] python -B -m src_rev2.stage2_train --set stage2.ftt.seeds=[3]
+[INFO] 2026-12-01 00:24:27 - Run dir: results_rev2\runs\20261201-002426_stage2_train  seed=2026
+[INFO] 2026-12-01 00:24:27 - Loaded train: 906981 rows
+[INFO] 2026-12-01 00:24:27 - Loaded val: 302329 rows
+[INFO] 2026-12-01 00:24:27 - Loaded test: 302327 rows
+[INFO] 2026-12-01 00:24:29 - Preprocess train: clipped 3335 of 65302632 values, negatives into log1p 0
+[INFO] 2026-12-01 00:24:29 - Preprocess val: clipped 602 of 21767688 values, negatives into log1p 0
+[INFO] 2026-12-01 00:24:30 - Preprocess test: clipped 1257 of 21767544 values, negatives into log1p 0
+[INFO] 2026-12-01 00:24:30 - Class weights (sqrt_inv), sampler=none:
+           class  train_count    weight
+          benign       740728  0.601669
+             bot          431 24.943002
+            ddos        56261  2.183150
+   dos_goldeneye         3977  8.211255
+        dos_hulk        93476  1.693703
+dos_slowhttptest         2770  9.838921
+   dos_slowloris         3080  9.330652
+     ftp_patator         2351 10.679749
+        portscan          981 16.533045
+     ssh_patator         1739 12.417597
+       webattack         1187 15.030104
+[INFO] 2026-12-01 00:24:31 - [ftt seed=3] params=239,723 steps/epoch=886 amp=True
+[INFO] 2026-12-01 00:25:38 - [ftt seed=3] epoch  1 loss=0.3541 val_macroF1=0.9585 (59.0s) *
+[INFO] 2026-12-01 00:26:45 - [ftt seed=3] epoch  2 loss=0.0189 val_macroF1=0.9771 (58.5s) *
+[INFO] 2026-12-01 00:27:51 - [ftt seed=3] epoch  3 loss=0.0141 val_macroF1=0.9615 (58.5s)
+[INFO] 2026-12-01 00:28:58 - [ftt seed=3] epoch  4 loss=0.0111 val_macroF1=0.9757 (59.1s)
+[INFO] 2026-12-01 00:30:04 - [ftt seed=3] epoch  5 loss=0.0109 val_macroF1=0.9748 (58.5s)
+[INFO] 2026-12-01 00:31:11 - [ftt seed=3] epoch  6 loss=0.0095 val_macroF1=0.9799 (58.6s) *
+[INFO] 2026-12-01 00:32:17 - [ftt seed=3] epoch  7 loss=0.0092 val_macroF1=0.9665 (58.7s)
+[INFO] 2026-12-01 00:33:24 - [ftt seed=3] epoch  8 loss=0.0081 val_macroF1=0.9806 (58.6s) *
+[INFO] 2026-12-01 00:34:30 - [ftt seed=3] epoch  9 loss=0.0075 val_macroF1=0.9763 (58.4s)
+[INFO] 2026-12-01 00:35:36 - [ftt seed=3] epoch 10 loss=0.0076 val_macroF1=0.9782 (58.2s)
+[INFO] 2026-12-01 00:36:42 - [ftt seed=3] epoch 11 loss=0.0070 val_macroF1=0.9768 (58.0s)
+[INFO] 2026-12-01 00:37:48 - [ftt seed=3] epoch 12 loss=0.0065 val_macroF1=0.9847 (58.3s) *
+[INFO] 2026-12-01 00:38:55 - [ftt seed=3] epoch 13 loss=0.0065 val_macroF1=0.9763 (58.6s)
+[INFO] 2026-12-01 00:40:01 - [ftt seed=3] epoch 14 loss=0.0060 val_macroF1=0.9760 (58.3s)
+[INFO] 2026-12-01 00:41:07 - [ftt seed=3] epoch 15 loss=0.0060 val_macroF1=0.9842 (58.3s)
+[INFO] 2026-12-01 00:42:14 - [ftt seed=3] epoch 16 loss=0.0057 val_macroF1=0.9844 (59.4s)
+[INFO] 2026-12-01 00:43:23 - [ftt seed=3] epoch 17 loss=0.0056 val_macroF1=0.9852 (60.7s) *
+[INFO] 2026-12-01 00:44:30 - [ftt seed=3] epoch 18 loss=0.0057 val_macroF1=0.9855 (59.4s) *
+[INFO] 2026-12-01 00:45:37 - [ftt seed=3] epoch 19 loss=0.0055 val_macroF1=0.9854 (59.1s)
+[INFO] 2026-12-01 00:46:44 - [ftt seed=3] epoch 20 loss=0.0055 val_macroF1=0.9853 (58.8s)
+[INFO] 2026-12-01 00:46:44 - [ftt seed=3] best epoch 18 val macro-F1 0.9855, peak GPU mem 3.91 GB
+[INFO] 2026-12-01 00:47:00 - [ftt seed=3] val macro-F1 0.9855  test macro-F1 0.9346
+[INFO] 2026-12-01 00:47:00 - Summary:
+model split      metric  n_seeds     mean  std per_seed
+  ftt  test    macro_f1        1 0.934594  NaN   0.9346
+  ftt  test weighted_f1        1 0.997082  NaN   0.9971
+  ftt  test    accuracy        1 0.996934  NaN   0.9969
+  ftt   val    macro_f1        1 0.985548  NaN   0.9855
+  ftt   val weighted_f1        1 0.999266  NaN   0.9993
+  ftt   val    accuracy        1 0.999259  NaN   0.9993
+[INFO] 2026-12-01 00:47:00 - Finished in 1354.0 s
+[2026-12-01 00:47:01] python -B -m src_rev2.stage7b_prepare_train_2018 --seeds 3
+[INFO] 2026-12-01 00:47:04 - Run dir: results_rev2\runs\20261201-004704_stage7b_prepare_train_2018  seed=2026
+[INFO] 2026-12-01 00:47:07 - RUNTIME ESTIMATE (upper bound, 20 epochs per seed): 0.66 h
+[INFO] 2026-12-01 00:47:09 - [ftt seed=3] params=239,432 steps/epoch=1070 amp=True
+[INFO] 2026-12-01 00:48:29 - [ftt seed=3] epoch  1 loss=0.2107 val_macroF1=0.9485 (71.3s) *
+[INFO] 2026-12-01 00:49:51 - [ftt seed=3] epoch  2 loss=0.0099 val_macroF1=0.9668 (71.6s) *
+[INFO] 2026-12-01 00:51:13 - [ftt seed=3] epoch  3 loss=0.0076 val_macroF1=0.9775 (72.4s) *
+[INFO] 2026-12-01 00:52:34 - [ftt seed=3] epoch  4 loss=0.0064 val_macroF1=0.9813 (71.2s) *
+[INFO] 2026-12-01 00:53:54 - [ftt seed=3] epoch  5 loss=0.0069 val_macroF1=0.9748 (71.1s)
+[INFO] 2026-12-01 00:55:15 - [ftt seed=3] epoch  6 loss=0.0065 val_macroF1=0.9775 (70.7s)
+[INFO] 2026-12-01 00:56:36 - [ftt seed=3] epoch  7 loss=0.0059 val_macroF1=0.9601 (71.1s)
+[INFO] 2026-12-01 00:57:57 - [ftt seed=3] epoch  8 loss=0.0053 val_macroF1=0.9832 (71.9s) *
+[INFO] 2026-12-01 00:59:19 - [ftt seed=3] epoch  9 loss=0.0056 val_macroF1=0.9792 (72.0s)
+[INFO] 2026-12-01 01:00:40 - [ftt seed=3] epoch 10 loss=0.0053 val_macroF1=0.9850 (71.9s) *
+[INFO] 2026-12-01 01:02:02 - [ftt seed=3] epoch 11 loss=0.0050 val_macroF1=0.9857 (71.5s) *
+[INFO] 2026-12-01 01:03:22 - [ftt seed=3] epoch 12 loss=0.0051 val_macroF1=0.9869 (70.7s) *
+[INFO] 2026-12-01 01:04:43 - [ftt seed=3] epoch 13 loss=0.0050 val_macroF1=0.9845 (71.7s)
+[INFO] 2026-12-01 01:06:04 - [ftt seed=3] epoch 14 loss=0.0049 val_macroF1=0.9858 (71.1s)
+[INFO] 2026-12-01 01:07:25 - [ftt seed=3] epoch 15 loss=0.0049 val_macroF1=0.9858 (71.9s)
+[INFO] 2026-12-01 01:08:45 - [ftt seed=3] epoch 16 loss=0.0048 val_macroF1=0.9871 (70.5s) *
+[INFO] 2026-12-01 01:10:05 - [ftt seed=3] epoch 17 loss=0.0048 val_macroF1=0.9871 (70.3s) *
+[INFO] 2026-12-01 01:11:26 - [ftt seed=3] epoch 18 loss=0.0048 val_macroF1=0.9871 (71.6s)
+[INFO] 2026-12-01 01:12:46 - [ftt seed=3] epoch 19 loss=0.0048 val_macroF1=0.9871 (70.4s)
+[INFO] 2026-12-01 01:14:06 - [ftt seed=3] epoch 20 loss=0.0048 val_macroF1=0.9871 (70.2s)
+[INFO] 2026-12-01 01:14:06 - [ftt seed=3] best epoch 17 val macro-F1 0.9871, peak GPU mem 4.00 GB
+[INFO] 2026-12-01 01:14:25 - seed 3: test macro-F1 0.9873 (1618 s)
+[INFO] 2026-12-01 01:14:25 - Finished in 1641.0 s
+[2026-12-01 01:14:26] python -B -m src_rev2.stage5_fullrun --set stage5.seeds=[3]
+[INFO] 2026-12-01 01:14:30 - Run dir: results_rev2\runs\20261201-011430_stage5_fullrun  seed=2026
+[INFO] 2026-12-01 01:14:30 - seed 3: 1494 source rows, clean predicted as label: 1489
+[INFO] 2026-12-01 01:15:19 - seed 3 constrained_A1_eps1: success 0.693, valid 1.000 [49 s]
+[INFO] 2026-12-01 01:15:19 - Finished in 49.3 s
+[2026-12-01 01:15:20] python -B -m src_rev2.stage7d_attack_2018 --set stage7d.seeds=[3]
+[INFO] 2026-12-01 01:15:22 - Run dir: results_rev2\runs\20261201-011522_stage7d_attack_2018  seed=2026
+[INFO] 2026-12-01 01:15:22 - class families: {'benign': 'benign', 'bot': 'botnet', 'ddos': 'volumetric_dos', 'dos_goldeneye': 'volumetric_dos', 'dos_hulk': 'volumetric_dos', 'dos_slowloris': 'slow_dos', 'ssh_patator': 'brute_force', 'webattack': 'web'}
+[INFO] 2026-12-01 01:15:26 - A1b targets 2018: {'bot': 'webattack', 'ddos': 'dos_hulk', 'dos_goldeneye': 'dos_hulk', 'dos_hulk': 'dos_slowloris', 'dos_slowloris': 'dos_goldeneye', 'ssh_patator': 'webattack', 'webattack': 'bot'}
+[INFO] 2026-12-01 01:15:26 - source rows:
+        class  selection_rows  excluded_neardup_lt_1e-3  invariant_violators_all_candidates  invariant_violators_after_neardup_rule  eligible  used  below_min_rows    flag
+          bot             500                         0                                   0                                       0       500   150           False        
+         ddos             500                         0                                   0                                       0       500   150           False        
+dos_goldeneye             500                         0                                   0                                       0       500   150           False        
+     dos_hulk             500                         0                                   0                                       0       500   150           False        
+dos_slowloris             500                       234                                   0                                       0       266   150           False        
+  ssh_patator             500                         0                                   0                                       0       500   150           False        
+    webattack              85                         0                                   0                                       0        85    85           False n < 100
+[INFO] 2026-12-01 01:15:26 - seed 3: 985 source rows, clean predicted as label: 985
+[INFO] 2026-12-01 01:15:55 - seed 3 constrained_A1_eps1: success 0.781, valid 1.000 [29 s]
+[INFO] 2026-12-01 01:15:55 - Finished in 32.7 s
+[2026-12-01 01:15:56] python -B -m src_rev2.stage6d_final --set stage6d.seeds=[3]
+[INFO] 2026-12-01 01:15:58 - Run dir: results_rev2\runs\20261201-011558_stage6d_final  seed=2026
+[INFO] 2026-12-01 01:16:08 - Measured: A6 step 0.343 s, A7 step 0.482 s (1494 rows), scoring 1.90 ms/row
+[INFO] 2026-12-01 01:16:08 - RUNTIME ESTIMATE: 0.23 h for seeds [3] (limit 5.0 h)
+[INFO] 2026-12-01 01:18:39 - seed 3: negatives scored in 138 s
+[INFO] 2026-12-01 01:19:26 - seed 3 eps 1.0 A1: success 0.693, succ_undet D 0.014 D_plus 0.001 [3 s]
+[INFO] 2026-12-01 01:20:25 - seed 3 eps 1.0 A6_lam1: success 0.611, succ_undet D 0.096 D_plus 0.003 [59 s]
+[INFO] 2026-12-01 01:21:31 - seed 3 eps 1.0 A6_lam100: success 0.351, succ_undet D 0.093 D_plus 0.000 [66 s]
+[INFO] 2026-12-01 01:22:52 - seed 3 eps 1.0 A6norm_w0.5: success 0.704, succ_undet D 0.096 D_plus 0.017 [81 s]
+[INFO] 2026-12-01 01:22:55 - [progress entry, not written]
+
+---
+
+## 2026-12-01 01:22: Stage 6 FINAL: seed 3 finished (7 min this session)
+
+**Defenders (validation only)**
+
+| seed | eps | n_val_pos | val_auroc_D | val_auroc_Dplus | thr_D | thr_Dplus | D_coef_msp | D_coef_margin | D_coef_mahalanobis_benign | D_coef_knn5_benign | Dplus_coef_abs_sum_consistency | Dplus_coef_abs_sum_baselines |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3 | 1.000 | 712 | 0.992 | 0.996 | -0.663 | -1.525 | -0.221 | 0.939 | 1.501 | 1.457 | 12.962 | 3.288 |
+
+**A7 surrogate fit: R^2 of each consistency feature on the rollout vs grad x input cosine (validation rows)**
+
+| seed | eps | rollout_gxi_spearman | rollout_gxi_jacc10 | rollout_gxi_cos | rollout_ig20_spearman | rollout_ig20_jacc10 | rollout_ig20_cos | attnmean_gxi_spearman | attnmean_gxi_jacc10 | attnmean_gxi_cos | attnmean_ig20_spearman | attnmean_ig20_jacc10 | attnmean_ig20_cos |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3 | 1.000 | 0.040 | 0.008 | 1.000 | 0.121 | 0.001 | 0.232 | 0.029 | 0.000 | 0.690 | 0.153 | 0.008 | 0.181 |
+
+Spearman correlation of each consistency feature with the surrogate (validation rows):
+
+| seed | eps | rollout_gxi_spearman | rollout_gxi_jacc10 | rollout_gxi_cos | rollout_ig20_spearman | rollout_ig20_jacc10 | rollout_ig20_cos | attnmean_gxi_spearman | attnmean_gxi_jacc10 | attnmean_gxi_cos | attnmean_ig20_spearman | attnmean_ig20_jacc10 | attnmean_ig20_cos |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3 | 1.000 | -0.217 | 0.017 | 1.000 | -0.369 | -0.153 | 0.467 | -0.164 | -0.037 | 0.785 | -0.394 | -0.210 | 0.339 |
+
+**Attacks: success, success AND undetected, cost vs A1 (0 invalid rows everywhere; the run stops otherwise)**
+
+| eps | attack | seeds | n_rows | evasion_success | cost_vs_A1 | succ_undet_D | succ_undet_Dplus | median_margin_flipped | invalid_rows |
+|---|---|---|---|---|---|---|---|---|---|
+| 1.000 | A1 | 3 | 1494 | 0.693 | 0.000 | 0.014 | 0.001 | 11.363 | 0 |
+| 1.000 | A6norm_w0.5 | 3 | 1494 | 0.704 | -0.011 | 0.096 | 0.017 | 10.269 | 0 |
+| 1.000 | A6_lam1 | 3 | 1494 | 0.611 | 0.082 | 0.096 | 0.003 | 10.708 | 0 |
+| 1.000 | A6_lam100 | 3 | 1494 | 0.351 | 0.342 | 0.093 | 0.000 | 11.052 | 0 |
+
+**Detection on test (negatives = 1,000 benign test rows per seed)**
+
+| eps | attack | detector | n_pos | AUROC [95% CI] | TPR at 5% FPR [95% CI] | test_fpr |
+|---|---|---|---|---|---|---|
+| 1.000 | A1 | D | 1035 | 0.989 [0.985, 0.993] | 0.980 [0.971, 0.988] | 0.050 |
+| 1.000 | A1 | D_plus | 1035 | 0.997 [0.993, 0.999] | 0.998 [0.995, 1.000] | 0.040 |
+| 1.000 | A6norm_w0.5 | D | 1052 | 0.973 [0.967, 0.978] | 0.864 [0.843, 0.883] | 0.050 |
+| 1.000 | A6norm_w0.5 | D_plus | 1052 | 0.994 [0.990, 0.997] | 0.976 [0.967, 0.985] | 0.040 |
+| 1.000 | A6_lam1 | D | 913 | 0.974 [0.967, 0.980] | 0.843 [0.819, 0.867] | 0.050 |
+| 1.000 | A6_lam1 | D_plus | 913 | 0.993 [0.989, 0.996] | 0.996 [0.991, 0.999] | 0.040 |
+| 1.000 | A6_lam100 | D | 524 | 0.938 [0.927, 0.948] | 0.735 [0.697, 0.771] | 0.050 |
+| 1.000 | A6_lam100 
+[INFO] 2026-12-01 01:22:58 - [progress entry, not written]
+
+---
+
+## 2026-12-01 01:22: Stage 6 FINAL: pooled over seeds [3]
+
+**Defenders (validation only)**
+
+| seed | eps | n_val_pos | val_auroc_D | val_auroc_Dplus | thr_D | thr_Dplus | D_coef_msp | D_coef_margin | D_coef_mahalanobis_benign | D_coef_knn5_benign | Dplus_coef_abs_sum_consistency | Dplus_coef_abs_sum_baselines |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3 | 1.000 | 712 | 0.992 | 0.996 | -0.663 | -1.525 | -0.221 | 0.939 | 1.501 | 1.457 | 12.962 | 3.288 |
+
+**A7 surrogate fit: R^2 of each consistency feature on the rollout vs grad x input cosine (validation rows)**
+
+| seed | eps | rollout_gxi_spearman | rollout_gxi_jacc10 | rollout_gxi_cos | rollout_ig20_spearman | rollout_ig20_jacc10 | rollout_ig20_cos | attnmean_gxi_spearman | attnmean_gxi_jacc10 | attnmean_gxi_cos | attnmean_ig20_spearman | attnmean_ig20_jacc10 | attnmean_ig20_cos |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3 | 1.000 | 0.040 | 0.008 | 1.000 | 0.121 | 0.001 | 0.232 | 0.029 | 0.000 | 0.690 | 0.153 | 0.008 | 0.181 |
+
+Spearman correlation of each consistency feature with the surrogate (validation rows):
+
+| seed | eps | rollout_gxi_spearman | rollout_gxi_jacc10 | rollout_gxi_cos | rollout_ig20_spearman | rollout_ig20_jacc10 | rollout_ig20_cos | attnmean_gxi_spearman | attnmean_gxi_jacc10 | attnmean_gxi_cos | attnmean_ig20_spearman | attnmean_ig20_jacc10 | attnmean_ig20_cos |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 3 | 1.000 | -0.217 | 0.017 | 1.000 | -0.369 | -0.153 | 0.467 | -0.164 | -0.037 | 0.785 | -0.394 | -0.210 | 0.339 |
+
+**Attacks: success, success AND undetected, cost vs A1 (0 invalid rows everywhere; the run stops otherwise)**
+
+| eps | attack | seeds | n_rows | evasion_success | cost_vs_A1 | succ_undet_D | succ_undet_Dplus | median_margin_flipped | invalid_rows |
+|---|---|---|---|---|---|---|---|---|---|
+| 1.000 | A1 | 3 | 1494 | 0.693 | 0.000 | 0.014 | 0.001 | 11.363 | 0 |
+| 1.000 | A6norm_w0.5 | 3 | 1494 | 0.704 | -0.011 | 0.096 | 0.017 | 10.269 | 0 |
+| 1.000 | A6_lam1 | 3 | 1494 | 0.611 | 0.082 | 0.096 | 0.003 | 10.708 | 0 |
+| 1.000 | A6_lam100 | 3 | 1494 | 0.351 | 0.342 | 0.093 | 0.000 | 11.052 | 0 |
+
+**Detection on test (negatives = 1,000 benign test rows per seed)**
+
+| eps | attack | detector | n_pos | AUROC [95% CI] | TPR at 5% FPR [95% CI] | test_fpr |
+|---|---|---|---|---|---|---|
+| 1.000 | A1 | D | 1035 | 0.989 [0.985, 0.993] | 0.980 [0.971, 0.988] | 0.050 |
+| 1.000 | A1 | D_plus | 1035 | 0.997 [0.993, 0.999] | 0.998 [0.995, 1.000] | 0.040 |
+| 1.000 | A6norm_w0.5 | D | 1052 | 0.973 [0.967, 0.978] | 0.864 [0.843, 0.883] | 0.050 |
+| 1.000 | A6norm_w0.5 | D_plus | 1052 | 0.994 [0.990, 0.997] | 0.976 [0.967, 0.985] | 0.040 |
+| 1.000 | A6_lam1 | D | 913 | 0.974 [0.967, 0.980] | 0.843 [0.819, 0.867] | 0.050 |
+| 1.000 | A6_lam1 | D_plus | 913 | 0.993 [0.989, 0.996] | 0.996 [0.991, 0.999] | 0.040 |
+| 1.000 | A6_lam100 | D | 524 | 0.938 [0.927, 0.948] | 0.735 [0.697, 0.771] | 0.050 |
+| 1.000 | A6_lam100 | D_plus | 524 
+[INFO] 2026-12-01 01:22:58 - Finished in 419.7 s
+[2026-12-01 01:22:59] python -B -m src_rev2.stage6e_strong --set stage6e.seeds_e=[3]
+[INFO] 2026-12-01 01:23:02 - Run dir: results_rev2\runs\20261201-012302_stage6e_strong  seed=2026
+[INFO] 2026-12-01 01:23:02 - Part 1 union of 7:
+ seeds  n_source_rows  union_flipped  succ_undet_union_D  succ_undet_union_Dplus  Dplus_minus_D  ci_lo  ci_hi
+seed 3           1494          0.809               0.096                   0.019         -0.078 -0.091 -0.065
+pooled           1494          0.809               0.096                   0.019         -0.078 -0.090 -0.064
+[INFO] 2026-12-01 01:24:04 - Stand-in quality (seed 0 val):
+               feature    r2  spearman  n_rows
+  rollout_gxi_spearman 0.967     0.978    2852
+    rollout_gxi_jacc10 0.777     0.879    2852
+       rollout_gxi_cos 1.000     1.000    2852
+ rollout_ig20_spearman 0.940     0.959    2852
+   rollout_ig20_jacc10 0.780     0.877    2852
+      rollout_ig20_cos 0.996     0.998    2852
+ attnmean_gxi_spearman 0.967     0.980    2852
+   attnmean_gxi_jacc10 0.756     0.881    2852
+      attnmean_gxi_cos 1.000     1.000    2852
+attnmean_ig20_spearman 0.960     0.979    2852
+  attnmean_ig20_jacc10 0.805     0.892    2852
+     attnmean_ig20_cos 0.997     0.999    2852
+median R^2 0.963
+[INFO] 2026-12-01 01:24:10 - RUNTIME ESTIMATE: chunk 100 (peak 2.83 GB), 1.10 s per step on 500 rows -> 11.1 min per variant per seed -> 0.62 h total (limit 3.0 h)
+[INFO] 2026-12-01 01:37:22 - seed 3 A8_lam1: success 0.633, succ_undet D 0.084 D_plus 0.052 [792 s]
+[INFO] 2026-12-01 01:51:17 - seed 3 A8_lam100: success 0.404, succ_undet D 0.047 D_plus 0.023 [835 s]
+[INFO] 2026-12-01 02:06:20 - seed 3 A8norm_w0.5: success 0.683, succ_undet D 0.091 D_plus 0.058 [903 s]
+[INFO] 2026-12-01 02:06:26 - [progress entry, not written]
+
+---
+
+## 2026-12-01 02:06: Stage 6e: strong attacker A8, seed 3
+
+eps 1.0; seeds [3]; source rows = Stage 5 rows (150 per attack class); negatives = the saved 1,000 benign test rows per seed; saved Stage 6 FINAL defenders and thresholds (nothing retrained). A1, A6 and A7 rows are the saved Stage 6 FINAL rows; A8 rows are new.
+
+**A8 stand-in quality (seed 0 VALIDATION rows: val benign predicted benign + val A1 rows that flip; stand-ins computed with the same target class as the true features)**
+
+| feature | r2 | spearman | n_rows |
+|---|---|---|---|
+| rollout_gxi_spearman | 0.967 | 0.978 | 2852 |
+| rollout_gxi_jacc10 | 0.777 | 0.879 | 2852 |
+| rollout_gxi_cos | 1.000 | 1.000 | 2852 |
+| rollout_ig20_spearman | 0.940 | 0.959 | 2852 |
+| rollout_ig20_jacc10 | 0.780 | 0.877 | 2852 |
+| rollout_ig20_cos | 0.996 | 0.998 | 2852 |
+| attnmean_gxi_spearman | 0.967 | 0.980 | 2852 |
+| attnmean_gxi_jacc10 | 0.756 | 0.881 | 2852 |
+| attnmean_gxi_cos | 1.000 | 1.000 | 2852 |
+| attnmean_ig20_spearman | 0.960 | 0.979 | 2852 |
+| attnmean_ig20_jacc10 | 0.805 | 0.892 | 2852 |
+| attnmean_ig20_cos | 0.997 | 0.999 | 2852 |
+
+**Attacks: success, success AND undetected, cost vs A1 (0 invalid rows)**
+
+| attack | seeds | n_rows | evasion_success | cost_vs_A1 | succ_undet_D | succ_undet_Dplus | invalid_rows |
+|---|---|---|---|---|---|---|---|
+| A1 | 3 | 1494 | 0.693 | 0.000 | 0.014 | 0.001 | 0 |
+| A6_lam1 | 3 | 1494 | 0.611 | 0.082 | 0.096 | 0.003 | 0 |
+| A6_lam100 | 3 | 1494 | 0.351 | 0.342 | 0.093 | 0.000 | 0 |
+| A6norm_w0.5 | 3 | 1494 | 0.704 | -0.011 | 0.096 | 0.017 | 0 |
+| A8_lam1 | 3 | 1494 | 0.633 | 0.060 | 0.084 | 0.052 | 0 |
+| A8_lam100 | 3 | 1494 | 0.404 | 0.288 | 0.047 | 0.023 | 0 |
+| A8norm_w0.5 | 3 | 1494 | 0.683 | 0.010 | 0.091 | 0.058 | 0 |
+
+**Detection on the attack rows (TPR among flipped rows, threshold from validation)**
+
+| attack | detector | n_pos | AUROC [95% CI] | TPR at 5% FPR [95% CI] | test_fpr |
+|---|---|---|---|---|---|
+| A1 | D | 1035 | 0.989 [0.985, 0.993] | 0.980 [0.971, 0.987] | 0.050 |
+| A1 | D_plus | 1035 | 0.997 [0.994, 0.999] | 0.998 [0.995, 1.000] | 0.040 |
+| A6_lam1 | D | 913 | 0.974 [0.967, 0.980] | 0.843 [0.819, 0.864] | 0.050 |
+| A6_lam1 | D_plus | 913 | 0.993 [0.989, 0.996] | 0.996 [0.990, 0.999] | 0.040 |
+| A6_lam100 | D | 524 | 0.938 [0.927, 0.950] | 0.735 [0.697, 0.775] | 0.050 |
+| A6_lam100 | D_plus | 524 | 0.990 [0.986, 0.995] | 1.000 [1.000, 1.000] | 0.040 |
+| A6norm_w0.5 | D | 1052 | 0.973 [0.967, 0.978] | 0.864 [0.844, 0.885] | 0.050 |
+| A6norm_w0.5 | D_plus | 1052 | 0.994 [0.991, 0.996] | 0.976 [0.967, 0.985] | 0.040 |
+| A8_lam1 | D | 945 | 0.970 [0.963, 0.976] | 0.868 [0.846, 0.889] | 0.050 |
+| A8_lam1 | D_plus | 945 | 0.985 [0.980, 0.990] | 0.917 [0.901, 0.934] | 0.040 |
+| A8_lam100 | D | 604 | 0.975 [0.969, 0.981] | 0.884 [0.859, 0.907] | 0.050 |
+| A8_lam100 | D_plus | 604 | 0.988 [0.984, 0.993] | 0.944 [0.924, 0.960] | 0.040 |
+| A8norm_w0.5 | D | 1020 | 0.972 [0.966, 0.978] | 0.867 [0.844, 0.887] | 0.050 |
+| A8norm_w0.5 | D_plus | 1020 | 0.989 [0.985, 0.992] | 0.915 [0.897, 0.931] | 0.040 |
+
+**Paired D_plus minus D (same rows)**
+
+| attack | n_pos | TPR D_plus - D [95% CI] | AUROC D_plus - D [95% CI] |
+|---|---|---|---|
+| A1 | 1035 | 0.018 [0.010, 0.027] | 0.007 [0.005, 0.010] |
+| A6_lam1 | 913 | 0.152 [0.130, 0.175] | 0.019 [0.015, 0.024] |
+| A6_lam100 | 524 | 0.265 [0.225, 0.300] | 0.052 [0.043, 0.061] |
+| A6norm_w0.5 | 1052 | 0.112 [0.095, 0.131] | 0.021 [0.016, 0.026] |
+| A8_lam1 | 945 | 0.050 [0.033, 0.068] | 0.015 [0.011, 0.019] |
+| A8_lam100 | 604 | 0.060 [0.038, 0.081] | 0.013 [0.009, 0.018] |
+| A8norm_w0.5 | 1020 | 0.048 [0.034, 0.063] | 0.017 [0.013, 0.021] |
+
+**Oracle union (an attacker with query access to the detector that keeps the best candidate per row)**
+
+| candidates | n_source_rows | union_flipped | succ_undet_union_D | succ_undet_union_Dplus | Dplus - D [95% CI] |
+|---|---|---|---|---|---|
+| union of 7 (A1, A6 x 3, A7 x 3) | 1494 | 0.809 | 0.096 | 0.019 | -0.078 [-0.090, -0.065] |
+| uni
+[INFO] 2026-12-01 02:06:32 - [progress entry, not written]
+
+---
+
+## 2026-12-01 02:06: Stage 6e: strong attacker A8, pooled over seeds 0 and 2
+
+eps 1.0; seeds [3]; source rows = Stage 5 rows (150 per attack class); negatives = the saved 1,000 benign test rows per seed; saved Stage 6 FINAL defenders and thresholds (nothing retrained). A1, A6 and A7 rows are the saved Stage 6 FINAL rows; A8 rows are new.
+
+
+**Attacks: success, success AND undetected, cost vs A1 (0 invalid rows)**
+
+| attack | seeds | n_rows | evasion_success | cost_vs_A1 | succ_undet_D | succ_undet_Dplus | invalid_rows |
+|---|---|---|---|---|---|---|---|
+| A1 | 3 | 1494 | 0.693 | 0.000 | 0.014 | 0.001 | 0 |
+| A6_lam1 | 3 | 1494 | 0.611 | 0.082 | 0.096 | 0.003 | 0 |
+| A6_lam100 | 3 | 1494 | 0.351 | 0.342 | 0.093 | 0.000 | 0 |
+| A6norm_w0.5 | 3 | 1494 | 0.704 | -0.011 | 0.096 | 0.017 | 0 |
+| A8_lam1 | 3 | 1494 | 0.633 | 0.060 | 0.084 | 0.052 | 0 |
+| A8_lam100 | 3 | 1494 | 0.404 | 0.288 | 0.047 | 0.023 | 0 |
+| A8norm_w0.5 | 3 | 1494 | 0.683 | 0.010 | 0.091 | 0.058 | 0 |
+
+**Detection on the attack rows (TPR among flipped rows, threshold from validation)**
+
+| attack | detector | n_pos | AUROC [95% CI] | TPR at 5% FPR [95% CI] | test_fpr |
+|---|---|---|---|---|---|
+| A1 | D | 1035 | 0.989 [0.985, 0.993] | 0.980 [0.971, 0.987] | 0.050 |
+| A1 | D_plus | 1035 | 0.997 [0.994, 0.999] | 0.998 [0.995, 1.000] | 0.040 |
+| A6_lam1 | D | 913 | 0.974 [0.967, 0.980] | 0.843 [0.819, 0.864] | 0.050 |
+| A6_lam1 | D_plus | 913 | 0.993 [0.989, 0.996] | 0.996 [0.990, 0.999] | 0.040 |
+| A6_lam100 | D | 524 | 0.938 [0.927, 0.950] | 0.735 [0.697, 0.775] | 0.050 |
+| A6_lam100 | D_plus | 524 | 0.990 [0.986, 0.995] | 1.000 [1.000, 1.000] | 0.040 |
+| A6norm_w0.5 | D | 1052 | 0.973 [0.967, 0.978] | 0.864 [0.844, 0.885] | 0.050 |
+| A6norm_w0.5 | D_plus | 1052 | 0.994 [0.991, 0.996] | 0.976 [0.967, 0.985] | 0.040 |
+| A8_lam1 | D | 945 | 0.970 [0.963, 0.976] | 0.868 [0.846, 0.889] | 0.050 |
+| A8_lam1 | D_plus | 945 | 0.985 [0.980, 0.990] | 0.917 [0.901, 0.934] | 0.040 |
+| A8_lam100 | D | 604 | 0.975 [0.969, 0.981] | 0.884 [0.859, 0.907] | 0.050 |
+| A8_lam100 | D_plus | 604 | 0.988 [0.984, 0.993] | 0.944 [0.924, 0.960] | 0.040 |
+| A8norm_w0.5 | D | 1020 | 0.972 [0.966, 0.978] | 0.867 [0.844, 0.887] | 0.050 |
+| A8norm_w0.5 | D_plus | 1020 | 0.989 [0.985, 0.992] | 0.915 [0.897, 0.931] | 0.040 |
+
+**Paired D_plus minus D (same rows)**
+
+| attack | n_pos | TPR D_plus - D [95% CI] | AUROC D_plus - D [95% CI] |
+|---|---|---|---|
+| A1 | 1035 | 0.018 [0.010, 0.027] | 0.007 [0.005, 0.010] |
+| A6_lam1 | 913 | 0.152 [0.130, 0.175] | 0.019 [0.015, 0.024] |
+| A6_lam100 | 524 | 0.265 [0.225, 0.300] | 0.052 [0.043, 0.061] |
+| A6norm_w0.5 | 1052 | 0.112 [0.095, 0.131] | 0.021 [0.016, 0.026] |
+| A8_lam1 | 945 | 0.050 [0.033, 0.068] | 0.015 [0.011, 0.019] |
+| A8_lam100 | 604 | 0.060 [0.038, 0.081] | 0.013 [0.009, 0.018] |
+| A8norm_w0.5 | 1020 | 0.048 [0.034, 0.063] | 0.017 [0.013, 0.021] |
+
+**Oracle union (an attacker with query access to the detector that keeps the best candidate per row)**
+
+| candidates | n_source_rows | union_flipped | succ_undet_union_D | succ_undet_union_Dplus | Dplus - D [95% CI] |
+|---|---|---|---|---|---|
+| union of 7 (A1, A6 x 3, A7 x 3) | 1494 | 0.809 | 0.096 | 0.019 | -0.078 [-0.090, -0.065] |
+| union of 10 (+ A8 x 3) | 1494 | 0.838 | 0.096 | 0.093 | -0.003 [-0.011, 0.004] |
+
+Union of 10, per source class:
+
+| class | union_flipped | union_undet_D | union_undet_Dplus |
+|---|---|---|---|
+| bot | 1.000 | 0.944 | 0.826 |
+| ddos | 0.020 | 0.000 | 0.000 |
+| dos_goldeneye | 0.880 | 0.033 | 0.073 |
+| dos_hulk | 0.880 | 0.000 | 0.000 |
+| dos_slowhttptest | 0.980 | 0.000 | 0.000 |
+| dos_slowloris | 0.760 | 0.000 | 0.000 |
+| ftp_patator | 1.000 | 0.000 | 0.000 |
+| portscan | 0.867 | 0.000 | 0.000 |
+| ssh_patator | 1.000 | 0.000 | 0.000 |
+| webattack | 1.000 | 0.020 | 0.060 |
+
+**A8 lambda 1, per source class**
+
+| class | n | success | succ_undet_D | succ_undet_Dplus | tpr_D | tpr_Dplus |
+|---|---|---|---|---|---|---|
+| bot | 144 | 0.993 | 0.861 | 0.444 | 0.133 | 
+[INFO] 2026-12-01 02:06:32 - Finished in 2610.8 s
+[2026-12-01 02:06:33] python -B -m src_rev2.stage7e_defense_2018 --set stage7e.seeds=[3]
+[INFO] 2026-12-01 02:06:37 - Run dir: results_rev2\runs\20261201-020637_stage7e_defense_2018  seed=2026
+[INFO] 2026-12-01 02:06:43 - 985 test source rows, 684 val source rows; classes ['benign', 'bot', 'ddos', 'dos_goldeneye', 'dos_hulk', 'dos_slowloris', 'ssh_patator', 'webattack']
+[INFO] 2026-12-01 02:07:34 - A8 STAND-IN QUALITY (validation rows), before the attacks:
+ seed                feature    r2  spearman  n_rows  n_val_benign  n_val_a1_flipped
+    3   rollout_gxi_spearman 0.873     0.921    2501          2000               501
+    3     rollout_gxi_jacc10 0.616     0.828    2501          2000               501
+    3        rollout_gxi_cos 1.000     1.000    2501          2000               501
+    3  rollout_ig20_spearman 0.900     0.942    2501          2000               501
+    3    rollout_ig20_jacc10 0.704     0.819    2501          2000               501
+    3       rollout_ig20_cos 0.964     0.978    2501          2000               501
+    3  attnmean_gxi_spearman 0.847     0.876    2501          2000               501
+    3    attnmean_gxi_jacc10 0.686     0.856    2501          2000               501
+    3       attnmean_gxi_cos 1.000     1.000    2501          2000               501
+    3 attnmean_ig20_spearman 0.893     0.928    2501          2000               501
+    3   attnmean_ig20_jacc10 0.702     0.835    2501          2000               501
+    3      attnmean_ig20_cos 0.974     0.986    2501          2000               501
+median R^2 per seed: {3: 0.883}
+A8 STAND-IN QUALITY (validation rows), before the attacks:
+ seed                feature    r2  spearman  n_rows  n_val_benign  n_val_a1_flipped
+    3   rollout_gxi_spearman 0.873     0.921    2501          2000               501
+    3     rollout_gxi_jacc10 0.616     0.828    2501          2000               501
+    3        rollout_gxi_cos 1.000     1.000    2501          2000               501
+    3  rollout_ig20_spearman 0.900     0.942    2501          2000               501
+    3    rollout_ig20_jacc10 0.704     0.819    2501          2000               501
+    3       rollout_ig20_cos 0.964     0.978    2501          2000               501
+    3  attnmean_gxi_spearman 0.847     0.876    2501          2000               501
+    3    attnmean_gxi_jacc10 0.686     0.856    2501          2000               501
+    3       attnmean_gxi_cos 1.000     1.000    2501          2000               501
+    3 attnmean_ig20_spearman 0.893     0.928    2501          2000               501
+    3   attnmean_ig20_jacc10 0.702     0.835    2501          2000               501
+    3      attnmean_ig20_cos 0.974     0.986    2501          2000               501
+median R^2 per seed: {3: 0.883}
+[INFO] 2026-12-01 02:10:08 - seed 3: negatives scored in 144 s
+[INFO] 2026-12-01 02:11:37 - seed 3 eps 1.0 A6_lam1: success 0.475, succ_undet D 0.007 D_plus 0.002 [47 s, peak 2.92 GB]
+[INFO] 2026-12-01 02:21:13 - seed 3 eps 1.0 A8_lam1: success 0.610, succ_undet D 0.003 D_plus 0.026 [576 s, peak 3.51 GB]
+[INFO] 2026-12-01 02:21:13 - RUNTIME ESTIMATE: negatives 144 s, defenders 42 s, A6_lam1 46 s, A8_lam1 (chunk 100) 576 s per setting on seed 3, eps 1.0; full run about 0.67 h (limit 5.0 h)
+RUNTIME ESTIMATE: negatives 144 s, defenders 42 s, A6_lam1 46 s, A8_lam1 (chunk 100) 576 s per setting on seed 3, eps 1.0; full run about 0.67 h (limit 5.0 h)
+[INFO] 2026-12-01 02:21:15 - seed 3 eps 1.0 A1: success 0.781, succ_undet D 0.001 D_plus 0.000 [2 s, peak 2.92 GB]
+[INFO] 2026-12-01 02:22:18 - seed 3 eps 1.0 A6_lam100: success 0.454, succ_undet D 0.009 D_plus 0.006 [63 s, peak 2.92 GB]
+[INFO] 2026-12-01 02:23:30 - seed 3 eps 1.0 A6norm_w0.5: success 0.796, succ_undet D 0.022 D_plus 0.002 [72 s, peak 2.92 GB]
+[INFO] 2026-12-01 02:32:31 - seed 3 eps 1.0 A8_lam100: success 0.587, succ_undet D 0.002 D_plus 0.019 [541 s, peak 3.51 GB]
+[INFO] 2026-12-01 02:41:33 - seed 3 eps 1.0 A8norm_w0.5: success 0.815, succ_undet D 0.002 D_plus 0.044 [542 s, peak 3.51 GB]
+[INFO] 2026-12-01 02:41:38 - seed 3 finished in 34.1 min
+[INFO] 2026-12-01 02:41:56 - done; total 0.59 h
+[INFO] 2026-12-01 02:41:56 - Finished in 2118.4 s
+[2026-12-01 02:41:56] python -B -m src_rev2.stage9_dplus_ablation gate0 --seeds 3 --max-hours 3
+[2026-12-01 02:48:50] python -B -m src_rev2.stage9_dplus_ablation stageA --seeds 3 --max-hours 3
+[2026-12-01 03:09:21] python -B -m src_rev2.stage9c_a8x attack --seeds 3 --max-hours 5
+finished attack in 8447 s
+[2026-12-01 05:30:12] python -B -m src_rev2.stage9d_a6x attack --seeds 3 --max-hours 3
+finished attack in 338 s
+[run_all 2026-12-01 05:35:53] finished seed3 (attempt 1)
+[run_all 2026-12-01 05:35:53] start seed4 attempt 1: run_rev2.ps1 -Step seed -Seed 4
+[2026-12-01 05:35:53] python -B -m src_rev2.stage2_train --set stage2.ftt.seeds=[4]
+[INFO] 2026-12-01 05:35:56 - Run dir: results_rev2\runs\20261201-053556_stage2_train  seed=2026
+[INFO] 2026-12-01 05:35:56 - Loaded train: 906981 rows
+[INFO] 2026-12-01 05:35:56 - Loaded val: 302329 rows
+[INFO] 2026-12-01 05:35:56 - Loaded test: 302327 rows
+[INFO] 2026-12-01 05:35:58 - Preprocess train: clipped 3335 of 65302632 values, negatives into log1p 0
+[INFO] 2026-12-01 05:35:58 - Preprocess val: clipped 602 of 21767688 values, negatives into log1p 0
+[INFO] 2026-12-01 05:35:59 - Preprocess test: clipped 1257 of 21767544 values, negatives into log1p 0
+[INFO] 2026-12-01 05:35:59 - Class weights (sqrt_inv), sampler=none:
+           class  train_count    weight
+          benign       740728  0.601669
+             bot          431 24.943002
+            ddos        56261  2.183150
+   dos_goldeneye         3977  8.211255
+        dos_hulk        93476  1.693703
+dos_slowhttptest         2770  9.838921
+   dos_slowloris         3080  9.330652
+     ftp_patator         2351 10.679749
+        portscan          981 16.533045
+     ssh_patator         1739 12.417597
+       webattack         1187 15.030104
+[INFO] 2026-12-01 05:36:00 - [ftt seed=4] params=239,723 steps/epoch=886 amp=True
+[INFO] 2026-12-01 05:37:07 - [ftt seed=4] epoch  1 loss=0.3413 val_macroF1=0.9626 (58.6s) *
+[INFO] 2026-12-01 05:38:13 - [ftt seed=4] epoch  2 loss=0.0181 val_macroF1=0.9699 (58.2s) *
+[INFO] 2026-12-01 05:39:19 - [ftt seed=4] epoch  3 loss=0.0138 val_macroF1=0.9738 (58.3s) *
+[INFO] 2026-12-01 05:40:25 - [ftt seed=4] epoch  4 loss=0.0110 val_macroF1=0.9800 (58.2s) *
+[INFO] 2026-12-01 05:41:31 - [ftt seed=4] epoch  5 loss=0.0101 val_macroF1=0.9729 (58.3s)
+[INFO] 2026-12-01 05:42:37 - [ftt seed=4] epoch  6 loss=0.0099 val_macroF1=0.9733 (58.2s)
+[INFO] 2026-12-01 05:43:43 - [ftt seed=4] epoch  7 loss=0.0090 val_macroF1=0.9757 (58.2s)
+[INFO] 2026-12-01 05:44:49 - [ftt seed=4] epoch  8 loss=0.0081 val_macroF1=0.9703 (58.2s)
+[INFO] 2026-12-01 05:45:55 - [ftt seed=4] epoch  9 loss=0.0078 val_macroF1=0.9774 (58.2s)
+[INFO] 2026-12-01 05:45:55 - [ftt seed=4] early stop at epoch 9 (best epoch 4)
+[INFO] 2026-12-01 05:45:55 - [ftt seed=4] best epoch 4 val macro-F1 0.9800, peak GPU mem 3.91 GB
+[INFO] 2026-12-01 05:46:11 - [ftt seed=4] val macro-F1 0.9800  test macro-F1 0.9217
+[INFO] 2026-12-01 05:46:11 - Summary:
+model split      metric  n_seeds     mean  std per_seed
+  ftt  test    macro_f1        1 0.921672  NaN   0.9217
+  ftt  test weighted_f1        1 0.996959  NaN   0.9970
+  ftt  test    accuracy        1 0.996808  NaN   0.9968
+  ftt   val    macro_f1        1 0.979981  NaN   0.9800
+  ftt   val weighted_f1        1 0.999106  NaN   0.9991
+  ftt   val    accuracy        1 0.999094  NaN   0.9991
+[INFO] 2026-12-01 05:46:11 - Finished in 615.4 s
+[2026-12-01 05:46:12] python -B -m src_rev2.stage7b_prepare_train_2018 --seeds 4
+[INFO] 2026-12-01 05:46:14 - Run dir: results_rev2\runs\20261201-054614_stage7b_prepare_train_2018  seed=2026
+[INFO] 2026-12-01 05:46:17 - RUNTIME ESTIMATE (upper bound, 20 epochs per seed): 0.66 h
+[INFO] 2026-12-01 05:46:18 - [ftt seed=4] params=239,432 steps/epoch=1070 amp=True
+[INFO] 2026-12-01 05:47:38 - [ftt seed=4] epoch  1 loss=0.2047 val_macroF1=0.9483 (70.6s) *
+[INFO] 2026-12-01 05:48:58 - [ftt seed=4] epoch  2 loss=0.0101 val_macroF1=0.9565 (70.3s) *
+[INFO] 2026-12-01 05:50:18 - [ftt seed=4] epoch  3 loss=0.0082 val_macroF1=0.9485 (70.2s)
+[INFO] 2026-12-01 05:51:38 - [ftt seed=4] epoch  4 loss=0.0073 val_macroF1=0.9539 (70.3s)
+[INFO] 2026-12-01 05:52:57 - [ftt seed=4] epoch  5 loss=0.0062 val_macroF1=0.9824 (70.2s) *
+[INFO] 2026-12-01 05:54:17 - [ftt seed=4] epoch  6 loss=0.0058 val_macroF1=0.9605 (70.3s)
+[INFO] 2026-12-01 05:55:37 - [ftt seed=4] epoch  7 loss=0.0065 val_macroF1=0.9812 (70.2s)
+[INFO] 2026-12-01 05:56:56 - [ftt seed=4] epoch  8 loss=0.0059 val_macroF1=0.9830 (70.3s) *
+[INFO] 2026-12-01 05:58:16 - [ftt seed=4] epoch  9 loss=0.0055 val_macroF1=0.9752 (70.2s)
+[INFO] 2026-12-01 05:59:36 - [ftt seed=4] epoch 10 loss=0.0053 val_macroF1=0.9806 (70.3s)
+[INFO] 2026-12-01 06:00:56 - [ftt seed=4] epoch 11 loss=0.0053 val_macroF1=0.9850 (70.2s) *
+[INFO] 2026-12-01 06:02:15 - [ftt seed=4] epoch 12 loss=0.0052 val_macroF1=0.9863 (70.3s) *
+[INFO] 2026-12-01 06:03:35 - [ftt seed=4] epoch 13 loss=0.0051 val_macroF1=0.9832 (70.2s)
+[INFO] 2026-12-01 06:04:55 - [ftt seed=4] epoch 14 loss=0.0053 val_macroF1=0.9857 (70.3s)
+[INFO] 2026-12-01 06:06:14 - [ftt seed=4] epoch 15 loss=0.0049 val_macroF1=0.9872 (70.2s) *
+[INFO] 2026-12-01 06:07:34 - [ftt seed=4] epoch 16 loss=0.0048 val_macroF1=0.9892 (70.3s) *
+[INFO] 2026-12-01 06:08:54 - [ftt seed=4] epoch 17 loss=0.0048 val_macroF1=0.9872 (70.2s)
+[INFO] 2026-12-01 06:10:14 - [ftt seed=4] epoch 18 loss=0.0047 val_macroF1=0.9891 (70.3s)
+[INFO] 2026-12-01 06:11:33 - [ftt seed=4] epoch 19 loss=0.0047 val_macroF1=0.9891 (70.3s)
+[INFO] 2026-12-01 06:12:53 - [ftt seed=4] epoch 20 loss=0.0047 val_macroF1=0.9891 (70.3s)
+[INFO] 2026-12-01 06:12:53 - [ftt seed=4] best epoch 16 val macro-F1 0.9892, peak GPU mem 4.00 GB
+[INFO] 2026-12-01 06:13:12 - seed 4: test macro-F1 0.9900 (1596 s)
+[INFO] 2026-12-01 06:13:12 - Finished in 1617.9 s
+[2026-12-01 06:13:13] python -B -m src_rev2.stage5_fullrun --set stage5.seeds=[4]
+[INFO] 2026-12-01 06:13:16 - Run dir: results_rev2\runs\20261201-061316_stage5_fullrun  seed=2026
+[INFO] 2026-12-01 06:13:16 - seed 4: 1494 source rows, clean predicted as label: 1488
+[INFO] 2026-12-01 06:14:01 - seed 4 constrained_A1_eps1: success 0.762, valid 1.000 [45 s]
+[INFO] 2026-12-01 06:14:01 - Finished in 45.1 s
+[2026-12-01 06:14:01] python -B -m src_rev2.stage7d_attack_2018 --set stage7d.seeds=[4]
+[INFO] 2026-12-01 06:14:04 - Run dir: results_rev2\runs\20261201-061404_stage7d_attack_2018  seed=2026
+[INFO] 2026-12-01 06:14:04 - class families: {'benign': 'benign', 'bot': 'botnet', 'ddos': 'volumetric_dos', 'dos_goldeneye': 'volumetric_dos', 'dos_hulk': 'volumetric_dos', 'dos_slowloris': 'slow_dos', 'ssh_patator': 'brute_force', 'webattack': 'web'}
+[INFO] 2026-12-01 06:14:07 - A1b targets 2018: {'bot': 'webattack', 'ddos': 'dos_hulk', 'dos_goldeneye': 'dos_hulk', 'dos_hulk': 'dos_slowloris', 'dos_slowloris': 'dos_goldeneye', 'ssh_patator': 'webattack', 'webattack': 'bot'}
+[INFO] 2026-12-01 06:14:07 - source rows:
+        class  selection_rows  excluded_neardup_lt_1e-3  invariant_violators_all_candidates  invariant_violators_after_neardup_rule  eligible  used  below_min_rows    flag
+          bot             500                         0                                   0                                       0       500   150           False        
+         ddos             500                         0                                   0                                       0       500   150           False        
+dos_goldeneye             500                         0                                   0                                       0       500   150           False        
+     dos_hulk             500                         0                                   0                                       0       500   150           False        
+dos_slowloris             500                       234                                   0                                       0       266   150           False        
+  ssh_patator             500                         0                                   0                                       0       500   150           False        
+    webattack              85                         0                                   0                                       0        85    85           False n < 100
+[INFO] 2026-12-01 06:14:07 - seed 4: 985 source rows, clean predicted as label: 985
+[INFO] 2026-12-01 06:14:41 - seed 4 constrained_A1_eps1: success 0.388, valid 1.000 [33 s]
+[INFO] 2026-12-01 06:14:41 - Finished in 36.9 s
+[2026-12-01 06:14:41] python -B -m src_rev2.stage6d_final --set stage6d.seeds=[4]
+[INFO] 2026-12-01 06:14:44 - Run dir: results_rev2\runs\20261201-061444_stage6d_final  seed=2026
+[INFO] 2026-12-01 06:14:52 - Measured: A6 step 0.355 s, A7 step 0.444 s (1494 rows), scoring 1.92 ms/row
+[INFO] 2026-12-01 06:14:52 - RUNTIME ESTIMATE: 0.23 h for seeds [4] (limit 5.0 h)
+[INFO] 2026-12-01 06:17:22 - seed 4: negatives scored in 137 s
+[INFO] 2026-12-01 06:18:04 - seed 4 eps 1.0 A1: success 0.762, succ_undet D 0.009 D_plus 0.001 [3 s]
+[INFO] 2026-12-01 06:19:07 - seed 4 eps 1.0 A6_lam1: success 0.485, succ_undet D 0.046 D_plus 0.026 [63 s]
+[INFO] 2026-12-01 06:20:08 - seed 4 eps 1.0 A6_lam100: success 0.404, succ_undet D 0.027 D_plus 0.017 [61 s]
+[INFO] 2026-12-01 06:21:23 - seed 4 eps 1.0 A6norm_w0.5: success 0.649, succ_undet D 0.021 D_plus 0.020 [75 s]
+[INFO] 2026-12-01 06:21:26 - [progress entry, not written]
+
+---
+
+## 2026-12-01 06:21: Stage 6 FINAL: seed 4 finished (7 min this session)
+
+**Defenders (validation only)**
+
+| seed | eps | n_val_pos | val_auroc_D | val_auroc_Dplus | thr_D | thr_Dplus | D_coef_msp | D_coef_margin | D_coef_mahalanobis_benign | D_coef_knn5_benign | Dplus_coef_abs_sum_consistency | Dplus_coef_abs_sum_baselines |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 4 | 1.000 | 784 | 0.989 | 0.993 | 0.026 | -0.929 | -0.269 | 1.202 | -0.033 | 2.862 | 15.894 | 4.184 |
+
+**A7 surrogate fit: R^2 of each consistency feature on the rollout vs grad x input cosine (validation rows)**
+
+| seed | eps | rollout_gxi_spearman | rollout_gxi_jacc10 | rollout_gxi_cos | rollout_ig20_spearman | rollout_ig20_jacc10 | rollout_ig20_cos | attnmean_gxi_spearman | attnmean_gxi_jacc10 | attnmean_gxi_cos | attnmean_ig20_spearman | attnmean_ig20_jacc10 | attnmean_ig20_cos |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 4 | 1.000 | 0.041 | 0.000 | 1.000 | 0.005 | 0.000 | 0.086 | 0.027 | 0.001 | 0.695 | 0.000 | 0.000 | 0.032 |
+
+Spearman correlation of each consistency feature with the surrogate (validation rows):
+
+| seed | eps | rollout_gxi_spearman | rollout_gxi_jacc10 | rollout_gxi_cos | rollout_ig20_spearman | rollout_ig20_jacc10 | rollout_ig20_cos | attnmean_gxi_spearman | attnmean_gxi_jacc10 | attnmean_gxi_cos | attnmean_ig20_spearman | attnmean_ig20_jacc10 | attnmean_ig20_cos |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 4 | 1.000 | 0.183 | 0.050 | 1.000 | 0.077 | 0.058 | 0.367 | 0.145 | 0.092 | 0.813 | -0.013 | 0.039 | 0.249 |
+
+**Attacks: success, success AND undetected, cost vs A1 (0 invalid rows everywhere; the run stops otherwise)**
+
+| eps | attack | seeds | n_rows | evasion_success | cost_vs_A1 | succ_undet_D | succ_undet_Dplus | median_margin_flipped | invalid_rows |
+|---|---|---|---|---|---|---|---|---|---|
+| 1.000 | A1 | 4 | 1494 | 0.762 | 0.000 | 0.009 | 0.001 | 8.930 | 0 |
+| 1.000 | A6norm_w0.5 | 4 | 1494 | 0.649 | 0.113 | 0.021 | 0.020 | 8.422 | 0 |
+| 1.000 | A6_lam1 | 4 | 1494 | 0.485 | 0.278 | 0.046 | 0.026 | 9.001 | 0 |
+| 1.000 | A6_lam100 | 4 | 1494 | 0.404 | 0.358 | 0.027 | 0.017 | 8.517 | 0 |
+
+**Detection on test (negatives = 1,000 benign test rows per seed)**
+
+| eps | attack | detector | n_pos | AUROC [95% CI] | TPR at 5% FPR [95% CI] | test_fpr |
+|---|---|---|---|---|---|---|
+| 1.000 | A1 | D | 1139 | 0.989 [0.984, 0.993] | 0.988 [0.981, 0.994] | 0.049 |
+| 1.000 | A1 | D_plus | 1139 | 0.993 [0.989, 0.996] | 0.998 [0.996, 1.000] | 0.050 |
+| 1.000 | A6norm_w0.5 | D | 970 | 0.988 [0.984, 0.992] | 0.968 [0.956, 0.979] | 0.049 |
+| 1.000 | A6norm_w0.5 | D_plus | 970 | 0.989 [0.984, 0.993] | 0.969 [0.958, 0.979] | 0.050 |
+| 1.000 | A6_lam1 | D | 724 | 0.982 [0.976, 0.988] | 0.905 [0.883, 0.925] | 0.049 |
+| 1.000 | A6_lam1 | D_plus | 724 | 0.983 [0.977, 0.988] | 0.946 [0.930, 0.963] | 0.050 |
+| 1.000 | A6_lam100 | D | 604 | 0.982 [0.976, 0.988] | 0.934 [0.912, 0.954] | 0.049 |
+| 1.000 | A6_lam100 | D_plus | 60
+[INFO] 2026-12-01 06:21:29 - Finished in 405.3 s
+[2026-12-01 06:21:30] python -B -m src_rev2.stage6e_strong --set stage6e.seeds_e=[4]
+[INFO] 2026-12-01 06:21:32 - Run dir: results_rev2\runs\20261201-062132_stage6e_strong  seed=2026
+[INFO] 2026-12-01 06:21:33 - Part 1 union of 7:
+ seeds  n_source_rows  union_flipped  succ_undet_union_D  succ_undet_union_Dplus  Dplus_minus_D  ci_lo  ci_hi
+seed 4           1494          0.793               0.083                    0.06         -0.023 -0.039 -0.007
+pooled           1494          0.793               0.083                    0.06         -0.023 -0.039 -0.008
+[INFO] 2026-12-01 06:21:36 - Stand-in quality (seed 0 val):
+               feature    r2  spearman  n_rows
+  rollout_gxi_spearman 0.967     0.978    2852
+    rollout_gxi_jacc10 0.777     0.879    2852
+       rollout_gxi_cos 1.000     1.000    2852
+ rollout_ig20_spearman 0.940     0.959    2852
+   rollout_ig20_jacc10 0.780     0.877    2852
+      rollout_ig20_cos 0.996     0.998    2852
+ attnmean_gxi_spearman 0.967     0.980    2852
+   attnmean_gxi_jacc10 0.756     0.881    2852
+      attnmean_gxi_cos 1.000     1.000    2852
+attnmean_ig20_spearman 0.960     0.979    2852
+  attnmean_ig20_jacc10 0.805     0.892    2852
+     attnmean_ig20_cos 0.997     0.999    2852
+median R^2 0.963
+[INFO] 2026-12-01 06:21:41 - RUNTIME ESTIMATE: chunk 100 (peak 1.92 GB), 1.03 s per step on 500 rows -> 10.4 min per variant per seed -> 0.59 h total (limit 3.0 h)
+[INFO] 2026-12-01 06:33:18 - seed 4 A8_lam1: success 0.627, succ_undet D 0.041 D_plus 0.069 [697 s]
+[INFO] 2026-12-01 06:45:01 - seed 4 A8_lam100: success 0.499, succ_undet D 0.086 D_plus 0.066 [703 s]
+[INFO] 2026-12-01 06:57:04 - seed 4 A8norm_w0.5: success 0.692, succ_undet D 0.094 D_plus 0.070 [723 s]
+[INFO] 2026-12-01 06:57:10 - [progress entry, not written]
+
+---
+
+## 2026-12-01 06:57: Stage 6e: strong attacker A8, seed 4
+
+eps 1.0; seeds [4]; source rows = Stage 5 rows (150 per attack class); negatives = the saved 1,000 benign test rows per seed; saved Stage 6 FINAL defenders and thresholds (nothing retrained). A1, A6 and A7 rows are the saved Stage 6 FINAL rows; A8 rows are new.
+
+**A8 stand-in quality (seed 0 VALIDATION rows: val benign predicted benign + val A1 rows that flip; stand-ins computed with the same target class as the true features)**
+
+| feature | r2 | spearman | n_rows |
+|---|---|---|---|
+| rollout_gxi_spearman | 0.967 | 0.978 | 2852 |
+| rollout_gxi_jacc10 | 0.777 | 0.879 | 2852 |
+| rollout_gxi_cos | 1.000 | 1.000 | 2852 |
+| rollout_ig20_spearman | 0.940 | 0.959 | 2852 |
+| rollout_ig20_jacc10 | 0.780 | 0.877 | 2852 |
+| rollout_ig20_cos | 0.996 | 0.998 | 2852 |
+| attnmean_gxi_spearman | 0.967 | 0.980 | 2852 |
+| attnmean_gxi_jacc10 | 0.756 | 0.881 | 2852 |
+| attnmean_gxi_cos | 1.000 | 1.000 | 2852 |
+| attnmean_ig20_spearman | 0.960 | 0.979 | 2852 |
+| attnmean_ig20_jacc10 | 0.805 | 0.892 | 2852 |
+| attnmean_ig20_cos | 0.997 | 0.999 | 2852 |
+
+**Attacks: success, success AND undetected, cost vs A1 (0 invalid rows)**
+
+| attack | seeds | n_rows | evasion_success | cost_vs_A1 | succ_undet_D | succ_undet_Dplus | invalid_rows |
+|---|---|---|---|---|---|---|---|
+| A1 | 4 | 1494 | 0.762 | 0.000 | 0.009 | 0.001 | 0 |
+| A6_lam1 | 4 | 1494 | 0.485 | 0.278 | 0.046 | 0.026 | 0 |
+| A6_lam100 | 4 | 1494 | 0.404 | 0.358 | 0.027 | 0.017 | 0 |
+| A6norm_w0.5 | 4 | 1494 | 0.649 | 0.113 | 0.021 | 0.020 | 0 |
+| A8_lam1 | 4 | 1494 | 0.627 | 0.136 | 0.041 | 0.069 | 0 |
+| A8_lam100 | 4 | 1494 | 0.499 | 0.264 | 0.086 | 0.066 | 0 |
+| A8norm_w0.5 | 4 | 1494 | 0.692 | 0.070 | 0.094 | 0.070 | 0 |
+
+**Detection on the attack rows (TPR among flipped rows, threshold from validation)**
+
+| attack | detector | n_pos | AUROC [95% CI] | TPR at 5% FPR [95% CI] | test_fpr |
+|---|---|---|---|---|---|
+| A1 | D | 1139 | 0.989 [0.985, 0.993] | 0.988 [0.982, 0.994] | 0.049 |
+| A1 | D_plus | 1139 | 0.993 [0.988, 0.996] | 0.998 [0.996, 1.000] | 0.050 |
+| A6_lam1 | D | 724 | 0.982 [0.976, 0.988] | 0.905 [0.881, 0.924] | 0.049 |
+| A6_lam1 | D_plus | 724 | 0.983 [0.978, 0.988] | 0.946 [0.930, 0.961] | 0.050 |
+| A6_lam100 | D | 604 | 0.982 [0.975, 0.988] | 0.934 [0.911, 0.954] | 0.049 |
+| A6_lam100 | D_plus | 604 | 0.984 [0.978, 0.989] | 0.957 [0.940, 0.972] | 0.050 |
+| A6norm_w0.5 | D | 970 | 0.988 [0.983, 0.993] | 0.968 [0.956, 0.978] | 0.049 |
+| A6norm_w0.5 | D_plus | 970 | 0.989 [0.984, 0.993] | 0.969 [0.958, 0.979] | 0.050 |
+| A8_lam1 | D | 936 | 0.984 [0.978, 0.989] | 0.935 [0.918, 0.950] | 0.049 |
+| A8_lam1 | D_plus | 936 | 0.979 [0.972, 0.984] | 0.890 [0.870, 0.910] | 0.050 |
+| A8_lam100 | D | 745 | 0.975 [0.968, 0.982] | 0.828 [0.801, 0.855] | 0.049 |
+| A8_lam100 | D_plus | 745 | 0.974 [0.966, 0.980] | 0.868 [0.843, 0.891] | 0.050 |
+| A8norm_w0.5 | D | 1034 | 0.984 [0.979, 0.988] | 0.865 [0.842, 0.885] | 0.049 |
+| A8norm_w0.5 | D_plus | 1034 | 0.982 [0.977, 0.987] | 0.899 [0.878, 0.917] | 0.050 |
+
+**Paired D_plus minus D (same rows)**
+
+| attack | n_pos | TPR D_plus - D [95% CI] | AUROC D_plus - D [95% CI] |
+|---|---|---|---|
+| A1 | 1139 | 0.011 [0.004, 0.018] | 0.004 [0.001, 0.006] |
+| A6_lam1 | 724 | 0.041 [0.017, 0.068] | 0.001 [-0.002, 0.004] |
+| A6_lam100 | 604 | 0.023 [-0.002, 0.048] | 0.002 [-0.002, 0.006] |
+| A6norm_w0.5 | 970 | 0.001 [-0.013, 0.014] | 0.000 [-0.002, 0.003] |
+| A8_lam1 | 936 | -0.045 [-0.071, -0.021] | -0.005 [-0.008, -0.002] |
+| A8_lam100 | 745 | 0.040 [0.005, 0.074] | -0.002 [-0.006, 0.003] |
+| A8norm_w0.5 | 1034 | 0.035 [0.017, 0.052] | -0.002 [-0.004, 0.001] |
+
+**Oracle union (an attacker with query access to the detector that keeps the best candidate per row)**
+
+| candidates | n_source_rows | union_flipped | succ_undet_union_D | succ_undet_union_Dplus | Dplus - D [95% CI] |
+|---|---|---|---|---|---|
+| union of 7 (A1, A6 x 3, A7 x 3) | 1494 | 0.793 | 0.083 | 0.060 | -0.023 [-0.039, -0.0
+[INFO] 2026-12-01 06:57:10 - Finished in 2138.1 s
+[2026-12-01 06:57:11] python -B -m src_rev2.stage7e_defense_2018 --set stage7e.seeds=[4]
+[INFO] 2026-12-01 06:57:13 - Run dir: results_rev2\runs\20261201-065713_stage7e_defense_2018  seed=2026
+[INFO] 2026-12-01 06:57:17 - 985 test source rows, 684 val source rows; classes ['benign', 'bot', 'ddos', 'dos_goldeneye', 'dos_hulk', 'dos_slowloris', 'ssh_patator', 'webattack']
+[INFO] 2026-12-01 06:57:17 - A8 STAND-IN QUALITY (validation rows), before the attacks:
+ seed                feature    r2  spearman  n_rows  n_val_benign  n_val_a1_flipped
+    3   rollout_gxi_spearman 0.873     0.921    2501          2000               501
+    3     rollout_gxi_jacc10 0.616     0.828    2501          2000               501
+    3        rollout_gxi_cos 1.000     1.000    2501          2000               501
+    3  rollout_ig20_spearman 0.900     0.942    2501          2000               501
+    3    rollout_ig20_jacc10 0.704     0.819    2501          2000               501
+    3       rollout_ig20_cos 0.964     0.978    2501          2000               501
+    3  attnmean_gxi_spearman 0.847     0.876    2501          2000               501
+    3    attnmean_gxi_jacc10 0.686     0.856    2501          2000               501
+    3       attnmean_gxi_cos 1.000     1.000    2501          2000               501
+    3 attnmean_ig20_spearman 0.893     0.928    2501          2000               501
+    3   attnmean_ig20_jacc10 0.702     0.835    2501          2000               501
+    3      attnmean_ig20_cos 0.974     0.986    2501          2000               501
+median R^2 per seed: {3: 0.883}
+A8 STAND-IN QUALITY (validation rows), before the attacks:
+ seed                feature    r2  spearman  n_rows  n_val_benign  n_val_a1_flipped
+    3   rollout_gxi_spearman 0.873     0.921    2501          2000               501
+    3     rollout_gxi_jacc10 0.616     0.828    2501          2000               501
+    3        rollout_gxi_cos 1.000     1.000    2501          2000               501
+    3  rollout_ig20_spearman 0.900     0.942    2501          2000               501
+    3    rollout_ig20_jacc10 0.704     0.819    2501          2000               501
+    3       rollout_ig20_cos 0.964     0.978    2501          2000               501
+    3  attnmean_gxi_spearman 0.847     0.876    2501          2000               501
+    3    attnmean_gxi_jacc10 0.686     0.856    2501          2000               501
+    3       attnmean_gxi_cos 1.000     1.000    2501          2000               501
+    3 attnmean_ig20_spearman 0.893     0.928    2501          2000               501
+    3   attnmean_ig20_jacc10 0.702     0.835    2501          2000               501
+    3      attnmean_ig20_cos 0.974     0.986    2501          2000               501
+median R^2 per seed: {3: 0.883}
+[INFO] 2026-12-01 06:59:44 - seed 4: negatives scored in 137 s
+[INFO] 2026-12-01 07:01:06 - seed 4 eps 1.0 A6_lam1: success 0.109, succ_undet D 0.000 D_plus 0.000 [48 s, peak 2.93 GB]
+[INFO] 2026-12-01 07:08:58 - seed 4 eps 1.0 A8_lam1: success 0.210, succ_undet D 0.000 D_plus 0.000 [472 s, peak 3.51 GB]
+[INFO] 2026-12-01 07:08:58 - RUNTIME ESTIMATE: negatives 137 s, defenders 34 s, A6_lam1 48 s, A8_lam1 (chunk 100) 472 s per setting on seed 4, eps 1.0; full run about 0.56 h (limit 5.0 h)
+RUNTIME ESTIMATE: negatives 137 s, defenders 34 s, A6_lam1 48 s, A8_lam1 (chunk 100) 472 s per setting on seed 4, eps 1.0; full run about 0.56 h (limit 5.0 h)
+[INFO] 2026-12-01 07:09:00 - seed 4 eps 1.0 A1: success 0.388, succ_undet D 0.000 D_plus 0.000 [2 s, peak 2.93 GB]
+[INFO] 2026-12-01 07:09:45 - seed 4 eps 1.0 A6_lam100: success 0.087, succ_undet D 0.000 D_plus 0.000 [45 s, peak 2.93 GB]
+[INFO] 2026-12-01 07:10:40 - seed 4 eps 1.0 A6norm_w0.5: success 0.290, succ_undet D 0.000 D_plus 0.000 [54 s, peak 2.93 GB]
+[INFO] 2026-12-01 07:18:37 - seed 4 eps 1.0 A8_lam100: success 0.195, succ_undet D 0.000 D_plus 0.001 [478 s, peak 3.51 GB]
+[INFO] 2026-12-01 07:26:44 - seed 4 eps 1.0 A8norm_w0.5: success 0.281, succ_undet D 0.000 D_plus 0.000 [487 s, peak 3.51 GB]
+[INFO] 2026-12-01 07:26:47 - seed 4 finished in 29.5 min
+[INFO] 2026-12-01 07:27:05 - done; total 0.50 h
+[INFO] 2026-12-01 07:27:05 - Finished in 1791.3 s
+[2026-12-01 07:27:05] python -B -m src_rev2.stage9_dplus_ablation gate0 --seeds 4 --max-hours 3
+[2026-12-01 07:33:41] python -B -m src_rev2.stage9_dplus_ablation stageA --seeds 4 --max-hours 3
+[2026-12-01 07:54:03] python -B -m src_rev2.stage9c_a8x attack --seeds 4 --max-hours 5
+finished attack in 8464 s
+[2026-12-01 10:15:11] python -B -m src_rev2.stage9d_a6x attack --seeds 4 --max-hours 3
+finished attack in 356 s
+[run_all 2026-12-01 10:21:11] finished seed4 (attempt 1)
+[run_all 2026-12-01 10:21:11] start seed5 attempt 1: run_rev2.ps1 -Step seed -Seed 5
+[2026-12-01 10:21:11] python -B -m src_rev2.stage2_train --set stage2.ftt.seeds=[5]
+[INFO] 2026-12-01 10:21:13 - Run dir: results_rev2\runs\20261201-102113_stage2_train  seed=2026
+[INFO] 2026-12-01 10:21:14 - Loaded train: 906981 rows
+[INFO] 2026-12-01 10:21:14 - Loaded val: 302329 rows
+[INFO] 2026-12-01 10:21:14 - Loaded test: 302327 rows
+[INFO] 2026-12-01 10:21:15 - Preprocess train: clipped 3335 of 65302632 values, negatives into log1p 0
+[INFO] 2026-12-01 10:21:16 - Preprocess val: clipped 602 of 21767688 values, negatives into log1p 0
+[INFO] 2026-12-01 10:21:17 - Preprocess test: clipped 1257 of 21767544 values, negatives into log1p 0
+[INFO] 2026-12-01 10:21:17 - Class weights (sqrt_inv), sampler=none:
+           class  train_count    weight
+          benign       740728  0.601669
+             bot          431 24.943002
+            ddos        56261  2.183150
+   dos_goldeneye         3977  8.211255
+        dos_hulk        93476  1.693703
+dos_slowhttptest         2770  9.838921
+   dos_slowloris         3080  9.330652
+     ftp_patator         2351 10.679749
+        portscan          981 16.533045
+     ssh_patator         1739 12.417597
+       webattack         1187 15.030104
+[INFO] 2026-12-01 10:21:18 - [ftt seed=5] params=239,723 steps/epoch=886 amp=True
+[INFO] 2026-12-01 10:22:24 - [ftt seed=5] epoch  1 loss=0.3579 val_macroF1=0.9633 (58.4s) *
+[INFO] 2026-12-01 10:23:30 - [ftt seed=5] epoch  2 loss=0.0180 val_macroF1=0.9721 (58.0s) *
+[INFO] 2026-12-01 10:24:36 - [ftt seed=5] epoch  3 loss=0.0136 val_macroF1=0.9748 (58.0s) *
+[INFO] 2026-12-01 10:25:42 - [ftt seed=5] epoch  4 loss=0.0113 val_macroF1=0.9748 (58.0s) *
+[INFO] 2026-12-01 10:26:47 - [ftt seed=5] epoch  5 loss=0.0103 val_macroF1=0.9757 (58.0s) *
+[INFO] 2026-12-01 10:27:53 - [ftt seed=5] epoch  6 loss=0.0093 val_macroF1=0.9725 (58.0s)
+[INFO] 2026-12-01 10:28:59 - [ftt seed=5] epoch  7 loss=0.0091 val_macroF1=0.9792 (58.0s) *
+[INFO] 2026-12-01 10:30:05 - [ftt seed=5] epoch  8 loss=0.0079 val_macroF1=0.9792 (58.0s)
+[INFO] 2026-12-01 10:31:11 - [ftt seed=5] epoch  9 loss=0.0081 val_macroF1=0.9801 (58.0s) *
+[INFO] 2026-12-01 10:32:16 - [ftt seed=5] epoch 10 loss=0.0070 val_macroF1=0.9790 (58.0s)
+[INFO] 2026-12-01 10:33:22 - [ftt seed=5] epoch 11 loss=0.0067 val_macroF1=0.9796 (58.0s)
+[INFO] 2026-12-01 10:34:28 - [ftt seed=5] epoch 12 loss=0.0065 val_macroF1=0.9760 (58.0s)
+[INFO] 2026-12-01 10:35:34 - [ftt seed=5] epoch 13 loss=0.0061 val_macroF1=0.9772 (58.0s)
+[INFO] 2026-12-01 10:36:40 - [ftt seed=5] epoch 14 loss=0.0060 val_macroF1=0.9791 (58.0s)
+[INFO] 2026-12-01 10:36:40 - [ftt seed=5] early stop at epoch 14 (best epoch 9)
+[INFO] 2026-12-01 10:36:40 - [ftt seed=5] best epoch 9 val macro-F1 0.9801, peak GPU mem 3.91 GB
+[INFO] 2026-12-01 10:36:56 - [ftt seed=5] val macro-F1 0.9801  test macro-F1 0.9310
+[INFO] 2026-12-01 10:36:56 - Summary:
+model split      metric  n_seeds     mean  std per_seed
+  ftt  test    macro_f1        1 0.930963  NaN   0.9310
+  ftt  test weighted_f1        1 0.997013  NaN   0.9970
+  ftt  test    accuracy        1 0.996887  NaN   0.9969
+  ftt   val    macro_f1        1 0.980132  NaN   0.9801
+  ftt   val weighted_f1        1 0.999129  NaN   0.9991
+  ftt   val    accuracy        1 0.999117  NaN   0.9991
+[INFO] 2026-12-01 10:36:56 - Finished in 942.3 s
+[2026-12-01 10:36:56] python -B -m src_rev2.stage7b_prepare_train_2018 --seeds 5
+[INFO] 2026-12-01 10:36:59 - Run dir: results_rev2\runs\20261201-103659_stage7b_prepare_train_2018  seed=2026
+[INFO] 2026-12-01 10:37:02 - RUNTIME ESTIMATE (upper bound, 20 epochs per seed): 0.66 h
+[INFO] 2026-12-01 10:37:03 - [ftt seed=5] params=239,432 steps/epoch=1070 amp=True
+[INFO] 2026-12-01 10:38:23 - [ftt seed=5] epoch  1 loss=0.2103 val_macroF1=0.9660 (70.4s) *
+[INFO] 2026-12-01 10:39:43 - [ftt seed=5] epoch  2 loss=0.0104 val_macroF1=0.9446 (70.1s)
+[INFO] 2026-12-01 10:41:02 - [ftt seed=5] epoch  3 loss=0.0081 val_macroF1=0.9574 (70.1s)
+[INFO] 2026-12-01 10:42:22 - [ftt seed=5] epoch  4 loss=0.0071 val_macroF1=0.9697 (70.1s) *
+[INFO] 2026-12-01 10:43:41 - [ftt seed=5] epoch  5 loss=0.0066 val_macroF1=0.9843 (70.0s) *
+[INFO] 2026-12-01 10:45:01 - [ftt seed=5] epoch  6 loss=0.0061 val_macroF1=0.9844 (70.1s) *
+[INFO] 2026-12-01 10:46:20 - [ftt seed=5] epoch  7 loss=0.0056 val_macroF1=0.9843 (70.1s)
+[INFO] 2026-12-01 10:47:40 - [ftt seed=5] epoch  8 loss=0.0060 val_macroF1=0.9826 (70.1s)
+[INFO] 2026-12-01 10:48:59 - [ftt seed=5] epoch  9 loss=0.0056 val_macroF1=0.9727 (70.1s)
+[INFO] 2026-12-01 10:50:20 - [ftt seed=5] epoch 10 loss=0.0053 val_macroF1=0.9851 (71.0s) *
+[INFO] 2026-12-01 10:51:41 - [ftt seed=5] epoch 11 loss=0.0049 val_macroF1=0.9871 (71.6s) *
+[INFO] 2026-12-01 10:53:01 - [ftt seed=5] epoch 12 loss=0.0051 val_macroF1=0.9870 (70.2s)
+[INFO] 2026-12-01 10:54:21 - [ftt seed=5] epoch 13 loss=0.0049 val_macroF1=0.9877 (71.0s) *
+[INFO] 2026-12-01 10:55:42 - [ftt seed=5] epoch 14 loss=0.0050 val_macroF1=0.9870 (70.7s)
+[INFO] 2026-12-01 10:57:02 - [ftt seed=5] epoch 15 loss=0.0049 val_macroF1=0.9864 (70.9s)
+[INFO] 2026-12-01 10:58:23 - [ftt seed=5] epoch 16 loss=0.0048 val_macroF1=0.9871 (71.7s)
+[INFO] 2026-12-01 10:59:43 - [ftt seed=5] epoch 17 loss=0.0048 val_macroF1=0.9877 (70.4s)
+[INFO] 2026-12-01 11:01:04 - [ftt seed=5] epoch 18 loss=0.0048 val_macroF1=0.9877 (70.9s)
+[INFO] 2026-12-01 11:01:04 - [ftt seed=5] early stop at epoch 18 (best epoch 13)
+[INFO] 2026-12-01 11:01:04 - [ftt seed=5] best epoch 13 val macro-F1 0.9877, peak GPU mem 4.00 GB
+[INFO] 2026-12-01 11:01:23 - seed 5: test macro-F1 0.9873 (1441 s)
+[INFO] 2026-12-01 11:01:23 - Finished in 1463.8 s
+[2026-12-01 11:01:24] python -B -m src_rev2.stage5_fullrun --set stage5.seeds=[5]
+[INFO] 2026-12-01 11:01:28 - Run dir: results_rev2\runs\20261201-110128_stage5_fullrun  seed=2026
+[INFO] 2026-12-01 11:01:29 - seed 5: 1494 source rows, clean predicted as label: 1489
+[INFO] 2026-12-01 11:02:14 - seed 5 constrained_A1_eps1: success 0.695, valid 1.000 [46 s]
+[INFO] 2026-12-01 11:02:14 - Finished in 46.3 s
+[2026-12-01 11:02:15] python -B -m src_rev2.stage7d_attack_2018 --set stage7d.seeds=[5]
+[INFO] 2026-12-01 11:02:18 - Run dir: results_rev2\runs\20261201-110218_stage7d_attack_2018  seed=2026
+[INFO] 2026-12-01 11:02:18 - class families: {'benign': 'benign', 'bot': 'botnet', 'ddos': 'volumetric_dos', 'dos_goldeneye': 'volumetric_dos', 'dos_hulk': 'volumetric_dos', 'dos_slowloris': 'slow_dos', 'ssh_patator': 'brute_force', 'webattack': 'web'}
+[INFO] 2026-12-01 11:02:21 - A1b targets 2018: {'bot': 'webattack', 'ddos': 'dos_hulk', 'dos_goldeneye': 'dos_hulk', 'dos_hulk': 'dos_slowloris', 'dos_slowloris': 'dos_goldeneye', 'ssh_patator': 'webattack', 'webattack': 'bot'}
+[INFO] 2026-12-01 11:02:21 - source rows:
+        class  selection_rows  excluded_neardup_lt_1e-3  invariant_violators_all_candidates  invariant_violators_after_neardup_rule  eligible  used  below_min_rows    flag
+          bot             500                         0                                   0                                       0       500   150           False        
+         ddos             500                         0                                   0                                       0       500   150           False        
+dos_goldeneye             500                         0                                   0                                       0       500   150           False        
+     dos_hulk             500                         0                                   0                                       0       500   150           False        
+dos_slowloris             500                       234                                   0                                       0       266   150           False        
+  ssh_patator             500                         0                                   0                                       0       500   150           False        
+    webattack              85                         0                                   0                                       0        85    85           False n < 100
+[INFO] 2026-12-01 11:02:22 - seed 5: 985 source rows, clean predicted as label: 985
+[INFO] 2026-12-01 11:02:50 - seed 5 constrained_A1_eps1: success 0.323, valid 1.000 [29 s]
+[INFO] 2026-12-01 11:02:50 - Finished in 32.6 s
+[2026-12-01 11:02:51] python -B -m src_rev2.stage6d_final --set stage6d.seeds=[5]
+[INFO] 2026-12-01 11:02:53 - Run dir: results_rev2\runs\20261201-110253_stage6d_final  seed=2026
+[INFO] 2026-12-01 11:03:03 - Measured: A6 step 0.328 s, A7 step 0.441 s (1494 rows), scoring 1.96 ms/row
+[INFO] 2026-12-01 11:03:03 - RUNTIME ESTIMATE: 0.22 h for seeds [5] (limit 5.0 h)
+[INFO] 2026-12-01 11:05:32 - seed 5: negatives scored in 136 s
+[INFO] 2026-12-01 11:06:16 - seed 5 eps 1.0 A1: success 0.695, succ_undet D 0.082 D_plus 0.002 [3 s]
+[INFO] 2026-12-01 11:07:18 - seed 5 eps 1.0 A6_lam1: success 0.616, succ_undet D 0.151 D_plus 0.001 [62 s]
+[INFO] 2026-12-01 11:08:18 - seed 5 eps 1.0 A6_lam100: success 0.287, succ_undet D 0.094 D_plus 0.000 [60 s]
+[INFO] 2026-12-01 11:09:35 - seed 5 eps 1.0 A6norm_w0.5: success 0.640, succ_undet D 0.161 D_plus 0.001 [77 s]
+[INFO] 2026-12-01 11:09:38 - [progress entry, not written]
+
+---
+
+## 2026-12-01 11:09: Stage 6 FINAL: seed 5 finished (7 min this session)
+
+**Defenders (validation only)**
+
+| seed | eps | n_val_pos | val_auroc_D | val_auroc_Dplus | thr_D | thr_Dplus | D_coef_msp | D_coef_margin | D_coef_mahalanobis_benign | D_coef_knn5_benign | Dplus_coef_abs_sum_consistency | Dplus_coef_abs_sum_baselines |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 5 | 1.000 | 706 | 0.986 | 0.998 | 0.112 | -3.169 | -0.087 | 0.512 | 0.364 | 2.031 | 20.718 | 3.086 |
+
+**A7 surrogate fit: R^2 of each consistency feature on the rollout vs grad x input cosine (validation rows)**
+
+| seed | eps | rollout_gxi_spearman | rollout_gxi_jacc10 | rollout_gxi_cos | rollout_ig20_spearman | rollout_ig20_jacc10 | rollout_ig20_cos | attnmean_gxi_spearman | attnmean_gxi_jacc10 | attnmean_gxi_cos | attnmean_ig20_spearman | attnmean_ig20_jacc10 | attnmean_ig20_cos |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 5 | 1.000 | 0.008 | 0.069 | 1.000 | 0.010 | 0.010 | 0.040 | 0.001 | 0.018 | 0.540 | 0.003 | 0.001 | 0.056 |
+
+Spearman correlation of each consistency feature with the surrogate (validation rows):
+
+| seed | eps | rollout_gxi_spearman | rollout_gxi_jacc10 | rollout_gxi_cos | rollout_ig20_spearman | rollout_ig20_jacc10 | rollout_ig20_cos | attnmean_gxi_spearman | attnmean_gxi_jacc10 | attnmean_gxi_cos | attnmean_ig20_spearman | attnmean_ig20_jacc10 | attnmean_ig20_cos |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 5 | 1.000 | 0.096 | 0.244 | 1.000 | 0.069 | 0.061 | 0.224 | -0.036 | 0.095 | 0.712 | 0.018 | -0.017 | 0.265 |
+
+**Attacks: success, success AND undetected, cost vs A1 (0 invalid rows everywhere; the run stops otherwise)**
+
+| eps | attack | seeds | n_rows | evasion_success | cost_vs_A1 | succ_undet_D | succ_undet_Dplus | median_margin_flipped | invalid_rows |
+|---|---|---|---|---|---|---|---|---|---|
+| 1.000 | A1 | 5 | 1494 | 0.695 | 0.000 | 0.082 | 0.002 | 9.265 | 0 |
+| 1.000 | A6norm_w0.5 | 5 | 1494 | 0.640 | 0.055 | 0.161 | 0.001 | 9.447 | 0 |
+| 1.000 | A6_lam1 | 5 | 1494 | 0.616 | 0.079 | 0.151 | 0.001 | 9.174 | 0 |
+| 1.000 | A6_lam100 | 5 | 1494 | 0.287 | 0.408 | 0.094 | 0.000 | 9.739 | 0 |
+
+**Detection on test (negatives = 1,000 benign test rows per seed)**
+
+| eps | attack | detector | n_pos | AUROC [95% CI] | TPR at 5% FPR [95% CI] | test_fpr |
+|---|---|---|---|---|---|---|
+| 1.000 | A1 | D | 1038 | 0.980 [0.974, 0.985] | 0.882 [0.861, 0.902] | 0.070 |
+| 1.000 | A1 | D_plus | 1038 | 0.997 [0.994, 0.999] | 0.997 [0.993, 1.000] | 0.060 |
+| 1.000 | A6norm_w0.5 | D | 956 | 0.964 [0.956, 0.971] | 0.748 [0.721, 0.775] | 0.070 |
+| 1.000 | A6norm_w0.5 | D_plus | 956 | 0.996 [0.992, 0.998] | 0.998 [0.995, 1.000] | 0.060 |
+| 1.000 | A6_lam1 | D | 920 | 0.961 [0.952, 0.969] | 0.754 [0.726, 0.783] | 0.070 |
+| 1.000 | A6_lam1 | D_plus | 920 | 0.994 [0.991, 0.997] | 0.998 [0.995, 1.000] | 0.060 |
+| 1.000 | A6_lam100 | D | 429 | 0.939 [0.927, 0.950] | 0.674 [0.629, 0.713] | 0.070 |
+| 1.000 | A6_lam100 | D_plus | 42
+[INFO] 2026-12-01 11:09:40 - Finished in 407.2 s
+[2026-12-01 11:09:41] python -B -m src_rev2.stage6e_strong --set stage6e.seeds_e=[5]
+[INFO] 2026-12-01 11:09:44 - Run dir: results_rev2\runs\20261201-110944_stage6e_strong  seed=2026
+[INFO] 2026-12-01 11:09:44 - Part 1 union of 7:
+ seeds  n_source_rows  union_flipped  succ_undet_union_D  succ_undet_union_Dplus  Dplus_minus_D  ci_lo  ci_hi
+seed 5           1494          0.734               0.208                   0.003         -0.205 -0.224 -0.184
+pooled           1494          0.734               0.208                   0.003         -0.205 -0.225 -0.183
+[INFO] 2026-12-01 11:09:48 - Stand-in quality (seed 0 val):
+               feature    r2  spearman  n_rows
+  rollout_gxi_spearman 0.967     0.978    2852
+    rollout_gxi_jacc10 0.777     0.879    2852
+       rollout_gxi_cos 1.000     1.000    2852
+ rollout_ig20_spearman 0.940     0.959    2852
+   rollout_ig20_jacc10 0.780     0.877    2852
+      rollout_ig20_cos 0.996     0.998    2852
+ attnmean_gxi_spearman 0.967     0.980    2852
+   attnmean_gxi_jacc10 0.756     0.881    2852
+      attnmean_gxi_cos 1.000     1.000    2852
+attnmean_ig20_spearman 0.960     0.979    2852
+  attnmean_ig20_jacc10 0.805     0.892    2852
+     attnmean_ig20_cos 0.997     0.999    2852
+median R^2 0.963
+[INFO] 2026-12-01 11:09:53 - RUNTIME ESTIMATE: chunk 100 (peak 1.92 GB), 1.13 s per step on 500 rows -> 11.4 min per variant per seed -> 0.64 h total (limit 3.0 h)
+[INFO] 2026-12-01 11:22:37 - seed 5 A8_lam1: success 0.455, succ_undet D 0.075 D_plus 0.069 [764 s]
+[INFO] 2026-12-01 11:34:34 - seed 5 A8_lam100: success 0.317, succ_undet D 0.073 D_plus 0.050 [716 s]
+[INFO] 2026-12-01 11:46:51 - seed 5 A8norm_w0.5: success 0.411, succ_undet D 0.005 D_plus 0.041 [737 s]
+[INFO] 2026-12-01 11:46:56 - [progress entry, not written]
+
+---
+
+## 2026-12-01 11:46: Stage 6e: strong attacker A8, seed 5
+
+eps 1.0; seeds [5]; source rows = Stage 5 rows (150 per attack class); negatives = the saved 1,000 benign test rows per seed; saved Stage 6 FINAL defenders and thresholds (nothing retrained). A1, A6 and A7 rows are the saved Stage 6 FINAL rows; A8 rows are new.
+
+**A8 stand-in quality (seed 0 VALIDATION rows: val benign predicted benign + val A1 rows that flip; stand-ins computed with the same target class as the true features)**
+
+| feature | r2 | spearman | n_rows |
+|---|---|---|---|
+| rollout_gxi_spearman | 0.967 | 0.978 | 2852 |
+| rollout_gxi_jacc10 | 0.777 | 0.879 | 2852 |
+| rollout_gxi_cos | 1.000 | 1.000 | 2852 |
+| rollout_ig20_spearman | 0.940 | 0.959 | 2852 |
+| rollout_ig20_jacc10 | 0.780 | 0.877 | 2852 |
+| rollout_ig20_cos | 0.996 | 0.998 | 2852 |
+| attnmean_gxi_spearman | 0.967 | 0.980 | 2852 |
+| attnmean_gxi_jacc10 | 0.756 | 0.881 | 2852 |
+| attnmean_gxi_cos | 1.000 | 1.000 | 2852 |
+| attnmean_ig20_spearman | 0.960 | 0.979 | 2852 |
+| attnmean_ig20_jacc10 | 0.805 | 0.892 | 2852 |
+| attnmean_ig20_cos | 0.997 | 0.999 | 2852 |
+
+**Attacks: success, success AND undetected, cost vs A1 (0 invalid rows)**
+
+| attack | seeds | n_rows | evasion_success | cost_vs_A1 | succ_undet_D | succ_undet_Dplus | invalid_rows |
+|---|---|---|---|---|---|---|---|
+| A1 | 5 | 1494 | 0.695 | 0.000 | 0.082 | 0.002 | 0 |
+| A6_lam1 | 5 | 1494 | 0.616 | 0.079 | 0.151 | 0.001 | 0 |
+| A6_lam100 | 5 | 1494 | 0.287 | 0.408 | 0.094 | 0.000 | 0 |
+| A6norm_w0.5 | 5 | 1494 | 0.640 | 0.055 | 0.161 | 0.001 | 0 |
+| A8_lam1 | 5 | 1494 | 0.455 | 0.240 | 0.075 | 0.069 | 0 |
+| A8_lam100 | 5 | 1494 | 0.317 | 0.378 | 0.073 | 0.050 | 0 |
+| A8norm_w0.5 | 5 | 1494 | 0.411 | 0.284 | 0.005 | 0.041 | 0 |
+
+**Detection on the attack rows (TPR among flipped rows, threshold from validation)**
+
+| attack | detector | n_pos | AUROC [95% CI] | TPR at 5% FPR [95% CI] | test_fpr |
+|---|---|---|---|---|---|
+| A1 | D | 1038 | 0.980 [0.974, 0.985] | 0.882 [0.862, 0.903] | 0.070 |
+| A1 | D_plus | 1038 | 0.997 [0.993, 0.999] | 0.997 [0.993, 1.000] | 0.060 |
+| A6_lam1 | D | 920 | 0.961 [0.952, 0.969] | 0.754 [0.728, 0.783] | 0.070 |
+| A6_lam1 | D_plus | 920 | 0.994 [0.991, 0.997] | 0.998 [0.995, 1.000] | 0.060 |
+| A6_lam100 | D | 429 | 0.939 [0.927, 0.950] | 0.674 [0.627, 0.720] | 0.070 |
+| A6_lam100 | D_plus | 429 | 0.995 [0.991, 0.998] | 1.000 [1.000, 1.000] | 0.060 |
+| A6norm_w0.5 | D | 956 | 0.964 [0.956, 0.971] | 0.748 [0.722, 0.775] | 0.070 |
+| A6norm_w0.5 | D_plus | 956 | 0.996 [0.992, 0.999] | 0.998 [0.995, 1.000] | 0.060 |
+| A8_lam1 | D | 680 | 0.965 [0.955, 0.972] | 0.835 [0.809, 0.862] | 0.070 |
+| A8_lam1 | D_plus | 680 | 0.974 [0.968, 0.980] | 0.849 [0.823, 0.875] | 0.060 |
+| A8_lam100 | D | 473 | 0.955 [0.946, 0.964] | 0.770 [0.734, 0.808] | 0.070 |
+| A8_lam100 | D_plus | 473 | 0.970 [0.963, 0.977] | 0.841 [0.808, 0.873] | 0.060 |
+| A8norm_w0.5 | D | 614 | 0.983 [0.976, 0.989] | 0.989 [0.979, 0.997] | 0.070 |
+| A8norm_w0.5 | D_plus | 614 | 0.982 [0.977, 0.987] | 0.899 [0.875, 0.922] | 0.060 |
+
+**Paired D_plus minus D (same rows)**
+
+| attack | n_pos | TPR D_plus - D [95% CI] | AUROC D_plus - D [95% CI] |
+|---|---|---|---|
+| A1 | 1038 | 0.115 [0.093, 0.135] | 0.017 [0.012, 0.022] |
+| A6_lam1 | 920 | 0.243 [0.215, 0.271] | 0.034 [0.027, 0.041] |
+| A6_lam100 | 429 | 0.326 [0.287, 0.368] | 0.055 [0.045, 0.066] |
+| A6norm_w0.5 | 956 | 0.250 [0.221, 0.277] | 0.032 [0.024, 0.039] |
+| A8_lam1 | 680 | 0.013 [-0.015, 0.038] | 0.010 [0.004, 0.016] |
+| A8_lam100 | 473 | 0.072 [0.040, 0.106] | 0.014 [0.007, 0.022] |
+| A8norm_w0.5 | 614 | -0.090 [-0.114, -0.068] | -0.000 [-0.005, 0.005] |
+
+**Oracle union (an attacker with query access to the detector that keeps the best candidate per row)**
+
+| candidates | n_source_rows | union_flipped | succ_undet_union_D | succ_undet_union_Dplus | Dplus - D [95% CI] |
+|---|---|---|---|---|---|
+| union of 7 (A1, A6 x 3, A7 x 3) | 1494 | 0.734 | 0.208 | 0.003 | -0.205 [-0.225, -0.186] |
+| unio
+[INFO] 2026-12-01 11:46:56 - Finished in 2232.4 s
+[2026-12-01 11:46:56] python -B -m src_rev2.stage7e_defense_2018 --set stage7e.seeds=[5]
+[INFO] 2026-12-01 11:46:59 - Run dir: results_rev2\runs\20261201-114659_stage7e_defense_2018  seed=2026
+[INFO] 2026-12-01 11:47:03 - 985 test source rows, 684 val source rows; classes ['benign', 'bot', 'ddos', 'dos_goldeneye', 'dos_hulk', 'dos_slowloris', 'ssh_patator', 'webattack']
+[INFO] 2026-12-01 11:47:03 - A8 STAND-IN QUALITY (validation rows), before the attacks:
+ seed                feature    r2  spearman  n_rows  n_val_benign  n_val_a1_flipped
+    3   rollout_gxi_spearman 0.873     0.921    2501          2000               501
+    3     rollout_gxi_jacc10 0.616     0.828    2501          2000               501
+    3        rollout_gxi_cos 1.000     1.000    2501          2000               501
+    3  rollout_ig20_spearman 0.900     0.942    2501          2000               501
+    3    rollout_ig20_jacc10 0.704     0.819    2501          2000               501
+    3       rollout_ig20_cos 0.964     0.978    2501          2000               501
+    3  attnmean_gxi_spearman 0.847     0.876    2501          2000               501
+    3    attnmean_gxi_jacc10 0.686     0.856    2501          2000               501
+    3       attnmean_gxi_cos 1.000     1.000    2501          2000               501
+    3 attnmean_ig20_spearman 0.893     0.928    2501          2000               501
+    3   attnmean_ig20_jacc10 0.702     0.835    2501          2000               501
+    3      attnmean_ig20_cos 0.974     0.986    2501          2000               501
+median R^2 per seed: {3: 0.883}
+A8 STAND-IN QUALITY (validation rows), before the attacks:
+ seed                feature    r2  spearman  n_rows  n_val_benign  n_val_a1_flipped
+    3   rollout_gxi_spearman 0.873     0.921    2501          2000               501
+    3     rollout_gxi_jacc10 0.616     0.828    2501          2000               501
+    3        rollout_gxi_cos 1.000     1.000    2501          2000               501
+    3  rollout_ig20_spearman 0.900     0.942    2501          2000               501
+    3    rollout_ig20_jacc10 0.704     0.819    2501          2000               501
+    3       rollout_ig20_cos 0.964     0.978    2501          2000               501
+    3  attnmean_gxi_spearman 0.847     0.876    2501          2000               501
+    3    attnmean_gxi_jacc10 0.686     0.856    2501          2000               501
+    3       attnmean_gxi_cos 1.000     1.000    2501          2000               501
+    3 attnmean_ig20_spearman 0.893     0.928    2501          2000               501
+    3   attnmean_ig20_jacc10 0.702     0.835    2501          2000               501
+    3      attnmean_ig20_cos 0.974     0.986    2501          2000               501
+median R^2 per seed: {3: 0.883}
+[INFO] 2026-12-01 11:49:29 - seed 5: negatives scored in 135 s
+[INFO] 2026-12-01 11:50:46 - seed 5 eps 1.0 A6_lam1: success 0.330, succ_undet D 0.026 D_plus 0.002 [45 s, peak 2.93 GB]
+[INFO] 2026-12-01 11:58:39 - seed 5 eps 1.0 A8_lam1: success 0.283, succ_undet D 0.079 D_plus 0.066 [473 s, peak 3.51 GB]
+[INFO] 2026-12-01 11:58:39 - RUNTIME ESTIMATE: negatives 135 s, defenders 32 s, A6_lam1 45 s, A8_lam1 (chunk 100) 473 s per setting on seed 5, eps 1.0; full run about 0.55 h (limit 5.0 h)
+RUNTIME ESTIMATE: negatives 135 s, defenders 32 s, A6_lam1 45 s, A8_lam1 (chunk 100) 473 s per setting on seed 5, eps 1.0; full run about 0.55 h (limit 5.0 h)
+[INFO] 2026-12-01 11:58:41 - seed 5 eps 1.0 A1: success 0.323, succ_undet D 0.001 D_plus 0.000 [2 s, peak 2.93 GB]
+[INFO] 2026-12-01 11:59:29 - seed 5 eps 1.0 A6_lam100: success 0.130, succ_undet D 0.041 D_plus 0.007 [49 s, peak 2.93 GB]
+[INFO] 2026-12-01 12:00:31 - seed 5 eps 1.0 A6norm_w0.5: success 0.376, succ_undet D 0.119 D_plus 0.029 [62 s, peak 2.93 GB]
+[INFO] 2026-12-01 12:08:52 - seed 5 eps 1.0 A8_lam100: success 0.243, succ_undet D 0.079 D_plus 0.050 [501 s, peak 3.51 GB]
+[INFO] 2026-12-01 12:17:15 - seed 5 eps 1.0 A8norm_w0.5: success 0.323, succ_undet D 0.036 D_plus 0.077 [503 s, peak 3.51 GB]
+[INFO] 2026-12-01 12:17:19 - seed 5 finished in 30.3 min
+[INFO] 2026-12-01 12:17:36 - done; total 0.51 h
+[INFO] 2026-12-01 12:17:36 - Finished in 1836.9 s
+[2026-12-01 12:17:37] python -B -m src_rev2.stage9_dplus_ablation gate0 --seeds 5 --max-hours 3
+[2026-12-01 12:24:17] python -B -m src_rev2.stage9_dplus_ablation stageA --seeds 5 --max-hours 3
+[2026-12-01 12:44:44] python -B -m src_rev2.stage9c_a8x attack --seeds 5 --max-hours 5
+finished attack in 8403 s
+[2026-12-01 15:04:50] python -B -m src_rev2.stage9d_a6x attack --seeds 5 --max-hours 3
+finished attack in 347 s
+[run_all 2026-12-01 15:10:41] finished seed5 (attempt 1)
+[run_all 2026-12-01 15:10:41] start seed6 attempt 1: run_rev2.ps1 -Step seed -Seed 6
+[2026-12-01 15:10:41] python -B -m src_rev2.stage2_train --set stage2.ftt.seeds=[6]
+[INFO] 2026-12-01 15:10:43 - Run dir: results_rev2\runs\20261201-151043_stage2_train  seed=2026
+[INFO] 2026-12-01 15:10:43 - Loaded train: 906981 rows
+[INFO] 2026-12-01 15:10:43 - Loaded val: 302329 rows
+[INFO] 2026-12-01 15:10:43 - Loaded test: 302327 rows
+[INFO] 2026-12-01 15:10:45 - Preprocess train: clipped 3335 of 65302632 values, negatives into log1p 0
+[INFO] 2026-12-01 15:10:46 - Preprocess val: clipped 602 of 21767688 values, negatives into log1p 0
+[INFO] 2026-12-01 15:10:47 - Preprocess test: clipped 1257 of 21767544 values, negatives into log1p 0
+[INFO] 2026-12-01 15:10:47 - Class weights (sqrt_inv), sampler=none:
+           class  train_count    weight
+          benign       740728  0.601669
+             bot          431 24.943002
+            ddos        56261  2.183150
+   dos_goldeneye         3977  8.211255
+        dos_hulk        93476  1.693703
+dos_slowhttptest         2770  9.838921
+   dos_slowloris         3080  9.330652
+     ftp_patator         2351 10.679749
+        portscan          981 16.533045
+     ssh_patator         1739 12.417597
+       webattack         1187 15.030104
+[INFO] 2026-12-01 15:10:48 - [ftt seed=6] params=239,723 steps/epoch=886 amp=True
+[INFO] 2026-12-01 15:11:54 - [ftt seed=6] epoch  1 loss=0.3550 val_macroF1=0.9748 (58.8s) *
+[INFO] 2026-12-01 15:13:02 - [ftt seed=6] epoch  2 loss=0.0200 val_macroF1=0.9546 (59.3s)
+[INFO] 2026-12-01 15:14:09 - [ftt seed=6] epoch  3 loss=0.0132 val_macroF1=0.9678 (59.0s)
+[INFO] 2026-12-01 15:15:16 - [ftt seed=6] epoch  4 loss=0.0124 val_macroF1=0.9726 (59.1s)
+[INFO] 2026-12-01 15:16:22 - [ftt seed=6] epoch  5 loss=0.0104 val_macroF1=0.9716 (58.6s)
+[INFO] 2026-12-01 15:17:29 - [ftt seed=6] epoch  6 loss=0.0101 val_macroF1=0.9787 (58.7s) *
+[INFO] 2026-12-01 15:18:36 - [ftt seed=6] epoch  7 loss=0.0091 val_macroF1=0.9770 (59.2s)
+[INFO] 2026-12-01 15:19:43 - [ftt seed=6] epoch  8 loss=0.0082 val_macroF1=0.9756 (59.4s)
+[INFO] 2026-12-01 15:20:51 - [ftt seed=6] epoch  9 loss=0.0083 val_macroF1=0.9616 (59.4s)
+[INFO] 2026-12-01 15:21:58 - [ftt seed=6] epoch 10 loss=0.0077 val_macroF1=0.9716 (59.5s)
+[INFO] 2026-12-01 15:23:06 - [ftt seed=6] epoch 11 loss=0.0071 val_macroF1=0.9776 (59.4s)
+[INFO] 2026-12-01 15:23:06 - [ftt seed=6] early stop at epoch 11 (best epoch 6)
+[INFO] 2026-12-01 15:23:06 - [ftt seed=6] best epoch 6 val macro-F1 0.9787, peak GPU mem 3.91 GB
+[INFO] 2026-12-01 15:23:22 - [ftt seed=6] val macro-F1 0.9787  test macro-F1 0.9277
+[INFO] 2026-12-01 15:23:22 - Summary:
+model split      metric  n_seeds     mean  std per_seed
+  ftt  test    macro_f1        1 0.927686  NaN   0.9277
+  ftt  test weighted_f1        1 0.997191  NaN   0.9972
+  ftt  test    accuracy        1 0.997050  NaN   0.9970
+  ftt   val    macro_f1        1 0.978729  NaN   0.9787
+  ftt   val weighted_f1        1 0.999091  NaN   0.9991
+  ftt   val    accuracy        1 0.999080  NaN   0.9991
+[INFO] 2026-12-01 15:23:22 - Finished in 758.5 s
+[2026-12-01 15:23:23] python -B -m src_rev2.stage7b_prepare_train_2018 --seeds 6
+[INFO] 2026-12-01 15:23:27 - Run dir: results_rev2\runs\20261201-152327_stage7b_prepare_train_2018  seed=2026
+[INFO] 2026-12-01 15:23:30 - RUNTIME ESTIMATE (upper bound, 20 epochs per seed): 0.66 h
+[INFO] 2026-12-01 15:23:32 - [ftt seed=6] params=239,432 steps/epoch=1070 amp=True
+[INFO] 2026-12-01 15:24:53 - [ftt seed=6] epoch  1 loss=0.2186 val_macroF1=0.9268 (71.2s) *
+[INFO] 2026-12-01 15:26:13 - [ftt seed=6] epoch  2 loss=0.0100 val_macroF1=0.9325 (70.8s) *
+[INFO] 2026-12-01 15:27:34 - [ftt seed=6] epoch  3 loss=0.0073 val_macroF1=0.9688 (71.2s) *
+[INFO] 2026-12-01 15:28:54 - [ftt seed=6] epoch  4 loss=0.0067 val_macroF1=0.9810 (70.8s) *
+[INFO] 2026-12-01 15:30:14 - [ftt seed=6] epoch  5 loss=0.0062 val_macroF1=0.9807 (70.8s)
+[INFO] 2026-12-01 15:31:35 - [ftt seed=6] epoch  6 loss=0.0058 val_macroF1=0.9850 (70.9s) *
+[INFO] 2026-12-01 15:32:56 - [ftt seed=6] epoch  7 loss=0.0056 val_macroF1=0.9761 (71.0s)
+[INFO] 2026-12-01 15:34:16 - [ftt seed=6] epoch  8 loss=0.0052 val_macroF1=0.9845 (71.0s)
+[INFO] 2026-12-01 15:35:37 - [ftt seed=6] epoch  9 loss=0.0056 val_macroF1=0.9815 (71.0s)
+[INFO] 2026-12-01 15:36:58 - [ftt seed=6] epoch 10 loss=0.0050 val_macroF1=0.9870 (71.3s) *
+[INFO] 2026-12-01 15:38:17 - [ftt seed=6] epoch 11 loss=0.0053 val_macroF1=0.9850 (70.5s)
+[INFO] 2026-12-01 15:39:40 - [ftt seed=6] epoch 12 loss=0.0050 val_macroF1=0.9870 (72.7s) *
+[INFO] 2026-12-01 15:41:00 - [ftt seed=6] epoch 13 loss=0.0049 val_macroF1=0.9884 (70.8s) *
+[INFO] 2026-12-01 15:42:21 - [ftt seed=6] epoch 14 loss=0.0048 val_macroF1=0.9857 (71.3s)
+[INFO] 2026-12-01 15:43:41 - [ftt seed=6] epoch 15 loss=0.0048 val_macroF1=0.9864 (70.7s)
+[INFO] 2026-12-01 15:45:01 - [ftt seed=6] epoch 16 loss=0.0048 val_macroF1=0.9877 (70.7s)
+[INFO] 2026-12-01 15:46:21 - [ftt seed=6] epoch 17 loss=0.0048 val_macroF1=0.9918 (70.5s) *
+[INFO] 2026-12-01 15:47:41 - [ftt seed=6] epoch 18 loss=0.0047 val_macroF1=0.9904 (70.5s)
+[INFO] 2026-12-01 15:49:02 - [ftt seed=6] epoch 19 loss=0.0047 val_macroF1=0.9918 (71.2s)
+[INFO] 2026-12-01 15:50:23 - [ftt seed=6] epoch 20 loss=0.0047 val_macroF1=0.9911 (71.2s)
+[INFO] 2026-12-01 15:50:23 - [ftt seed=6] best epoch 17 val macro-F1 0.9918, peak GPU mem 4.00 GB
+[INFO] 2026-12-01 15:50:42 - seed 6: test macro-F1 0.9929 (1612 s)
+[INFO] 2026-12-01 15:50:42 - Finished in 1635.7 s
+[2026-12-01 15:50:43] python -B -m src_rev2.stage5_fullrun --set stage5.seeds=[6]
+[INFO] 2026-12-01 15:50:46 - Run dir: results_rev2\runs\20261201-155046_stage5_fullrun  seed=2026
+[INFO] 2026-12-01 15:50:47 - seed 6: 1494 source rows, clean predicted as label: 1494
+[INFO] 2026-12-01 15:51:36 - seed 6 constrained_A1_eps1: success 0.537, valid 1.000 [49 s]
+[INFO] 2026-12-01 15:51:36 - Finished in 49.4 s
+[2026-12-01 15:51:36] python -B -m src_rev2.stage7d_attack_2018 --set stage7d.seeds=[6]
+[INFO] 2026-12-01 15:51:39 - Run dir: results_rev2\runs\20261201-155139_stage7d_attack_2018  seed=2026
+[INFO] 2026-12-01 15:51:39 - class families: {'benign': 'benign', 'bot': 'botnet', 'ddos': 'volumetric_dos', 'dos_goldeneye': 'volumetric_dos', 'dos_hulk': 'volumetric_dos', 'dos_slowloris': 'slow_dos', 'ssh_patator': 'brute_force', 'webattack': 'web'}
+[INFO] 2026-12-01 15:51:43 - A1b targets 2018: {'bot': 'webattack', 'ddos': 'dos_hulk', 'dos_goldeneye': 'dos_hulk', 'dos_hulk': 'dos_slowloris', 'dos_slowloris': 'dos_goldeneye', 'ssh_patator': 'webattack', 'webattack': 'bot'}
+[INFO] 2026-12-01 15:51:43 - source rows:
+        class  selection_rows  excluded_neardup_lt_1e-3  invariant_violators_all_candidates  invariant_violators_after_neardup_rule  eligible  used  below_min_rows    flag
+          bot             500                         0                                   0                                       0       500   150           False        
+         ddos             500                         0                                   0                                       0       500   150           False        
+dos_goldeneye             500                         0                                   0                                       0       500   150           False        
+     dos_hulk             500                         0                                   0                                       0       500   150           False        
+dos_slowloris             500                       234                                   0                                       0       266   150           False        
+  ssh_patator             500                         0                                   0                                       0       500   150           False        
+    webattack              85                         0                                   0                                       0        85    85           False n < 100
+[INFO] 2026-12-01 15:51:43 - seed 6: 985 source rows, clean predicted as label: 985
+[INFO] 2026-12-01 15:52:13 - seed 6 constrained_A1_eps1: success 0.297, valid 1.000 [29 s]
+[INFO] 2026-12-01 15:52:13 - Finished in 33.5 s
+[2026-12-01 15:52:13] python -B -m src_rev2.stage6d_final --set stage6d.seeds=[6]
+[INFO] 2026-12-01 15:52:16 - Run dir: results_rev2\runs\20261201-155216_stage6d_final  seed=2026
+[INFO] 2026-12-01 15:52:25 - Measured: A6 step 0.342 s, A7 step 0.466 s (1494 rows), scoring 2.21 ms/row
+[INFO] 2026-12-01 15:52:25 - RUNTIME ESTIMATE: 0.24 h for seeds [6] (limit 5.0 h)
+[INFO] 2026-12-01 15:55:01 - seed 6: negatives scored in 143 s
+[INFO] 2026-12-01 15:55:46 - seed 6 eps 1.0 A1: success 0.537, succ_undet D 0.029 D_plus 0.004 [3 s]
+[INFO] 2026-12-01 15:56:48 - seed 6 eps 1.0 A6_lam1: success 0.254, succ_undet D 0.088 D_plus 0.006 [62 s]
+[INFO] 2026-12-01 15:57:48 - seed 6 eps 1.0 A6_lam100: success 0.191, succ_undet D 0.083 D_plus 0.029 [61 s]
+[INFO] 2026-12-01 15:59:02 - seed 6 eps 1.0 A6norm_w0.5: success 0.396, succ_undet D 0.050 D_plus 0.007 [74 s]
+[INFO] 2026-12-01 15:59:04 - [progress entry, not written]
+
+---
+
+## 2026-12-01 15:59: Stage 6 FINAL: seed 6 finished (7 min this session)
+
+**Defenders (validation only)**
+
+| seed | eps | n_val_pos | val_auroc_D | val_auroc_Dplus | thr_D | thr_Dplus | D_coef_msp | D_coef_margin | D_coef_mahalanobis_benign | D_coef_knn5_benign | Dplus_coef_abs_sum_consistency | Dplus_coef_abs_sum_baselines |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 6 | 1.000 | 580 | 0.989 | 0.997 | 0.025 | -1.625 | -0.755 | 1.957 | 0.321 | 1.462 | 17.569 | 2.858 |
+
+**A7 surrogate fit: R^2 of each consistency feature on the rollout vs grad x input cosine (validation rows)**
+
+| seed | eps | rollout_gxi_spearman | rollout_gxi_jacc10 | rollout_gxi_cos | rollout_ig20_spearman | rollout_ig20_jacc10 | rollout_ig20_cos | attnmean_gxi_spearman | attnmean_gxi_jacc10 | attnmean_gxi_cos | attnmean_ig20_spearman | attnmean_ig20_jacc10 | attnmean_ig20_cos |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 6 | 1.000 | 0.149 | 0.112 | 1.000 | 0.068 | 0.000 | 0.279 | 0.180 | 0.072 | 0.796 | 0.079 | 0.000 | 0.306 |
+
+Spearman correlation of each consistency feature with the surrogate (validation rows):
+
+| seed | eps | rollout_gxi_spearman | rollout_gxi_jacc10 | rollout_gxi_cos | rollout_ig20_spearman | rollout_ig20_jacc10 | rollout_ig20_cos | attnmean_gxi_spearman | attnmean_gxi_jacc10 | attnmean_gxi_cos | attnmean_ig20_spearman | attnmean_ig20_jacc10 | attnmean_ig20_cos |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 6 | 1.000 | 0.450 | 0.399 | 1.000 | 0.288 | 0.044 | 0.380 | 0.466 | 0.354 | 0.863 | 0.280 | 0.057 | 0.343 |
+
+**Attacks: success, success AND undetected, cost vs A1 (0 invalid rows everywhere; the run stops otherwise)**
+
+| eps | attack | seeds | n_rows | evasion_success | cost_vs_A1 | succ_undet_D | succ_undet_Dplus | median_margin_flipped | invalid_rows |
+|---|---|---|---|---|---|---|---|---|---|
+| 1.000 | A1 | 6 | 1494 | 0.537 | 0.000 | 0.029 | 0.004 | 9.005 | 0 |
+| 1.000 | A6norm_w0.5 | 6 | 1494 | 0.396 | 0.142 | 0.050 | 0.007 | 9.126 | 0 |
+| 1.000 | A6_lam1 | 6 | 1494 | 0.254 | 0.283 | 0.088 | 0.006 | 8.899 | 0 |
+| 1.000 | A6_lam100 | 6 | 1494 | 0.191 | 0.347 | 0.083 | 0.029 | 9.676 | 0 |
+
+**Detection on test (negatives = 1,000 benign test rows per seed)**
+
+| eps | attack | detector | n_pos | AUROC [95% CI] | TPR at 5% FPR [95% CI] | test_fpr |
+|---|---|---|---|---|---|---|
+| 1.000 | A1 | D | 803 | 0.986 [0.981, 0.990] | 0.945 [0.928, 0.961] | 0.049 |
+| 1.000 | A1 | D_plus | 803 | 0.994 [0.990, 0.997] | 0.993 [0.986, 0.998] | 0.050 |
+| 1.000 | A6norm_w0.5 | D | 591 | 0.977 [0.970, 0.983] | 0.875 [0.848, 0.898] | 0.049 |
+| 1.000 | A6norm_w0.5 | D_plus | 591 | 0.992 [0.987, 0.995] | 0.981 [0.970, 0.992] | 0.050 |
+| 1.000 | A6_lam1 | D | 380 | 0.950 [0.938, 0.961] | 0.653 [0.603, 0.700] | 0.049 |
+| 1.000 | A6_lam1 | D_plus | 380 | 0.980 [0.973, 0.986] | 0.976 [0.958, 0.989] | 0.050 |
+| 1.000 | A6_lam100 | D | 285 | 0.938 [0.926, 0.949] | 0.565 [0.509, 0.621] | 0.049 |
+| 1.000 | A6_lam100 | D_plus | 285 | 
+[INFO] 2026-12-01 15:59:06 - Finished in 410.7 s
+[2026-12-01 15:59:07] python -B -m src_rev2.stage6e_strong --set stage6e.seeds_e=[6]
+[INFO] 2026-12-01 15:59:10 - Run dir: results_rev2\runs\20261201-155910_stage6e_strong  seed=2026
+[INFO] 2026-12-01 15:59:10 - Part 1 union of 7:
+ seeds  n_source_rows  union_flipped  succ_undet_union_D  succ_undet_union_Dplus  Dplus_minus_D  ci_lo  ci_hi
+seed 6           1494          0.578               0.106                   0.042         -0.064 -0.081 -0.047
+pooled           1494          0.578               0.106                   0.042         -0.064 -0.080 -0.048
+[INFO] 2026-12-01 15:59:15 - Stand-in quality (seed 0 val):
+               feature    r2  spearman  n_rows
+  rollout_gxi_spearman 0.967     0.978    2852
+    rollout_gxi_jacc10 0.777     0.879    2852
+       rollout_gxi_cos 1.000     1.000    2852
+ rollout_ig20_spearman 0.940     0.959    2852
+   rollout_ig20_jacc10 0.780     0.877    2852
+      rollout_ig20_cos 0.996     0.998    2852
+ attnmean_gxi_spearman 0.967     0.980    2852
+   attnmean_gxi_jacc10 0.756     0.881    2852
+      attnmean_gxi_cos 1.000     1.000    2852
+attnmean_ig20_spearman 0.960     0.979    2852
+  attnmean_ig20_jacc10 0.805     0.892    2852
+     attnmean_ig20_cos 0.997     0.999    2852
+median R^2 0.963
+[INFO] 2026-12-01 15:59:20 - RUNTIME ESTIMATE: chunk 100 (peak 1.92 GB), 1.05 s per step on 500 rows -> 10.6 min per variant per seed -> 0.59 h total (limit 3.0 h)
+[INFO] 2026-12-01 16:11:42 - seed 6 A8_lam1: success 0.413, succ_undet D 0.002 D_plus 0.017 [742 s]
+[INFO] 2026-12-01 16:24:50 - seed 6 A8_lam100: success 0.242, succ_undet D 0.004 D_plus 0.019 [788 s]
+[INFO] 2026-12-01 16:38:11 - seed 6 A8norm_w0.5: success 0.382, succ_undet D 0.012 D_plus 0.040 [801 s]
+[INFO] 2026-12-01 16:38:16 - [progress entry, not written]
+
+---
+
+## 2026-12-01 16:38: Stage 6e: strong attacker A8, seed 6
+
+eps 1.0; seeds [6]; source rows = Stage 5 rows (150 per attack class); negatives = the saved 1,000 benign test rows per seed; saved Stage 6 FINAL defenders and thresholds (nothing retrained). A1, A6 and A7 rows are the saved Stage 6 FINAL rows; A8 rows are new.
+
+**A8 stand-in quality (seed 0 VALIDATION rows: val benign predicted benign + val A1 rows that flip; stand-ins computed with the same target class as the true features)**
+
+| feature | r2 | spearman | n_rows |
+|---|---|---|---|
+| rollout_gxi_spearman | 0.967 | 0.978 | 2852 |
+| rollout_gxi_jacc10 | 0.777 | 0.879 | 2852 |
+| rollout_gxi_cos | 1.000 | 1.000 | 2852 |
+| rollout_ig20_spearman | 0.940 | 0.959 | 2852 |
+| rollout_ig20_jacc10 | 0.780 | 0.877 | 2852 |
+| rollout_ig20_cos | 0.996 | 0.998 | 2852 |
+| attnmean_gxi_spearman | 0.967 | 0.980 | 2852 |
+| attnmean_gxi_jacc10 | 0.756 | 0.881 | 2852 |
+| attnmean_gxi_cos | 1.000 | 1.000 | 2852 |
+| attnmean_ig20_spearman | 0.960 | 0.979 | 2852 |
+| attnmean_ig20_jacc10 | 0.805 | 0.892 | 2852 |
+| attnmean_ig20_cos | 0.997 | 0.999 | 2852 |
+
+**Attacks: success, success AND undetected, cost vs A1 (0 invalid rows)**
+
+| attack | seeds | n_rows | evasion_success | cost_vs_A1 | succ_undet_D | succ_undet_Dplus | invalid_rows |
+|---|---|---|---|---|---|---|---|
+| A1 | 6 | 1494 | 0.537 | 0.000 | 0.029 | 0.004 | 0 |
+| A6_lam1 | 6 | 1494 | 0.254 | 0.283 | 0.088 | 0.006 | 0 |
+| A6_lam100 | 6 | 1494 | 0.191 | 0.347 | 0.083 | 0.029 | 0 |
+| A6norm_w0.5 | 6 | 1494 | 0.396 | 0.142 | 0.050 | 0.007 | 0 |
+| A8_lam1 | 6 | 1494 | 0.413 | 0.124 | 0.002 | 0.017 | 0 |
+| A8_lam100 | 6 | 1494 | 0.242 | 0.296 | 0.004 | 0.019 | 0 |
+| A8norm_w0.5 | 6 | 1494 | 0.382 | 0.156 | 0.012 | 0.040 | 0 |
+
+**Detection on the attack rows (TPR among flipped rows, threshold from validation)**
+
+| attack | detector | n_pos | AUROC [95% CI] | TPR at 5% FPR [95% CI] | test_fpr |
+|---|---|---|---|---|---|
+| A1 | D | 803 | 0.986 [0.981, 0.990] | 0.945 [0.929, 0.961] | 0.049 |
+| A1 | D_plus | 803 | 0.994 [0.990, 0.996] | 0.993 [0.986, 0.998] | 0.050 |
+| A6_lam1 | D | 380 | 0.950 [0.940, 0.959] | 0.653 [0.605, 0.700] | 0.049 |
+| A6_lam1 | D_plus | 380 | 0.980 [0.973, 0.986] | 0.976 [0.961, 0.989] | 0.050 |
+| A6_lam100 | D | 285 | 0.938 [0.924, 0.950] | 0.565 [0.505, 0.618] | 0.049 |
+| A6_lam100 | D_plus | 285 | 0.974 [0.967, 0.982] | 0.849 [0.804, 0.891] | 0.050 |
+| A6norm_w0.5 | D | 591 | 0.977 [0.970, 0.983] | 0.875 [0.849, 0.900] | 0.049 |
+| A6norm_w0.5 | D_plus | 591 | 0.992 [0.987, 0.995] | 0.981 [0.970, 0.992] | 0.050 |
+| A8_lam1 | D | 617 | 0.990 [0.985, 0.994] | 0.995 [0.989, 1.000] | 0.049 |
+| A8_lam1 | D_plus | 617 | 0.979 [0.972, 0.985] | 0.958 [0.942, 0.972] | 0.050 |
+| A8_lam100 | D | 361 | 0.987 [0.981, 0.992] | 0.983 [0.970, 0.994] | 0.049 |
+| A8_lam100 | D_plus | 361 | 0.972 [0.963, 0.979] | 0.920 [0.892, 0.945] | 0.050 |
+| A8norm_w0.5 | D | 570 | 0.985 [0.980, 0.991] | 0.968 [0.954, 0.982] | 0.049 |
+| A8norm_w0.5 | D_plus | 570 | 0.980 [0.974, 0.986] | 0.895 [0.868, 0.918] | 0.050 |
+
+**Paired D_plus minus D (same rows)**
+
+| attack | n_pos | TPR D_plus - D [95% CI] | AUROC D_plus - D [95% CI] |
+|---|---|---|---|
+| A1 | 803 | 0.047 [0.034, 0.062] | 0.008 [0.005, 0.011] |
+| A6_lam1 | 380 | 0.324 [0.271, 0.371] | 0.030 [0.021, 0.040] |
+| A6_lam100 | 285 | 0.284 [0.204, 0.368] | 0.036 [0.027, 0.047] |
+| A6norm_w0.5 | 591 | 0.107 [0.081, 0.132] | 0.015 [0.010, 0.019] |
+| A8_lam1 | 617 | -0.037 [-0.053, -0.021] | -0.011 [-0.016, -0.007] |
+| A8_lam100 | 361 | -0.064 [-0.094, -0.030] | -0.015 [-0.022, -0.009] |
+| A8norm_w0.5 | 570 | -0.074 [-0.105, -0.046] | -0.005 [-0.010, -0.001] |
+
+**Oracle union (an attacker with query access to the detector that keeps the best candidate per row)**
+
+| candidates | n_source_rows | union_flipped | succ_undet_union_D | succ_undet_union_Dplus | Dplus - D [95% CI] |
+|---|---|---|---|---|---|
+| union of 7 (A1, A6 x 3, A7 x 3) | 1494 | 0.578 | 0.106 | 0.042 | -0.064 [-0.081, -0.047]
+[INFO] 2026-12-01 16:38:16 - Finished in 2345.8 s
+[2026-12-01 16:38:16] python -B -m src_rev2.stage7e_defense_2018 --set stage7e.seeds=[6]
+[INFO] 2026-12-01 16:38:19 - Run dir: results_rev2\runs\20261201-163819_stage7e_defense_2018  seed=2026
+[INFO] 2026-12-01 16:38:23 - 985 test source rows, 684 val source rows; classes ['benign', 'bot', 'ddos', 'dos_goldeneye', 'dos_hulk', 'dos_slowloris', 'ssh_patator', 'webattack']
+[INFO] 2026-12-01 16:38:23 - A8 STAND-IN QUALITY (validation rows), before the attacks:
+ seed                feature    r2  spearman  n_rows  n_val_benign  n_val_a1_flipped
+    3   rollout_gxi_spearman 0.873     0.921    2501          2000               501
+    3     rollout_gxi_jacc10 0.616     0.828    2501          2000               501
+    3        rollout_gxi_cos 1.000     1.000    2501          2000               501
+    3  rollout_ig20_spearman 0.900     0.942    2501          2000               501
+    3    rollout_ig20_jacc10 0.704     0.819    2501          2000               501
+    3       rollout_ig20_cos 0.964     0.978    2501          2000               501
+    3  attnmean_gxi_spearman 0.847     0.876    2501          2000               501
+    3    attnmean_gxi_jacc10 0.686     0.856    2501          2000               501
+    3       attnmean_gxi_cos 1.000     1.000    2501          2000               501
+    3 attnmean_ig20_spearman 0.893     0.928    2501          2000               501
+    3   attnmean_ig20_jacc10 0.702     0.835    2501          2000               501
+    3      attnmean_ig20_cos 0.974     0.986    2501          2000               501
+median R^2 per seed: {3: 0.883}
+A8 STAND-IN QUALITY (validation rows), before the attacks:
+ seed                feature    r2  spearman  n_rows  n_val_benign  n_val_a1_flipped
+    3   rollout_gxi_spearman 0.873     0.921    2501          2000               501
+    3     rollout_gxi_jacc10 0.616     0.828    2501          2000               501
+    3        rollout_gxi_cos 1.000     1.000    2501          2000               501
+    3  rollout_ig20_spearman 0.900     0.942    2501          2000               501
+    3    rollout_ig20_jacc10 0.704     0.819    2501          2000               501
+    3       rollout_ig20_cos 0.964     0.978    2501          2000               501
+    3  attnmean_gxi_spearman 0.847     0.876    2501          2000               501
+    3    attnmean_gxi_jacc10 0.686     0.856    2501          2000               501
+    3       attnmean_gxi_cos 1.000     1.000    2501          2000               501
+    3 attnmean_ig20_spearman 0.893     0.928    2501          2000               501
+    3   attnmean_ig20_jacc10 0.702     0.835    2501          2000               501
+    3      attnmean_ig20_cos 0.974     0.986    2501          2000               501
+median R^2 per seed: {3: 0.883}
+[INFO] 2026-12-01 16:40:52 - seed 6: negatives scored in 138 s
+[INFO] 2026-12-01 16:42:12 - seed 6 eps 1.0 A6_lam1: success 0.020, succ_undet D 0.000 D_plus 0.000 [42 s, peak 2.93 GB]
+[INFO] 2026-12-01 16:50:09 - seed 6 eps 1.0 A8_lam1: success 0.068, succ_undet D 0.000 D_plus 0.000 [478 s, peak 3.51 GB]
+[INFO] 2026-12-01 16:50:09 - RUNTIME ESTIMATE: negatives 138 s, defenders 37 s, A6_lam1 42 s, A8_lam1 (chunk 100) 478 s per setting on seed 6, eps 1.0; full run about 0.56 h (limit 5.0 h)
+RUNTIME ESTIMATE: negatives 138 s, defenders 37 s, A6_lam1 42 s, A8_lam1 (chunk 100) 478 s per setting on seed 6, eps 1.0; full run about 0.56 h (limit 5.0 h)
+[INFO] 2026-12-01 16:50:11 - seed 6 eps 1.0 A1: success 0.297, succ_undet D 0.000 D_plus 0.001 [2 s, peak 2.93 GB]
+[INFO] 2026-12-01 16:50:54 - seed 6 eps 1.0 A6_lam100: success 0.015, succ_undet D 0.000 D_plus 0.000 [43 s, peak 2.93 GB]
+[INFO] 2026-12-01 16:51:50 - seed 6 eps 1.0 A6norm_w0.5: success 0.178, succ_undet D 0.000 D_plus 0.000 [56 s, peak 2.93 GB]
+[INFO] 2026-12-01 16:59:58 - seed 6 eps 1.0 A8_lam100: success 0.053, succ_undet D 0.000 D_plus 0.000 [488 s, peak 3.51 GB]
+[INFO] 2026-12-01 17:08:02 - seed 6 eps 1.0 A8norm_w0.5: success 0.170, succ_undet D 0.000 D_plus 0.000 [484 s, peak 3.51 GB]
+[INFO] 2026-12-01 17:08:05 - seed 6 finished in 29.7 min
+[INFO] 2026-12-01 17:08:23 - done; total 0.50 h
+[INFO] 2026-12-01 17:08:23 - Finished in 1804.3 s
+[2026-12-01 17:08:24] python -B -m src_rev2.stage9_dplus_ablation gate0 --seeds 6 --max-hours 3
+[2026-12-01 17:15:02] python -B -m src_rev2.stage9_dplus_ablation stageA --seeds 6 --max-hours 3
+[2026-12-01 17:35:10] python -B -m src_rev2.stage9c_a8x attack --seeds 6 --max-hours 5
+finished attack in 8410 s
+[2026-12-01 19:55:24] python -B -m src_rev2.stage9d_a6x attack --seeds 6 --max-hours 3
+finished attack in 342 s
+[run_all 2026-12-01 20:01:10] finished seed6 (attempt 1)
+[run_all 2026-12-01 20:01:10] start seed7 attempt 1: run_rev2.ps1 -Step seed -Seed 7
+[2026-12-01 20:01:11] python -B -m src_rev2.stage2_train --set stage2.ftt.seeds=[7]
+[INFO] 2026-12-01 20:01:13 - Run dir: results_rev2\runs\20261201-200113_stage2_train  seed=2026
+[INFO] 2026-12-01 20:01:13 - Loaded train: 906981 rows
+[INFO] 2026-12-01 20:01:13 - Loaded val: 302329 rows
+[INFO] 2026-12-01 20:01:13 - Loaded test: 302327 rows
+[INFO] 2026-12-01 20:01:15 - Preprocess train: clipped 3335 of 65302632 values, negatives into log1p 0
+[INFO] 2026-12-01 20:01:16 - Preprocess val: clipped 602 of 21767688 values, negatives into log1p 0
+[INFO] 2026-12-01 20:01:16 - Preprocess test: clipped 1257 of 21767544 values, negatives into log1p 0
+[INFO] 2026-12-01 20:01:16 - Class weights (sqrt_inv), sampler=none:
+           class  train_count    weight
+          benign       740728  0.601669
+             bot          431 24.943002
+            ddos        56261  2.183150
+   dos_goldeneye         3977  8.211255
+        dos_hulk        93476  1.693703
+dos_slowhttptest         2770  9.838921
+   dos_slowloris         3080  9.330652
+     ftp_patator         2351 10.679749
+        portscan          981 16.533045
+     ssh_patator         1739 12.417597
+       webattack         1187 15.030104
+[INFO] 2026-12-01 20:01:17 - [ftt seed=7] params=239,723 steps/epoch=886 amp=True
+[INFO] 2026-12-01 20:02:25 - [ftt seed=7] epoch  1 loss=0.3395 val_macroF1=0.9151 (59.3s) *
+[INFO] 2026-12-01 20:03:32 - [ftt seed=7] epoch  2 loss=0.0188 val_macroF1=0.9693 (59.0s) *
+[INFO] 2026-12-01 20:04:38 - [ftt seed=7] epoch  3 loss=0.0136 val_macroF1=0.9794 (58.7s) *
+[INFO] 2026-12-01 20:05:45 - [ftt seed=7] epoch  4 loss=0.0117 val_macroF1=0.9732 (58.6s)
+[INFO] 2026-12-01 20:06:53 - [ftt seed=7] epoch  5 loss=0.0108 val_macroF1=0.9779 (59.7s)
+[INFO] 2026-12-01 20:08:00 - [ftt seed=7] epoch  6 loss=0.0092 val_macroF1=0.9762 (59.4s)
+[INFO] 2026-12-01 20:09:07 - [ftt seed=7] epoch  7 loss=0.0089 val_macroF1=0.9773 (58.9s)
+[INFO] 2026-12-01 20:10:15 - [ftt seed=7] epoch  8 loss=0.0082 val_macroF1=0.9761 (59.5s)
+[INFO] 2026-12-01 20:10:15 - [ftt seed=7] early stop at epoch 8 (best epoch 3)
+[INFO] 2026-12-01 20:10:15 - [ftt seed=7] best epoch 3 val macro-F1 0.9794, peak GPU mem 3.91 GB
+[INFO] 2026-12-01 20:10:30 - [ftt seed=7] val macro-F1 0.9794  test macro-F1 0.9191
+[INFO] 2026-12-01 20:10:30 - Summary:
+model split      metric  n_seeds     mean  std per_seed
+  ftt  test    macro_f1        1 0.919123  NaN   0.9191
+  ftt  test weighted_f1        1 0.996892  NaN   0.9969
+  ftt  test    accuracy        1 0.996732  NaN   0.9967
+  ftt   val    macro_f1        1 0.979444  NaN   0.9794
+  ftt   val weighted_f1        1 0.999089  NaN   0.9991
+  ftt   val    accuracy        1 0.999074  NaN   0.9991
+[INFO] 2026-12-01 20:10:30 - Finished in 557.4 s
+[2026-12-01 20:10:31] python -B -m src_rev2.stage7b_prepare_train_2018 --seeds 7
+[INFO] 2026-12-01 20:10:34 - Run dir: results_rev2\runs\20261201-201034_stage7b_prepare_train_2018  seed=2026
+[INFO] 2026-12-01 20:10:37 - RUNTIME ESTIMATE (upper bound, 20 epochs per seed): 0.66 h
+[INFO] 2026-12-01 20:10:38 - [ftt seed=7] params=239,432 steps/epoch=1070 amp=True
+[INFO] 2026-12-01 20:11:59 - [ftt seed=7] epoch  1 loss=0.1956 val_macroF1=0.8952 (71.4s) *
+[INFO] 2026-12-01 20:13:20 - [ftt seed=7] epoch  2 loss=0.0098 val_macroF1=0.9537 (72.0s) *
+[INFO] 2026-12-01 20:14:41 - [ftt seed=7] epoch  3 loss=0.0078 val_macroF1=0.9466 (71.2s)
+[INFO] 2026-12-01 20:16:03 - [ftt seed=7] epoch  4 loss=0.0069 val_macroF1=0.9816 (71.6s) *
+[INFO] 2026-12-01 20:17:23 - [ftt seed=7] epoch  5 loss=0.0063 val_macroF1=0.9792 (71.2s)
+[INFO] 2026-12-01 20:18:45 - [ftt seed=7] epoch  6 loss=0.0058 val_macroF1=0.9862 (71.5s) *
+[INFO] 2026-12-01 20:20:05 - [ftt seed=7] epoch  7 loss=0.0055 val_macroF1=0.9731 (70.4s)
+[INFO] 2026-12-01 20:21:25 - [ftt seed=7] epoch  8 loss=0.0055 val_macroF1=0.9856 (71.1s)
+[INFO] 2026-12-01 20:22:46 - [ftt seed=7] epoch  9 loss=0.0054 val_macroF1=0.9857 (71.3s)
+[INFO] 2026-12-01 20:24:06 - [ftt seed=7] epoch 10 loss=0.0050 val_macroF1=0.9871 (70.2s) *
+[INFO] 2026-12-01 20:25:25 - [ftt seed=7] epoch 11 loss=0.0051 val_macroF1=0.9863 (70.1s)
+[INFO] 2026-12-01 20:26:46 - [ftt seed=7] epoch 12 loss=0.0053 val_macroF1=0.9858 (71.2s)
+[INFO] 2026-12-01 20:28:07 - [ftt seed=7] epoch 13 loss=0.0049 val_macroF1=0.9864 (71.3s)
+[INFO] 2026-12-01 20:29:29 - [ftt seed=7] epoch 14 loss=0.0049 val_macroF1=0.9845 (71.9s)
+[INFO] 2026-12-01 20:30:49 - [ftt seed=7] epoch 15 loss=0.0048 val_macroF1=0.9877 (71.2s) *
+[INFO] 2026-12-01 20:32:10 - [ftt seed=7] epoch 16 loss=0.0048 val_macroF1=0.9889 (70.9s) *
+[INFO] 2026-12-01 20:33:29 - [ftt seed=7] epoch 17 loss=0.0048 val_macroF1=0.9897 (70.0s) *
+[INFO] 2026-12-01 20:34:50 - [ftt seed=7] epoch 18 loss=0.0048 val_macroF1=0.9897 (71.4s)
+[INFO] 2026-12-01 20:36:11 - [ftt seed=7] epoch 19 loss=0.0048 val_macroF1=0.9890 (71.3s)
+[INFO] 2026-12-01 20:37:31 - [ftt seed=7] epoch 20 loss=0.0047 val_macroF1=0.9890 (70.3s)
+[INFO] 2026-12-01 20:37:31 - [ftt seed=7] best epoch 17 val macro-F1 0.9897, peak GPU mem 4.00 GB
+[INFO] 2026-12-01 20:37:50 - seed 7: test macro-F1 0.9914 (1614 s)
+[INFO] 2026-12-01 20:37:50 - Finished in 1636.4 s
+[2026-12-01 20:37:51] python -B -m src_rev2.stage5_fullrun --set stage5.seeds=[7]
+[INFO] 2026-12-01 20:37:54 - Run dir: results_rev2\runs\20261201-203754_stage5_fullrun  seed=2026
+[INFO] 2026-12-01 20:37:54 - seed 7: 1494 source rows, clean predicted as label: 1494
+[INFO] 2026-12-01 20:38:43 - seed 7 constrained_A1_eps1: success 0.595, valid 1.000 [49 s]
+[INFO] 2026-12-01 20:38:43 - Finished in 49.6 s
+[2026-12-01 20:38:44] python -B -m src_rev2.stage7d_attack_2018 --set stage7d.seeds=[7]
+[INFO] 2026-12-01 20:38:47 - Run dir: results_rev2\runs\20261201-203846_stage7d_attack_2018  seed=2026
+[INFO] 2026-12-01 20:38:47 - class families: {'benign': 'benign', 'bot': 'botnet', 'ddos': 'volumetric_dos', 'dos_goldeneye': 'volumetric_dos', 'dos_hulk': 'volumetric_dos', 'dos_slowloris': 'slow_dos', 'ssh_patator': 'brute_force', 'webattack': 'web'}
+[INFO] 2026-12-01 20:38:50 - A1b targets 2018: {'bot': 'webattack', 'ddos': 'dos_hulk', 'dos_goldeneye': 'dos_hulk', 'dos_hulk': 'dos_slowloris', 'dos_slowloris': 'dos_goldeneye', 'ssh_patator': 'webattack', 'webattack': 'bot'}
+[INFO] 2026-12-01 20:38:50 - source rows:
+        class  selection_rows  excluded_neardup_lt_1e-3  invariant_violators_all_candidates  invariant_violators_after_neardup_rule  eligible  used  below_min_rows    flag
+          bot             500                         0                                   0                                       0       500   150           False        
+         ddos             500                         0                                   0                                       0       500   150           False        
+dos_goldeneye             500                         0                                   0                                       0       500   150           False        
+     dos_hulk             500                         0                                   0                                       0       500   150           False        
+dos_slowloris             500                       234                                   0                                       0       266   150           False        
+  ssh_patator             500                         0                                   0                                       0       500   150           False        
+    webattack              85                         0                                   0                                       0        85    85           False n < 100
+[INFO] 2026-12-01 20:38:50 - seed 7: 985 source rows, clean predicted as label: 985
+[INFO] 2026-12-01 20:39:21 - seed 7 constrained_A1_eps1: success 0.770, valid 1.000 [31 s]
+[INFO] 2026-12-01 20:39:21 - Finished in 34.4 s
+[2026-12-01 20:39:22] python -B -m src_rev2.stage6d_final --set stage6d.seeds=[7]
+[INFO] 2026-12-01 20:39:24 - Run dir: results_rev2\runs\20261201-203924_stage6d_final  seed=2026
+[INFO] 2026-12-01 20:39:33 - Measured: A6 step 0.329 s, A7 step 0.456 s (1494 rows), scoring 1.97 ms/row
+[INFO] 2026-12-01 20:39:33 - RUNTIME ESTIMATE: 0.23 h for seeds [7] (limit 5.0 h)
+[INFO] 2026-12-01 20:42:08 - seed 7: negatives scored in 142 s
+[INFO] 2026-12-01 20:42:58 - seed 7 eps 1.0 A1: success 0.595, succ_undet D 0.001 D_plus 0.001 [3 s]
+[INFO] 2026-12-01 20:44:00 - seed 7 eps 1.0 A6_lam1: success 0.556, succ_undet D 0.082 D_plus 0.010 [62 s]
+[INFO] 2026-12-01 20:44:59 - seed 7 eps 1.0 A6_lam100: success 0.331, succ_undet D 0.091 D_plus 0.009 [59 s]
+[INFO] 2026-12-01 20:46:11 - seed 7 eps 1.0 A6norm_w0.5: success 0.598, succ_undet D 0.041 D_plus 0.017 [72 s]
+[INFO] 2026-12-01 20:46:14 - [progress entry, not written]
+
+---
+
+## 2026-12-01 20:46: Stage 6 FINAL: seed 7 finished (7 min this session)
+
+**Defenders (validation only)**
+
+| seed | eps | n_val_pos | val_auroc_D | val_auroc_Dplus | thr_D | thr_Dplus | D_coef_msp | D_coef_margin | D_coef_mahalanobis_benign | D_coef_knn5_benign | Dplus_coef_abs_sum_consistency | Dplus_coef_abs_sum_baselines |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 7 | 1.000 | 659 | 0.991 | 0.997 | -0.922 | -2.293 | -0.148 | 0.820 | 1.529 | 1.943 | 17.072 | 3.711 |
+
+**A7 surrogate fit: R^2 of each consistency feature on the rollout vs grad x input cosine (validation rows)**
+
+| seed | eps | rollout_gxi_spearman | rollout_gxi_jacc10 | rollout_gxi_cos | rollout_ig20_spearman | rollout_ig20_jacc10 | rollout_ig20_cos | attnmean_gxi_spearman | attnmean_gxi_jacc10 | attnmean_gxi_cos | attnmean_ig20_spearman | attnmean_ig20_jacc10 | attnmean_ig20_cos |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 7 | 1.000 | 0.001 | 0.015 | 1.000 | 0.031 | 0.065 | 0.067 | 0.001 | 0.023 | 0.670 | 0.038 | 0.094 | 0.009 |
+
+Spearman correlation of each consistency feature with the surrogate (validation rows):
+
+| seed | eps | rollout_gxi_spearman | rollout_gxi_jacc10 | rollout_gxi_cos | rollout_ig20_spearman | rollout_ig20_jacc10 | rollout_ig20_cos | attnmean_gxi_spearman | attnmean_gxi_jacc10 | attnmean_gxi_cos | attnmean_ig20_spearman | attnmean_ig20_jacc10 | attnmean_ig20_cos |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 7 | 1.000 | 0.037 | -0.133 | 1.000 | -0.107 | -0.284 | 0.192 | 0.071 | -0.182 | 0.763 | -0.115 | -0.326 | 0.053 |
+
+**Attacks: success, success AND undetected, cost vs A1 (0 invalid rows everywhere; the run stops otherwise)**
+
+| eps | attack | seeds | n_rows | evasion_success | cost_vs_A1 | succ_undet_D | succ_undet_Dplus | median_margin_flipped | invalid_rows |
+|---|---|---|---|---|---|---|---|---|---|
+| 1.000 | A1 | 7 | 1494 | 0.595 | 0.000 | 0.001 | 0.001 | 8.974 | 0 |
+| 1.000 | A6norm_w0.5 | 7 | 1494 | 0.598 | -0.003 | 0.041 | 0.017 | 8.952 | 0 |
+| 1.000 | A6_lam1 | 7 | 1494 | 0.556 | 0.039 | 0.082 | 0.010 | 8.796 | 0 |
+| 1.000 | A6_lam100 | 7 | 1494 | 0.331 | 0.264 | 0.091 | 0.009 | 9.052 | 0 |
+
+**Detection on test (negatives = 1,000 benign test rows per seed)**
+
+| eps | attack | detector | n_pos | AUROC [95% CI] | TPR at 5% FPR [95% CI] | test_fpr |
+|---|---|---|---|---|---|---|
+| 1.000 | A1 | D | 889 | 0.990 [0.985, 0.994] | 0.998 [0.994, 1.000] | 0.049 |
+| 1.000 | A1 | D_plus | 889 | 0.998 [0.995, 1.000] | 0.999 [0.997, 1.000] | 0.049 |
+| 1.000 | A6norm_w0.5 | D | 893 | 0.978 [0.971, 0.983] | 0.931 [0.913, 0.946] | 0.049 |
+| 1.000 | A6norm_w0.5 | D_plus | 893 | 0.992 [0.988, 0.995] | 0.972 [0.961, 0.983] | 0.049 |
+| 1.000 | A6_lam1 | D | 830 | 0.973 [0.965, 0.980] | 0.852 [0.828, 0.876] | 0.049 |
+| 1.000 | A6_lam1 | D_plus | 830 | 0.990 [0.986, 0.994] | 0.982 [0.971, 0.990] | 0.049 |
+| 1.000 | A6_lam100 | D | 495 | 0.967 [0.959, 0.975] | 0.725 [0.685, 0.764] | 0.049 |
+| 1.000 | A6_lam100 | D_plus 
+[INFO] 2026-12-01 20:46:17 - Finished in 412.5 s
+[2026-12-01 20:46:17] python -B -m src_rev2.stage6e_strong --set stage6e.seeds_e=[7]
+[INFO] 2026-12-01 20:46:20 - Run dir: results_rev2\runs\20261201-204620_stage6e_strong  seed=2026
+[INFO] 2026-12-01 20:46:21 - Part 1 union of 7:
+ seeds  n_source_rows  union_flipped  succ_undet_union_D  succ_undet_union_Dplus  Dplus_minus_D  ci_lo  ci_hi
+seed 7           1494          0.691               0.094                   0.033         -0.061 -0.078 -0.044
+pooled           1494          0.691               0.094                   0.033         -0.061 -0.077 -0.045
+[INFO] 2026-12-01 20:46:25 - Stand-in quality (seed 0 val):
+               feature    r2  spearman  n_rows
+  rollout_gxi_spearman 0.967     0.978    2852
+    rollout_gxi_jacc10 0.777     0.879    2852
+       rollout_gxi_cos 1.000     1.000    2852
+ rollout_ig20_spearman 0.940     0.959    2852
+   rollout_ig20_jacc10 0.780     0.877    2852
+      rollout_ig20_cos 0.996     0.998    2852
+ attnmean_gxi_spearman 0.967     0.980    2852
+   attnmean_gxi_jacc10 0.756     0.881    2852
+      attnmean_gxi_cos 1.000     1.000    2852
+attnmean_ig20_spearman 0.960     0.979    2852
+  attnmean_ig20_jacc10 0.805     0.892    2852
+     attnmean_ig20_cos 0.997     0.999    2852
+median R^2 0.963
+[INFO] 2026-12-01 20:46:30 - RUNTIME ESTIMATE: chunk 100 (peak 1.92 GB), 1.06 s per step on 500 rows -> 10.7 min per variant per seed -> 0.60 h total (limit 3.0 h)
+[INFO] 2026-12-01 20:58:09 - seed 7 A8_lam1: success 0.467, succ_undet D 0.089 D_plus 0.141 [699 s]
+[INFO] 2026-12-01 21:12:26 - seed 7 A8_lam100: success 0.405, succ_undet D 0.088 D_plus 0.138 [857 s]
+[INFO] 2026-12-01 21:27:05 - seed 7 A8norm_w0.5: success 0.578, succ_undet D 0.090 D_plus 0.200 [879 s]
+[INFO] 2026-12-01 21:27:10 - [progress entry, not written]
+
+---
+
+## 2026-12-01 21:27: Stage 6e: strong attacker A8, seed 7
+
+eps 1.0; seeds [7]; source rows = Stage 5 rows (150 per attack class); negatives = the saved 1,000 benign test rows per seed; saved Stage 6 FINAL defenders and thresholds (nothing retrained). A1, A6 and A7 rows are the saved Stage 6 FINAL rows; A8 rows are new.
+
+**A8 stand-in quality (seed 0 VALIDATION rows: val benign predicted benign + val A1 rows that flip; stand-ins computed with the same target class as the true features)**
+
+| feature | r2 | spearman | n_rows |
+|---|---|---|---|
+| rollout_gxi_spearman | 0.967 | 0.978 | 2852 |
+| rollout_gxi_jacc10 | 0.777 | 0.879 | 2852 |
+| rollout_gxi_cos | 1.000 | 1.000 | 2852 |
+| rollout_ig20_spearman | 0.940 | 0.959 | 2852 |
+| rollout_ig20_jacc10 | 0.780 | 0.877 | 2852 |
+| rollout_ig20_cos | 0.996 | 0.998 | 2852 |
+| attnmean_gxi_spearman | 0.967 | 0.980 | 2852 |
+| attnmean_gxi_jacc10 | 0.756 | 0.881 | 2852 |
+| attnmean_gxi_cos | 1.000 | 1.000 | 2852 |
+| attnmean_ig20_spearman | 0.960 | 0.979 | 2852 |
+| attnmean_ig20_jacc10 | 0.805 | 0.892 | 2852 |
+| attnmean_ig20_cos | 0.997 | 0.999 | 2852 |
+
+**Attacks: success, success AND undetected, cost vs A1 (0 invalid rows)**
+
+| attack | seeds | n_rows | evasion_success | cost_vs_A1 | succ_undet_D | succ_undet_Dplus | invalid_rows |
+|---|---|---|---|---|---|---|---|
+| A1 | 7 | 1494 | 0.595 | 0.000 | 0.001 | 0.001 | 0 |
+| A6_lam1 | 7 | 1494 | 0.556 | 0.039 | 0.082 | 0.010 | 0 |
+| A6_lam100 | 7 | 1494 | 0.331 | 0.264 | 0.091 | 0.009 | 0 |
+| A6norm_w0.5 | 7 | 1494 | 0.598 | -0.003 | 0.041 | 0.017 | 0 |
+| A8_lam1 | 7 | 1494 | 0.467 | 0.129 | 0.089 | 0.141 | 0 |
+| A8_lam100 | 7 | 1494 | 0.405 | 0.190 | 0.088 | 0.138 | 0 |
+| A8norm_w0.5 | 7 | 1494 | 0.578 | 0.017 | 0.090 | 0.200 | 0 |
+
+**Detection on the attack rows (TPR among flipped rows, threshold from validation)**
+
+| attack | detector | n_pos | AUROC [95% CI] | TPR at 5% FPR [95% CI] | test_fpr |
+|---|---|---|---|---|---|
+| A1 | D | 889 | 0.990 [0.985, 0.994] | 0.998 [0.994, 1.000] | 0.049 |
+| A1 | D_plus | 889 | 0.998 [0.995, 0.999] | 0.999 [0.997, 1.000] | 0.049 |
+| A6_lam1 | D | 830 | 0.973 [0.966, 0.980] | 0.852 [0.828, 0.877] | 0.049 |
+| A6_lam1 | D_plus | 830 | 0.990 [0.986, 0.994] | 0.982 [0.973, 0.990] | 0.049 |
+| A6_lam100 | D | 495 | 0.967 [0.960, 0.975] | 0.725 [0.687, 0.762] | 0.049 |
+| A6_lam100 | D_plus | 495 | 0.990 [0.986, 0.994] | 0.972 [0.958, 0.986] | 0.049 |
+| A6norm_w0.5 | D | 893 | 0.978 [0.971, 0.983] | 0.931 [0.914, 0.946] | 0.049 |
+| A6norm_w0.5 | D_plus | 893 | 0.992 [0.989, 0.995] | 0.972 [0.961, 0.982] | 0.049 |
+| A8_lam1 | D | 697 | 0.964 [0.957, 0.972] | 0.809 [0.780, 0.838] | 0.049 |
+| A8_lam1 | D_plus | 697 | 0.967 [0.959, 0.974] | 0.699 [0.664, 0.733] | 0.049 |
+| A8_lam100 | D | 605 | 0.959 [0.950, 0.967] | 0.783 [0.747, 0.815] | 0.049 |
+| A8_lam100 | D_plus | 605 | 0.965 [0.956, 0.973] | 0.660 [0.621, 0.696] | 0.049 |
+| A8norm_w0.5 | D | 863 | 0.965 [0.958, 0.973] | 0.844 [0.818, 0.868] | 0.049 |
+| A8norm_w0.5 | D_plus | 863 | 0.950 [0.941, 0.958] | 0.654 [0.621, 0.685] | 0.049 |
+
+**Paired D_plus minus D (same rows)**
+
+| attack | n_pos | TPR D_plus - D [95% CI] | AUROC D_plus - D [95% CI] |
+|---|---|---|---|
+| A1 | 889 | 0.001 [-0.002, 0.005] | 0.008 [0.004, 0.012] |
+| A6_lam1 | 830 | 0.130 [0.105, 0.157] | 0.017 [0.012, 0.023] |
+| A6_lam100 | 495 | 0.246 [0.206, 0.289] | 0.023 [0.017, 0.030] |
+| A6norm_w0.5 | 893 | 0.041 [0.022, 0.062] | 0.014 [0.009, 0.019] |
+| A8_lam1 | 697 | -0.110 [-0.145, -0.076] | 0.002 [-0.004, 0.009] |
+| A8_lam100 | 605 | -0.124 [-0.157, -0.093] | 0.006 [-0.002, 0.014] |
+| A8norm_w0.5 | 863 | -0.190 [-0.221, -0.158] | -0.016 [-0.024, -0.007] |
+
+**Oracle union (an attacker with query access to the detector that keeps the best candidate per row)**
+
+| candidates | n_source_rows | union_flipped | succ_undet_union_D | succ_undet_union_Dplus | Dplus - D [95% CI] |
+|---|---|---|---|---|---|
+| union of 7 (A1, A6 x 3, A7 x 3) | 1494 | 0.691 | 0.094 | 0.033 | -0.061 [-0.078, -0.043] |
+[INFO] 2026-12-01 21:27:10 - Finished in 2450.2 s
+[2026-12-01 21:27:11] python -B -m src_rev2.stage7e_defense_2018 --set stage7e.seeds=[7]
+[INFO] 2026-12-01 21:27:14 - Run dir: results_rev2\runs\20261201-212714_stage7e_defense_2018  seed=2026
+[INFO] 2026-12-01 21:27:18 - 985 test source rows, 684 val source rows; classes ['benign', 'bot', 'ddos', 'dos_goldeneye', 'dos_hulk', 'dos_slowloris', 'ssh_patator', 'webattack']
+[INFO] 2026-12-01 21:27:18 - A8 STAND-IN QUALITY (validation rows), before the attacks:
+ seed                feature    r2  spearman  n_rows  n_val_benign  n_val_a1_flipped
+    3   rollout_gxi_spearman 0.873     0.921    2501          2000               501
+    3     rollout_gxi_jacc10 0.616     0.828    2501          2000               501
+    3        rollout_gxi_cos 1.000     1.000    2501          2000               501
+    3  rollout_ig20_spearman 0.900     0.942    2501          2000               501
+    3    rollout_ig20_jacc10 0.704     0.819    2501          2000               501
+    3       rollout_ig20_cos 0.964     0.978    2501          2000               501
+    3  attnmean_gxi_spearman 0.847     0.876    2501          2000               501
+    3    attnmean_gxi_jacc10 0.686     0.856    2501          2000               501
+    3       attnmean_gxi_cos 1.000     1.000    2501          2000               501
+    3 attnmean_ig20_spearman 0.893     0.928    2501          2000               501
+    3   attnmean_ig20_jacc10 0.702     0.835    2501          2000               501
+    3      attnmean_ig20_cos 0.974     0.986    2501          2000               501
+median R^2 per seed: {3: 0.883}
+A8 STAND-IN QUALITY (validation rows), before the attacks:
+ seed                feature    r2  spearman  n_rows  n_val_benign  n_val_a1_flipped
+    3   rollout_gxi_spearman 0.873     0.921    2501          2000               501
+    3     rollout_gxi_jacc10 0.616     0.828    2501          2000               501
+    3        rollout_gxi_cos 1.000     1.000    2501          2000               501
+    3  rollout_ig20_spearman 0.900     0.942    2501          2000               501
+    3    rollout_ig20_jacc10 0.704     0.819    2501          2000               501
+    3       rollout_ig20_cos 0.964     0.978    2501          2000               501
+    3  attnmean_gxi_spearman 0.847     0.876    2501          2000               501
+    3    attnmean_gxi_jacc10 0.686     0.856    2501          2000               501
+    3       attnmean_gxi_cos 1.000     1.000    2501          2000               501
+    3 attnmean_ig20_spearman 0.893     0.928    2501          2000               501
+    3   attnmean_ig20_jacc10 0.702     0.835    2501          2000               501
+    3      attnmean_ig20_cos 0.974     0.986    2501          2000               501
+median R^2 per seed: {3: 0.883}
+[INFO] 2026-12-01 21:29:48 - seed 7: negatives scored in 140 s
+[INFO] 2026-12-01 21:31:26 - seed 7 eps 1.0 A6_lam1: success 0.450, succ_undet D 0.049 D_plus 0.004 [52 s, peak 2.93 GB]
+[INFO] 2026-12-01 21:41:48 - seed 7 eps 1.0 A8_lam1: success 0.547, succ_undet D 0.040 D_plus 0.014 [622 s, peak 3.51 GB]
+[INFO] 2026-12-01 21:41:48 - RUNTIME ESTIMATE: negatives 140 s, defenders 45 s, A6_lam1 52 s, A8_lam1 (chunk 100) 622 s per setting on seed 7, eps 1.0; full run about 0.70 h (limit 5.0 h)
+RUNTIME ESTIMATE: negatives 140 s, defenders 45 s, A6_lam1 52 s, A8_lam1 (chunk 100) 622 s per setting on seed 7, eps 1.0; full run about 0.70 h (limit 5.0 h)
+[INFO] 2026-12-01 21:41:49 - seed 7 eps 1.0 A1: success 0.770, succ_undet D 0.003 D_plus 0.000 [2 s, peak 2.93 GB]
+[INFO] 2026-12-01 21:42:37 - seed 7 eps 1.0 A6_lam100: success 0.396, succ_undet D 0.032 D_plus 0.003 [48 s, peak 2.93 GB]
+[INFO] 2026-12-01 21:43:31 - seed 7 eps 1.0 A6norm_w0.5: success 0.734, succ_undet D 0.077 D_plus 0.007 [54 s, peak 2.93 GB]
+[INFO] 2026-12-01 21:52:22 - seed 7 eps 1.0 A8_lam100: success 0.491, succ_undet D 0.040 D_plus 0.015 [531 s, peak 3.51 GB]
+[INFO] 2026-12-01 22:01:55 - seed 7 eps 1.0 A8norm_w0.5: success 0.795, succ_undet D 0.006 D_plus 0.007 [573 s, peak 3.51 GB]
+[INFO] 2026-12-01 22:01:59 - seed 7 finished in 34.7 min
+[INFO] 2026-12-01 22:02:17 - done; total 0.58 h
+[INFO] 2026-12-01 22:02:17 - Finished in 2103.7 s
+[2026-12-01 22:02:18] python -B -m src_rev2.stage9_dplus_ablation gate0 --seeds 7 --max-hours 3
+[2026-12-01 22:09:32] python -B -m src_rev2.stage9_dplus_ablation stageA --seeds 7 --max-hours 3
+[2026-12-01 22:31:39] python -B -m src_rev2.stage9c_a8x attack --seeds 7 --max-hours 5
+finished attack in 8585 s
+[2026-12-02 00:54:47] python -B -m src_rev2.stage9d_a6x attack --seeds 7 --max-hours 3
+finished attack in 313 s
+[run_all 2026-12-02 01:00:04] finished seed7 (attempt 1)
+[run_all 2026-12-02 01:00:04] start seed8 attempt 1: run_rev2.ps1 -Step seed -Seed 8
+[2026-12-02 01:00:04] python -B -m src_rev2.stage2_train --set stage2.ftt.seeds=[8]
+[INFO] 2026-12-02 01:00:06 - Run dir: results_rev2\runs\20261202-010006_stage2_train  seed=2026
+[INFO] 2026-12-02 01:00:06 - Loaded train: 906981 rows
+[INFO] 2026-12-02 01:00:06 - Loaded val: 302329 rows
+[INFO] 2026-12-02 01:00:06 - Loaded test: 302327 rows
+[INFO] 2026-12-02 01:00:08 - Preprocess train: clipped 3335 of 65302632 values, negatives into log1p 0
+[INFO] 2026-12-02 01:00:09 - Preprocess val: clipped 602 of 21767688 values, negatives into log1p 0
+[INFO] 2026-12-02 01:00:09 - Preprocess test: clipped 1257 of 21767544 values, negatives into log1p 0
+[INFO] 2026-12-02 01:00:09 - Class weights (sqrt_inv), sampler=none:
+           class  train_count    weight
+          benign       740728  0.601669
+             bot          431 24.943002
+            ddos        56261  2.183150
+   dos_goldeneye         3977  8.211255
+        dos_hulk        93476  1.693703
+dos_slowhttptest         2770  9.838921
+   dos_slowloris         3080  9.330652
+     ftp_patator         2351 10.679749
+        portscan          981 16.533045
+     ssh_patator         1739 12.417597
+       webattack         1187 15.030104
+[INFO] 2026-12-02 01:00:10 - [ftt seed=8] params=239,723 steps/epoch=886 amp=True
+[INFO] 2026-12-02 01:01:16 - [ftt seed=8] epoch  1 loss=0.3173 val_macroF1=0.9436 (58.3s) *
+[INFO] 2026-12-02 01:02:22 - [ftt seed=8] epoch  2 loss=0.0173 val_macroF1=0.9716 (58.0s) *
+[INFO] 2026-12-02 01:03:28 - [ftt seed=8] epoch  3 loss=0.0136 val_macroF1=0.9682 (58.0s)
+[INFO] 2026-12-02 01:04:34 - [ftt seed=8] epoch  4 loss=0.0108 val_macroF1=0.9683 (58.0s)
+[INFO] 2026-12-02 01:05:39 - [ftt seed=8] epoch  5 loss=0.0103 val_macroF1=0.9685 (58.0s)
+[INFO] 2026-12-02 01:06:45 - [ftt seed=8] epoch  6 loss=0.0103 val_macroF1=0.9698 (58.0s)
+[INFO] 2026-12-02 01:07:51 - [ftt seed=8] epoch  7 loss=0.0088 val_macroF1=0.9702 (58.0s)
+[INFO] 2026-12-02 01:07:51 - [ftt seed=8] early stop at epoch 7 (best epoch 2)
+[INFO] 2026-12-02 01:07:51 - [ftt seed=8] best epoch 2 val macro-F1 0.9716, peak GPU mem 3.91 GB
+[INFO] 2026-12-02 01:08:07 - [ftt seed=8] val macro-F1 0.9716  test macro-F1 0.9150
+[INFO] 2026-12-02 01:08:07 - Summary:
+model split      metric  n_seeds     mean  std per_seed
+  ftt  test    macro_f1        1 0.915019  NaN   0.9150
+  ftt  test weighted_f1        1 0.996530  NaN   0.9965
+  ftt  test    accuracy        1 0.996388  NaN   0.9964
+  ftt   val    macro_f1        1 0.971565  NaN   0.9716
+  ftt   val weighted_f1        1 0.998910  NaN   0.9989
+  ftt   val    accuracy        1 0.998889  NaN   0.9989
+[INFO] 2026-12-02 01:08:07 - Finished in 480.7 s
+[2026-12-02 01:08:07] python -B -m src_rev2.stage7b_prepare_train_2018 --seeds 8
+[INFO] 2026-12-02 01:08:10 - Run dir: results_rev2\runs\20261202-010809_stage7b_prepare_train_2018  seed=2026
+[INFO] 2026-12-02 01:08:12 - RUNTIME ESTIMATE (upper bound, 20 epochs per seed): 0.66 h
+[INFO] 2026-12-02 01:08:13 - [ftt seed=8] params=239,432 steps/epoch=1070 amp=True
+[INFO] 2026-12-02 01:09:33 - [ftt seed=8] epoch  1 loss=0.1989 val_macroF1=0.9781 (70.3s) *
+[INFO] 2026-12-02 01:10:52 - [ftt seed=8] epoch  2 loss=0.0092 val_macroF1=0.9466 (70.0s)
+[INFO] 2026-12-02 01:12:12 - [ftt seed=8] epoch  3 loss=0.0076 val_macroF1=0.9528 (70.0s)
+[INFO] 2026-12-02 01:13:31 - [ftt seed=8] epoch  4 loss=0.0067 val_macroF1=0.9764 (70.1s)
+[INFO] 2026-12-02 01:14:50 - [ftt seed=8] epoch  5 loss=0.0064 val_macroF1=0.9702 (70.0s)
+[INFO] 2026-12-02 01:16:10 - [ftt seed=8] epoch  6 loss=0.0061 val_macroF1=0.9550 (70.1s)
+[INFO] 2026-12-02 01:16:10 - [ftt seed=8] early stop at epoch 6 (best epoch 1)
+[INFO] 2026-12-02 01:16:10 - [ftt seed=8] best epoch 1 val macro-F1 0.9781, peak GPU mem 4.00 GB
+[INFO] 2026-12-02 01:16:29 - seed 8: test macro-F1 0.9791 (478 s)
+[INFO] 2026-12-02 01:16:29 - Finished in 499.4 s
+[2026-12-02 01:16:30] python -B -m src_rev2.stage5_fullrun --set stage5.seeds=[8]
+[INFO] 2026-12-02 01:16:32 - Run dir: results_rev2\runs\20261202-011632_stage5_fullrun  seed=2026
+[INFO] 2026-12-02 01:16:32 - seed 8: 1494 source rows, clean predicted as label: 1489
+[INFO] 2026-12-02 01:17:14 - seed 8 constrained_A1_eps1: success 0.644, valid 1.000 [42 s]
+[INFO] 2026-12-02 01:17:14 - Finished in 42.6 s
+[2026-12-02 01:17:15] python -B -m src_rev2.stage7d_attack_2018 --set stage7d.seeds=[8]
+[INFO] 2026-12-02 01:17:17 - Run dir: results_rev2\runs\20261202-011717_stage7d_attack_2018  seed=2026
+[INFO] 2026-12-02 01:17:17 - class families: {'benign': 'benign', 'bot': 'botnet', 'ddos': 'volumetric_dos', 'dos_goldeneye': 'volumetric_dos', 'dos_hulk': 'volumetric_dos', 'dos_slowloris': 'slow_dos', 'ssh_patator': 'brute_force', 'webattack': 'web'}
+[INFO] 2026-12-02 01:17:19 - A1b targets 2018: {'bot': 'webattack', 'ddos': 'dos_hulk', 'dos_goldeneye': 'dos_hulk', 'dos_hulk': 'dos_slowloris', 'dos_slowloris': 'dos_goldeneye', 'ssh_patator': 'webattack', 'webattack': 'bot'}
+[INFO] 2026-12-02 01:17:20 - source rows:
+        class  selection_rows  excluded_neardup_lt_1e-3  invariant_violators_all_candidates  invariant_violators_after_neardup_rule  eligible  used  below_min_rows    flag
+          bot             500                         0                                   0                                       0       500   150           False        
+         ddos             500                         0                                   0                                       0       500   150           False        
+dos_goldeneye             500                         0                                   0                                       0       500   150           False        
+     dos_hulk             500                         0                                   0                                       0       500   150           False        
+dos_slowloris             500                       234                                   0                                       0       266   150           False        
+  ssh_patator             500                         0                                   0                                       0       500   150           False        
+    webattack              85                         0                                   0                                       0        85    85           False n < 100
+[INFO] 2026-12-02 01:17:20 - seed 8: 985 source rows, clean predicted as label: 980
+[INFO] 2026-12-02 01:17:52 - seed 8 constrained_A1_eps1: success 0.666, valid 1.000 [32 s]
+[INFO] 2026-12-02 01:17:52 - Finished in 35.2 s
+[2026-12-02 01:17:53] python -B -m src_rev2.stage6d_final --set stage6d.seeds=[8]
+[INFO] 2026-12-02 01:17:55 - Run dir: results_rev2\runs\20261202-011755_stage6d_final  seed=2026
+[INFO] 2026-12-02 01:18:03 - Measured: A6 step 0.310 s, A7 step 0.429 s (1494 rows), scoring 1.86 ms/row
+[INFO] 2026-12-02 01:18:03 - RUNTIME ESTIMATE: 0.21 h for seeds [8] (limit 5.0 h)
+[INFO] 2026-12-02 01:20:27 - seed 8: negatives scored in 131 s
+[INFO] 2026-12-02 01:21:07 - seed 8 eps 1.0 A1: success 0.644, succ_undet D 0.013 D_plus 0.007 [3 s]
+[INFO] 2026-12-02 01:22:00 - seed 8 eps 1.0 A6_lam1: success 0.350, succ_undet D 0.139 D_plus 0.050 [54 s]
+[INFO] 2026-12-02 01:22:54 - seed 8 eps 1.0 A6_lam100: success 0.288, succ_undet D 0.127 D_plus 0.061 [53 s]
+[INFO] 2026-12-02 01:24:03 - seed 8 eps 1.0 A6norm_w0.5: success 0.620, succ_undet D 0.245 D_plus 0.058 [69 s]
+[INFO] 2026-12-02 01:24:05 - [progress entry, not written]
+
+---
+
+## 2026-12-02 01:24: Stage 6 FINAL: seed 8 finished (6 min this session)
+
+**Defenders (validation only)**
+
+| seed | eps | n_val_pos | val_auroc_D | val_auroc_Dplus | thr_D | thr_Dplus | D_coef_msp | D_coef_margin | D_coef_mahalanobis_benign | D_coef_knn5_benign | Dplus_coef_abs_sum_consistency | Dplus_coef_abs_sum_baselines |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 8 | 1.000 | 647 | 0.993 | 0.996 | -1.072 | -1.702 | -0.621 | 1.372 | 0.678 | 1.847 | 19.917 | 3.755 |
+
+**A7 surrogate fit: R^2 of each consistency feature on the rollout vs grad x input cosine (validation rows)**
+
+| seed | eps | rollout_gxi_spearman | rollout_gxi_jacc10 | rollout_gxi_cos | rollout_ig20_spearman | rollout_ig20_jacc10 | rollout_ig20_cos | attnmean_gxi_spearman | attnmean_gxi_jacc10 | attnmean_gxi_cos | attnmean_ig20_spearman | attnmean_ig20_jacc10 | attnmean_ig20_cos |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 8 | 1.000 | 0.072 | 0.056 | 1.000 | 0.009 | 0.002 | 0.210 | 0.061 | 0.050 | 0.869 | 0.008 | 0.002 | 0.181 |
+
+Spearman correlation of each consistency feature with the surrogate (validation rows):
+
+| seed | eps | rollout_gxi_spearman | rollout_gxi_jacc10 | rollout_gxi_cos | rollout_ig20_spearman | rollout_ig20_jacc10 | rollout_ig20_cos | attnmean_gxi_spearman | attnmean_gxi_jacc10 | attnmean_gxi_cos | attnmean_ig20_spearman | attnmean_ig20_jacc10 | attnmean_ig20_cos |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 8 | 1.000 | 0.327 | 0.329 | 1.000 | 0.152 | 0.120 | 0.515 | 0.300 | 0.289 | 0.931 | 0.144 | 0.113 | 0.482 |
+
+**Attacks: success, success AND undetected, cost vs A1 (0 invalid rows everywhere; the run stops otherwise)**
+
+| eps | attack | seeds | n_rows | evasion_success | cost_vs_A1 | succ_undet_D | succ_undet_Dplus | median_margin_flipped | invalid_rows |
+|---|---|---|---|---|---|---|---|---|---|
+| 1.000 | A1 | 8 | 1494 | 0.644 | 0.000 | 0.013 | 0.007 | 6.741 | 0 |
+| 1.000 | A6norm_w0.5 | 8 | 1494 | 0.620 | 0.023 | 0.245 | 0.058 | 3.659 | 0 |
+| 1.000 | A6_lam1 | 8 | 1494 | 0.350 | 0.294 | 0.139 | 0.050 | 7.095 | 0 |
+| 1.000 | A6_lam100 | 8 | 1494 | 0.288 | 0.356 | 0.127 | 0.061 | 7.296 | 0 |
+
+**Detection on test (negatives = 1,000 benign test rows per seed)**
+
+| eps | attack | detector | n_pos | AUROC [95% CI] | TPR at 5% FPR [95% CI] | test_fpr |
+|---|---|---|---|---|---|---|
+| 1.000 | A1 | D | 962 | 0.989 [0.985, 0.994] | 0.979 [0.970, 0.988] | 0.043 |
+| 1.000 | A1 | D_plus | 962 | 0.994 [0.991, 0.997] | 0.989 [0.981, 0.995] | 0.065 |
+| 1.000 | A6norm_w0.5 | D | 927 | 0.953 [0.943, 0.962] | 0.605 [0.573, 0.634] | 0.043 |
+| 1.000 | A6norm_w0.5 | D_plus | 927 | 0.981 [0.976, 0.987] | 0.906 [0.887, 0.924] | 0.065 |
+| 1.000 | A6_lam1 | D | 523 | 0.959 [0.948, 0.967] | 0.604 [0.558, 0.646] | 0.043 |
+| 1.000 | A6_lam1 | D_plus | 523 | 0.974 [0.969, 0.981] | 0.857 [0.828, 0.885] | 0.065 |
+| 1.000 | A6_lam100 | D | 430 | 0.955 [0.945, 0.965] | 0.558 [0.512, 0.605] | 0.043 |
+| 1.000 | A6_lam100 | D_plus | 430 |
+[INFO] 2026-12-02 01:24:07 - Finished in 372.5 s
+[2026-12-02 01:24:08] python -B -m src_rev2.stage6e_strong --set stage6e.seeds_e=[8]
+[INFO] 2026-12-02 01:24:10 - Run dir: results_rev2\runs\20261202-012410_stage6e_strong  seed=2026
+[INFO] 2026-12-02 01:24:10 - Part 1 union of 7:
+ seeds  n_source_rows  union_flipped  succ_undet_union_D  succ_undet_union_Dplus  Dplus_minus_D  ci_lo  ci_hi
+seed 8           1494          0.813               0.341                   0.111          -0.23 -0.251 -0.209
+pooled           1494          0.813               0.341                   0.111          -0.23 -0.252 -0.210
+[INFO] 2026-12-02 01:24:13 - Stand-in quality (seed 0 val):
+               feature    r2  spearman  n_rows
+  rollout_gxi_spearman 0.967     0.978    2852
+    rollout_gxi_jacc10 0.777     0.879    2852
+       rollout_gxi_cos 1.000     1.000    2852
+ rollout_ig20_spearman 0.940     0.959    2852
+   rollout_ig20_jacc10 0.780     0.877    2852
+      rollout_ig20_cos 0.996     0.998    2852
+ attnmean_gxi_spearman 0.967     0.980    2852
+   attnmean_gxi_jacc10 0.756     0.881    2852
+      attnmean_gxi_cos 1.000     1.000    2852
+attnmean_ig20_spearman 0.960     0.979    2852
+  attnmean_ig20_jacc10 0.805     0.892    2852
+     attnmean_ig20_cos 0.997     0.999    2852
+median R^2 0.963
+[INFO] 2026-12-02 01:24:18 - RUNTIME ESTIMATE: chunk 100 (peak 1.92 GB), 0.96 s per step on 500 rows -> 9.7 min per variant per seed -> 0.55 h total (limit 3.0 h)
+[INFO] 2026-12-02 01:35:10 - seed 8 A8_lam1: success 0.497, succ_undet D 0.123 D_plus 0.111 [652 s]
+[INFO] 2026-12-02 01:45:59 - seed 8 A8_lam100: success 0.361, succ_undet D 0.118 D_plus 0.082 [650 s]
+[INFO] 2026-12-02 01:57:16 - seed 8 A8norm_w0.5: success 0.632, succ_undet D 0.108 D_plus 0.104 [676 s]
+[INFO] 2026-12-02 01:57:20 - [progress entry, not written]
+
+---
+
+## 2026-12-02 01:57: Stage 6e: strong attacker A8, seed 8
+
+eps 1.0; seeds [8]; source rows = Stage 5 rows (150 per attack class); negatives = the saved 1,000 benign test rows per seed; saved Stage 6 FINAL defenders and thresholds (nothing retrained). A1, A6 and A7 rows are the saved Stage 6 FINAL rows; A8 rows are new.
+
+**A8 stand-in quality (seed 0 VALIDATION rows: val benign predicted benign + val A1 rows that flip; stand-ins computed with the same target class as the true features)**
+
+| feature | r2 | spearman | n_rows |
+|---|---|---|---|
+| rollout_gxi_spearman | 0.967 | 0.978 | 2852 |
+| rollout_gxi_jacc10 | 0.777 | 0.879 | 2852 |
+| rollout_gxi_cos | 1.000 | 1.000 | 2852 |
+| rollout_ig20_spearman | 0.940 | 0.959 | 2852 |
+| rollout_ig20_jacc10 | 0.780 | 0.877 | 2852 |
+| rollout_ig20_cos | 0.996 | 0.998 | 2852 |
+| attnmean_gxi_spearman | 0.967 | 0.980 | 2852 |
+| attnmean_gxi_jacc10 | 0.756 | 0.881 | 2852 |
+| attnmean_gxi_cos | 1.000 | 1.000 | 2852 |
+| attnmean_ig20_spearman | 0.960 | 0.979 | 2852 |
+| attnmean_ig20_jacc10 | 0.805 | 0.892 | 2852 |
+| attnmean_ig20_cos | 0.997 | 0.999 | 2852 |
+
+**Attacks: success, success AND undetected, cost vs A1 (0 invalid rows)**
+
+| attack | seeds | n_rows | evasion_success | cost_vs_A1 | succ_undet_D | succ_undet_Dplus | invalid_rows |
+|---|---|---|---|---|---|---|---|
+| A1 | 8 | 1494 | 0.644 | 0.000 | 0.013 | 0.007 | 0 |
+| A6_lam1 | 8 | 1494 | 0.350 | 0.294 | 0.139 | 0.050 | 0 |
+| A6_lam100 | 8 | 1494 | 0.288 | 0.356 | 0.127 | 0.061 | 0 |
+| A6norm_w0.5 | 8 | 1494 | 0.620 | 0.023 | 0.245 | 0.058 | 0 |
+| A8_lam1 | 8 | 1494 | 0.497 | 0.147 | 0.123 | 0.111 | 0 |
+| A8_lam100 | 8 | 1494 | 0.361 | 0.282 | 0.118 | 0.082 | 0 |
+| A8norm_w0.5 | 8 | 1494 | 0.632 | 0.012 | 0.108 | 0.104 | 0 |
+
+**Detection on the attack rows (TPR among flipped rows, threshold from validation)**
+
+| attack | detector | n_pos | AUROC [95% CI] | TPR at 5% FPR [95% CI] | test_fpr |
+|---|---|---|---|---|---|
+| A1 | D | 962 | 0.989 [0.985, 0.994] | 0.979 [0.970, 0.989] | 0.043 |
+| A1 | D_plus | 962 | 0.994 [0.991, 0.997] | 0.989 [0.982, 0.995] | 0.065 |
+| A6_lam1 | D | 523 | 0.959 [0.948, 0.968] | 0.604 [0.562, 0.644] | 0.043 |
+| A6_lam1 | D_plus | 523 | 0.974 [0.967, 0.981] | 0.857 [0.822, 0.885] | 0.065 |
+| A6_lam100 | D | 430 | 0.955 [0.945, 0.965] | 0.558 [0.514, 0.605] | 0.043 |
+| A6_lam100 | D_plus | 430 | 0.970 [0.963, 0.977] | 0.788 [0.749, 0.828] | 0.065 |
+| A6norm_w0.5 | D | 927 | 0.953 [0.944, 0.961] | 0.605 [0.575, 0.638] | 0.043 |
+| A6norm_w0.5 | D_plus | 927 | 0.981 [0.976, 0.987] | 0.906 [0.888, 0.923] | 0.065 |
+| A8_lam1 | D | 742 | 0.957 [0.947, 0.966] | 0.752 [0.722, 0.783] | 0.043 |
+| A8_lam1 | D_plus | 742 | 0.967 [0.959, 0.973] | 0.776 [0.747, 0.807] | 0.065 |
+| A8_lam100 | D | 540 | 0.954 [0.944, 0.963] | 0.674 [0.635, 0.715] | 0.043 |
+| A8_lam100 | D_plus | 540 | 0.968 [0.961, 0.975] | 0.774 [0.739, 0.809] | 0.065 |
+| A8norm_w0.5 | D | 944 | 0.961 [0.952, 0.970] | 0.828 [0.805, 0.852] | 0.043 |
+| A8norm_w0.5 | D_plus | 944 | 0.974 [0.968, 0.980] | 0.836 [0.810, 0.859] | 0.065 |
+
+**Paired D_plus minus D (same rows)**
+
+| attack | n_pos | TPR D_plus - D [95% CI] | AUROC D_plus - D [95% CI] |
+|---|---|---|---|
+| A1 | 962 | 0.009 [0.004, 0.016] | 0.005 [0.003, 0.007] |
+| A6_lam1 | 523 | 0.252 [0.216, 0.291] | 0.016 [0.009, 0.023] |
+| A6_lam100 | 430 | 0.230 [0.191, 0.270] | 0.015 [0.008, 0.022] |
+| A6norm_w0.5 | 927 | 0.301 [0.273, 0.331] | 0.029 [0.023, 0.035] |
+| A8_lam1 | 742 | 0.024 [0.001, 0.047] | 0.010 [0.004, 0.016] |
+| A8_lam100 | 540 | 0.100 [0.072, 0.130] | 0.014 [0.007, 0.021] |
+| A8norm_w0.5 | 944 | 0.007 [-0.004, 0.019] | 0.013 [0.008, 0.019] |
+
+**Oracle union (an attacker with query access to the detector that keeps the best candidate per row)**
+
+| candidates | n_source_rows | union_flipped | succ_undet_union_D | succ_undet_union_Dplus | Dplus - D [95% CI] |
+|---|---|---|---|---|---|
+| union of 7 (A1, A6 x 3, A7 x 3) | 1494 | 0.813 | 0.341 | 0.111 | -0.230 [-0.251, -0.207] |
+| union of 10 
+[INFO] 2026-12-02 01:57:20 - Finished in 1990.4 s
+[2026-12-02 01:57:21] python -B -m src_rev2.stage7e_defense_2018 --set stage7e.seeds=[8]
+[INFO] 2026-12-02 01:57:23 - Run dir: results_rev2\runs\20261202-015723_stage7e_defense_2018  seed=2026
+[INFO] 2026-12-02 01:57:26 - 985 test source rows, 684 val source rows; classes ['benign', 'bot', 'ddos', 'dos_goldeneye', 'dos_hulk', 'dos_slowloris', 'ssh_patator', 'webattack']
+[INFO] 2026-12-02 01:57:26 - A8 STAND-IN QUALITY (validation rows), before the attacks:
+ seed                feature    r2  spearman  n_rows  n_val_benign  n_val_a1_flipped
+    3   rollout_gxi_spearman 0.873     0.921    2501          2000               501
+    3     rollout_gxi_jacc10 0.616     0.828    2501          2000               501
+    3        rollout_gxi_cos 1.000     1.000    2501          2000               501
+    3  rollout_ig20_spearman 0.900     0.942    2501          2000               501
+    3    rollout_ig20_jacc10 0.704     0.819    2501          2000               501
+    3       rollout_ig20_cos 0.964     0.978    2501          2000               501
+    3  attnmean_gxi_spearman 0.847     0.876    2501          2000               501
+    3    attnmean_gxi_jacc10 0.686     0.856    2501          2000               501
+    3       attnmean_gxi_cos 1.000     1.000    2501          2000               501
+    3 attnmean_ig20_spearman 0.893     0.928    2501          2000               501
+    3   attnmean_ig20_jacc10 0.702     0.835    2501          2000               501
+    3      attnmean_ig20_cos 0.974     0.986    2501          2000               501
+median R^2 per seed: {3: 0.883}
+A8 STAND-IN QUALITY (validation rows), before the attacks:
+ seed                feature    r2  spearman  n_rows  n_val_benign  n_val_a1_flipped
+    3   rollout_gxi_spearman 0.873     0.921    2501          2000               501
+    3     rollout_gxi_jacc10 0.616     0.828    2501          2000               501
+    3        rollout_gxi_cos 1.000     1.000    2501          2000               501
+    3  rollout_ig20_spearman 0.900     0.942    2501          2000               501
+    3    rollout_ig20_jacc10 0.704     0.819    2501          2000               501
+    3       rollout_ig20_cos 0.964     0.978    2501          2000               501
+    3  attnmean_gxi_spearman 0.847     0.876    2501          2000               501
+    3    attnmean_gxi_jacc10 0.686     0.856    2501          2000               501
+    3       attnmean_gxi_cos 1.000     1.000    2501          2000               501
+    3 attnmean_ig20_spearman 0.893     0.928    2501          2000               501
+    3   attnmean_ig20_jacc10 0.702     0.835    2501          2000               501
+    3      attnmean_ig20_cos 0.974     0.986    2501          2000               501
+median R^2 per seed: {3: 0.883}
+[INFO] 2026-12-02 01:59:49 - seed 8: negatives scored in 132 s
+[INFO] 2026-12-02 02:01:00 - seed 8 eps 1.0 A6_lam1: success 0.146, succ_undet D 0.042 D_plus 0.002 [40 s, peak 2.93 GB]
+[INFO] 2026-12-02 02:08:22 - seed 8 eps 1.0 A8_lam1: success 0.101, succ_undet D 0.013 D_plus 0.018 [442 s, peak 3.51 GB]
+[INFO] 2026-12-02 02:08:22 - RUNTIME ESTIMATE: negatives 132 s, defenders 31 s, A6_lam1 40 s, A8_lam1 (chunk 100) 442 s per setting on seed 8, eps 1.0; full run about 0.52 h (limit 5.0 h)
+RUNTIME ESTIMATE: negatives 132 s, defenders 31 s, A6_lam1 40 s, A8_lam1 (chunk 100) 442 s per setting on seed 8, eps 1.0; full run about 0.52 h (limit 5.0 h)
+[INFO] 2026-12-02 02:08:24 - seed 8 eps 1.0 A1: success 0.666, succ_undet D 0.000 D_plus 0.000 [2 s, peak 2.93 GB]
+[INFO] 2026-12-02 02:09:04 - seed 8 eps 1.0 A6_lam100: success 0.113, succ_undet D 0.039 D_plus 0.002 [40 s, peak 2.93 GB]
+[INFO] 2026-12-02 02:09:52 - seed 8 eps 1.0 A6norm_w0.5: success 0.501, succ_undet D 0.048 D_plus 0.002 [47 s, peak 2.93 GB]
+[INFO] 2026-12-02 02:17:14 - seed 8 eps 1.0 A8_lam100: success 0.075, succ_undet D 0.004 D_plus 0.014 [443 s, peak 3.51 GB]
+[INFO] 2026-12-02 02:24:50 - seed 8 eps 1.0 A8norm_w0.5: success 0.556, succ_undet D 0.005 D_plus 0.010 [455 s, peak 3.51 GB]
+[INFO] 2026-12-02 02:24:52 - seed 8 finished in 27.4 min
+[INFO] 2026-12-02 02:25:06 - done; total 0.46 h
+[INFO] 2026-12-02 02:25:06 - Finished in 1663.1 s
+[2026-12-02 02:25:06] python -B -m src_rev2.stage9_dplus_ablation gate0 --seeds 8 --max-hours 3
+[2026-12-02 02:31:19] python -B -m src_rev2.stage9_dplus_ablation stageA --seeds 8 --max-hours 3
+[2026-12-02 02:50:47] python -B -m src_rev2.stage9c_a8x attack --seeds 8 --max-hours 5
+finished attack in 8186 s
+[2026-12-02 05:07:16] python -B -m src_rev2.stage9d_a6x attack --seeds 8 --max-hours 3
+finished attack in 309 s
+[run_all 2026-12-02 05:12:28] finished seed8 (attempt 1)
+[run_all 2026-12-02 05:12:28] start seed9 attempt 1: run_rev2.ps1 -Step seed -Seed 9
+[2026-12-02 05:12:28] python -B -m src_rev2.stage2_train --set stage2.ftt.seeds=[9]
+[INFO] 2026-12-02 05:12:30 - Run dir: results_rev2\runs\20261202-051230_stage2_train  seed=2026
+[INFO] 2026-12-02 05:12:30 - Loaded train: 906981 rows
+[INFO] 2026-12-02 05:12:30 - Loaded val: 302329 rows
+[INFO] 2026-12-02 05:12:30 - Loaded test: 302327 rows
+[INFO] 2026-12-02 05:12:32 - Preprocess train: clipped 3335 of 65302632 values, negatives into log1p 0
+[INFO] 2026-12-02 05:12:32 - Preprocess val: clipped 602 of 21767688 values, negatives into log1p 0
+[INFO] 2026-12-02 05:12:33 - Preprocess test: clipped 1257 of 21767544 values, negatives into log1p 0
+[INFO] 2026-12-02 05:12:33 - Class weights (sqrt_inv), sampler=none:
+           class  train_count    weight
+          benign       740728  0.601669
+             bot          431 24.943002
+            ddos        56261  2.183150
+   dos_goldeneye         3977  8.211255
+        dos_hulk        93476  1.693703
+dos_slowhttptest         2770  9.838921
+   dos_slowloris         3080  9.330652
+     ftp_patator         2351 10.679749
+        portscan          981 16.533045
+     ssh_patator         1739 12.417597
+       webattack         1187 15.030104
+[INFO] 2026-12-02 05:12:34 - [ftt seed=9] params=239,723 steps/epoch=886 amp=True
+[INFO] 2026-12-02 05:13:40 - [ftt seed=9] epoch  1 loss=0.3525 val_macroF1=0.9683 (58.2s) *
+[INFO] 2026-12-02 05:14:45 - [ftt seed=9] epoch  2 loss=0.0198 val_macroF1=0.9716 (58.0s) *
+[INFO] 2026-12-02 05:15:51 - [ftt seed=9] epoch  3 loss=0.0132 val_macroF1=0.9748 (58.0s) *
+[INFO] 2026-12-02 05:16:57 - [ftt seed=9] epoch  4 loss=0.0124 val_macroF1=0.9757 (58.0s) *
+[INFO] 2026-12-02 05:18:03 - [ftt seed=9] epoch  5 loss=0.0108 val_macroF1=0.9749 (58.0s)
+[INFO] 2026-12-02 05:19:08 - [ftt seed=9] epoch  6 loss=0.0097 val_macroF1=0.9771 (58.0s) *
+[INFO] 2026-12-02 05:20:14 - [ftt seed=9] epoch  7 loss=0.0090 val_macroF1=0.9667 (58.0s)
+[INFO] 2026-12-02 05:21:20 - [ftt seed=9] epoch  8 loss=0.0088 val_macroF1=0.9770 (58.0s)
+[INFO] 2026-12-02 05:22:26 - [ftt seed=9] epoch  9 loss=0.0079 val_macroF1=0.9748 (58.0s)
+[INFO] 2026-12-02 05:23:32 - [ftt seed=9] epoch 10 loss=0.0074 val_macroF1=0.9794 (58.0s) *
+[INFO] 2026-12-02 05:24:37 - [ftt seed=9] epoch 11 loss=0.0069 val_macroF1=0.9811 (58.0s) *
+[INFO] 2026-12-02 05:25:43 - [ftt seed=9] epoch 12 loss=0.0067 val_macroF1=0.9743 (58.0s)
+[INFO] 2026-12-02 05:26:49 - [ftt seed=9] epoch 13 loss=0.0063 val_macroF1=0.9790 (58.0s)
+[INFO] 2026-12-02 05:27:55 - [ftt seed=9] epoch 14 loss=0.0061 val_macroF1=0.9767 (58.0s)
+[INFO] 2026-12-02 05:29:00 - [ftt seed=9] epoch 15 loss=0.0062 val_macroF1=0.9777 (58.0s)
+[INFO] 2026-12-02 05:30:06 - [ftt seed=9] epoch 16 loss=0.0058 val_macroF1=0.9755 (58.0s)
+[INFO] 2026-12-02 05:30:06 - [ftt seed=9] early stop at epoch 16 (best epoch 11)
+[INFO] 2026-12-02 05:30:06 - [ftt seed=9] best epoch 11 val macro-F1 0.9811, peak GPU mem 3.91 GB
+[INFO] 2026-12-02 05:30:22 - [ftt seed=9] val macro-F1 0.9811  test macro-F1 0.9421
+[INFO] 2026-12-02 05:30:22 - Summary:
+model split      metric  n_seeds     mean  std per_seed
+  ftt  test    macro_f1        1 0.942098  NaN   0.9421
+  ftt  test weighted_f1        1 0.997276  NaN   0.9973
+  ftt  test    accuracy        1 0.997188  NaN   0.9972
+  ftt   val    macro_f1        1 0.981094  NaN   0.9811
+  ftt   val weighted_f1        1 0.999133  NaN   0.9991
+  ftt   val    accuracy        1 0.999123  NaN   0.9991
+[INFO] 2026-12-02 05:30:22 - Finished in 1072.1 s
+[2026-12-02 05:30:23] python -B -m src_rev2.stage7b_prepare_train_2018 --seeds 9
+[INFO] 2026-12-02 05:30:25 - Run dir: results_rev2\runs\20261202-053025_stage7b_prepare_train_2018  seed=2026
+[INFO] 2026-12-02 05:30:28 - RUNTIME ESTIMATE (upper bound, 20 epochs per seed): 0.66 h
+[INFO] 2026-12-02 05:30:29 - [ftt seed=9] params=239,432 steps/epoch=1070 amp=True
+[INFO] 2026-12-02 05:31:48 - [ftt seed=9] epoch  1 loss=0.2118 val_macroF1=0.9843 (70.3s) *
+[INFO] 2026-12-02 05:33:08 - [ftt seed=9] epoch  2 loss=0.0099 val_macroF1=0.9651 (70.0s)
+[INFO] 2026-12-02 05:34:27 - [ftt seed=9] epoch  3 loss=0.0079 val_macroF1=0.9616 (70.0s)
+[INFO] 2026-12-02 05:35:46 - [ftt seed=9] epoch  4 loss=0.0074 val_macroF1=0.9763 (70.0s)
+[INFO] 2026-12-02 05:37:06 - [ftt seed=9] epoch  5 loss=0.0061 val_macroF1=0.9334 (70.0s)
+[INFO] 2026-12-02 05:38:25 - [ftt seed=9] epoch  6 loss=0.0064 val_macroF1=0.9649 (70.0s)
+[INFO] 2026-12-02 05:38:25 - [ftt seed=9] early stop at epoch 6 (best epoch 1)
+[INFO] 2026-12-02 05:38:25 - [ftt seed=9] best epoch 1 val macro-F1 0.9843, peak GPU mem 4.00 GB
+[INFO] 2026-12-02 05:38:44 - seed 9: test macro-F1 0.9848 (477 s)
+[INFO] 2026-12-02 05:38:44 - Finished in 499.3 s
+[2026-12-02 05:38:45] python -B -m src_rev2.stage5_fullrun --set stage5.seeds=[9]
+[INFO] 2026-12-02 05:38:47 - Run dir: results_rev2\runs\20261202-053847_stage5_fullrun  seed=2026
+[INFO] 2026-12-02 05:38:47 - seed 9: 1494 source rows, clean predicted as label: 1494
+[INFO] 2026-12-02 05:39:30 - seed 9 constrained_A1_eps1: success 0.620, valid 1.000 [43 s]
+[INFO] 2026-12-02 05:39:30 - Finished in 43.2 s
+[2026-12-02 05:39:31] python -B -m src_rev2.stage7d_attack_2018 --set stage7d.seeds=[9]
+[INFO] 2026-12-02 05:39:33 - Run dir: results_rev2\runs\20261202-053933_stage7d_attack_2018  seed=2026
+[INFO] 2026-12-02 05:39:33 - class families: {'benign': 'benign', 'bot': 'botnet', 'ddos': 'volumetric_dos', 'dos_goldeneye': 'volumetric_dos', 'dos_hulk': 'volumetric_dos', 'dos_slowloris': 'slow_dos', 'ssh_patator': 'brute_force', 'webattack': 'web'}
+[INFO] 2026-12-02 05:39:35 - A1b targets 2018: {'bot': 'webattack', 'ddos': 'dos_hulk', 'dos_goldeneye': 'dos_hulk', 'dos_hulk': 'dos_slowloris', 'dos_slowloris': 'dos_goldeneye', 'ssh_patator': 'webattack', 'webattack': 'bot'}
+[INFO] 2026-12-02 05:39:35 - source rows:
+        class  selection_rows  excluded_neardup_lt_1e-3  invariant_violators_all_candidates  invariant_violators_after_neardup_rule  eligible  used  below_min_rows    flag
+          bot             500                         0                                   0                                       0       500   150           False        
+         ddos             500                         0                                   0                                       0       500   150           False        
+dos_goldeneye             500                         0                                   0                                       0       500   150           False        
+     dos_hulk             500                         0                                   0                                       0       500   150           False        
+dos_slowloris             500                       234                                   0                                       0       266   150           False        
+  ssh_patator             500                         0                                   0                                       0       500   150           False        
+    webattack              85                         0                                   0                                       0        85    85           False n < 100
+[INFO] 2026-12-02 05:39:36 - seed 9: 985 source rows, clean predicted as label: 980
+[INFO] 2026-12-02 05:40:01 - seed 9 constrained_A1_eps1: success 0.524, valid 1.000 [25 s]
+[INFO] 2026-12-02 05:40:01 - Finished in 28.3 s
+[2026-12-02 05:40:01] python -B -m src_rev2.stage6d_final --set stage6d.seeds=[9]
+[INFO] 2026-12-02 05:40:03 - Run dir: results_rev2\runs\20261202-054003_stage6d_final  seed=2026
+[INFO] 2026-12-02 05:40:11 - Measured: A6 step 0.317 s, A7 step 0.434 s (1494 rows), scoring 1.90 ms/row
+[INFO] 2026-12-02 05:40:11 - RUNTIME ESTIMATE: 0.22 h for seeds [9] (limit 5.0 h)
+[INFO] 2026-12-02 05:42:35 - seed 9: negatives scored in 131 s
+[INFO] 2026-12-02 05:43:14 - seed 9 eps 1.0 A1: success 0.620, succ_undet D 0.091 D_plus 0.003 [3 s]
+[INFO] 2026-12-02 05:44:09 - seed 9 eps 1.0 A6_lam1: success 0.645, succ_undet D 0.105 D_plus 0.059 [55 s]
+[INFO] 2026-12-02 05:45:06 - seed 9 eps 1.0 A6_lam100: success 0.378, succ_undet D 0.125 D_plus 0.048 [57 s]
+[INFO] 2026-12-02 05:46:15 - seed 9 eps 1.0 A6norm_w0.5: success 0.645, succ_undet D 0.106 D_plus 0.052 [69 s]
+[INFO] 2026-12-02 05:46:17 - [progress entry, not written]
+
+---
+
+## 2026-12-02 05:46: Stage 6 FINAL: seed 9 finished (6 min this session)
+
+**Defenders (validation only)**
+
+| seed | eps | n_val_pos | val_auroc_D | val_auroc_Dplus | thr_D | thr_Dplus | D_coef_msp | D_coef_margin | D_coef_mahalanobis_benign | D_coef_knn5_benign | Dplus_coef_abs_sum_consistency | Dplus_coef_abs_sum_baselines |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 9 | 1.000 | 622 | 0.980 | 0.994 | 0.612 | -1.579 | -0.014 | 0.333 | 0.286 | 2.151 | 15.649 | 3.505 |
+
+**A7 surrogate fit: R^2 of each consistency feature on the rollout vs grad x input cosine (validation rows)**
+
+| seed | eps | rollout_gxi_spearman | rollout_gxi_jacc10 | rollout_gxi_cos | rollout_ig20_spearman | rollout_ig20_jacc10 | rollout_ig20_cos | attnmean_gxi_spearman | attnmean_gxi_jacc10 | attnmean_gxi_cos | attnmean_ig20_spearman | attnmean_ig20_jacc10 | attnmean_ig20_cos |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 9 | 1.000 | 0.000 | 0.033 | 1.000 | 0.000 | 0.003 | 0.095 | 0.000 | 0.005 | 0.692 | 0.000 | 0.001 | 0.068 |
+
+Spearman correlation of each consistency feature with the surrogate (validation rows):
+
+| seed | eps | rollout_gxi_spearman | rollout_gxi_jacc10 | rollout_gxi_cos | rollout_ig20_spearman | rollout_ig20_jacc10 | rollout_ig20_cos | attnmean_gxi_spearman | attnmean_gxi_jacc10 | attnmean_gxi_cos | attnmean_ig20_spearman | attnmean_ig20_jacc10 | attnmean_ig20_cos |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 9 | 1.000 | 0.012 | 0.154 | 1.000 | -0.008 | 0.032 | 0.288 | 0.017 | 0.068 | 0.820 | -0.016 | 0.005 | 0.241 |
+
+**Attacks: success, success AND undetected, cost vs A1 (0 invalid rows everywhere; the run stops otherwise)**
+
+| eps | attack | seeds | n_rows | evasion_success | cost_vs_A1 | succ_undet_D | succ_undet_Dplus | median_margin_flipped | invalid_rows |
+|---|---|---|---|---|---|---|---|---|---|
+| 1.000 | A1 | 9 | 1494 | 0.620 | 0.000 | 0.091 | 0.003 | 10.260 | 0 |
+| 1.000 | A6norm_w0.5 | 9 | 1494 | 0.645 | -0.025 | 0.106 | 0.052 | 9.542 | 0 |
+| 1.000 | A6_lam1 | 9 | 1494 | 0.645 | -0.025 | 0.105 | 0.059 | 8.862 | 0 |
+| 1.000 | A6_lam100 | 9 | 1494 | 0.378 | 0.242 | 0.125 | 0.048 | 10.553 | 0 |
+
+**Detection on test (negatives = 1,000 benign test rows per seed)**
+
+| eps | attack | detector | n_pos | AUROC [95% CI] | TPR at 5% FPR [95% CI] | test_fpr |
+|---|---|---|---|---|---|---|
+| 1.000 | A1 | D | 926 | 0.977 [0.971, 0.983] | 0.853 [0.829, 0.877] | 0.053 |
+| 1.000 | A1 | D_plus | 926 | 0.993 [0.989, 0.996] | 0.996 [0.991, 0.999] | 0.049 |
+| 1.000 | A6norm_w0.5 | D | 964 | 0.968 [0.961, 0.974] | 0.836 [0.811, 0.858] | 0.053 |
+| 1.000 | A6norm_w0.5 | D_plus | 964 | 0.987 [0.983, 0.991] | 0.920 [0.901, 0.936] | 0.049 |
+| 1.000 | A6_lam1 | D | 963 | 0.970 [0.963, 0.977] | 0.837 [0.813, 0.860] | 0.053 |
+| 1.000 | A6_lam1 | D_plus | 963 | 0.987 [0.983, 0.991] | 0.909 [0.890, 0.927] | 0.049 |
+| 1.000 | A6_lam100 | D | 564 | 0.945 [0.934, 0.955] | 0.668 [0.631, 0.709] | 0.053 |
+| 1.000 | A6_lam100 | D_plus | 
+[INFO] 2026-12-02 05:46:20 - Finished in 376.4 s
+[2026-12-02 05:46:20] python -B -m src_rev2.stage6e_strong --set stage6e.seeds_e=[9]
+[INFO] 2026-12-02 05:46:22 - Run dir: results_rev2\runs\20261202-054622_stage6e_strong  seed=2026
+[INFO] 2026-12-02 05:46:23 - Part 1 union of 7:
+ seeds  n_source_rows  union_flipped  succ_undet_union_D  succ_undet_union_Dplus  Dplus_minus_D  ci_lo  ci_hi
+seed 9           1494           0.75               0.142                   0.078         -0.064 -0.078 -0.049
+pooled           1494           0.75               0.142                   0.078         -0.064 -0.078 -0.050
+[INFO] 2026-12-02 05:46:26 - Stand-in quality (seed 0 val):
+               feature    r2  spearman  n_rows
+  rollout_gxi_spearman 0.967     0.978    2852
+    rollout_gxi_jacc10 0.777     0.879    2852
+       rollout_gxi_cos 1.000     1.000    2852
+ rollout_ig20_spearman 0.940     0.959    2852
+   rollout_ig20_jacc10 0.780     0.877    2852
+      rollout_ig20_cos 0.996     0.998    2852
+ attnmean_gxi_spearman 0.967     0.980    2852
+   attnmean_gxi_jacc10 0.756     0.881    2852
+      attnmean_gxi_cos 1.000     1.000    2852
+attnmean_ig20_spearman 0.960     0.979    2852
+  attnmean_ig20_jacc10 0.805     0.892    2852
+     attnmean_ig20_cos 0.997     0.999    2852
+median R^2 0.963
+[INFO] 2026-12-02 05:46:31 - RUNTIME ESTIMATE: chunk 100 (peak 1.92 GB), 1.01 s per step on 500 rows -> 10.1 min per variant per seed -> 0.57 h total (limit 3.0 h)
+[INFO] 2026-12-02 05:57:17 - seed 9 A8_lam1: success 0.722, succ_undet D 0.092 D_plus 0.128 [646 s]
+[INFO] 2026-12-02 06:08:04 - seed 9 A8_lam100: success 0.537, succ_undet D 0.116 D_plus 0.119 [647 s]
+[INFO] 2026-12-02 06:19:15 - seed 9 A8norm_w0.5: success 0.615, succ_undet D 0.091 D_plus 0.107 [671 s]
+[INFO] 2026-12-02 06:19:20 - [progress entry, not written]
+
+---
+
+## 2026-12-02 06:19: Stage 6e: strong attacker A8, seed 9
+
+eps 1.0; seeds [9]; source rows = Stage 5 rows (150 per attack class); negatives = the saved 1,000 benign test rows per seed; saved Stage 6 FINAL defenders and thresholds (nothing retrained). A1, A6 and A7 rows are the saved Stage 6 FINAL rows; A8 rows are new.
+
+**A8 stand-in quality (seed 0 VALIDATION rows: val benign predicted benign + val A1 rows that flip; stand-ins computed with the same target class as the true features)**
+
+| feature | r2 | spearman | n_rows |
+|---|---|---|---|
+| rollout_gxi_spearman | 0.967 | 0.978 | 2852 |
+| rollout_gxi_jacc10 | 0.777 | 0.879 | 2852 |
+| rollout_gxi_cos | 1.000 | 1.000 | 2852 |
+| rollout_ig20_spearman | 0.940 | 0.959 | 2852 |
+| rollout_ig20_jacc10 | 0.780 | 0.877 | 2852 |
+| rollout_ig20_cos | 0.996 | 0.998 | 2852 |
+| attnmean_gxi_spearman | 0.967 | 0.980 | 2852 |
+| attnmean_gxi_jacc10 | 0.756 | 0.881 | 2852 |
+| attnmean_gxi_cos | 1.000 | 1.000 | 2852 |
+| attnmean_ig20_spearman | 0.960 | 0.979 | 2852 |
+| attnmean_ig20_jacc10 | 0.805 | 0.892 | 2852 |
+| attnmean_ig20_cos | 0.997 | 0.999 | 2852 |
+
+**Attacks: success, success AND undetected, cost vs A1 (0 invalid rows)**
+
+| attack | seeds | n_rows | evasion_success | cost_vs_A1 | succ_undet_D | succ_undet_Dplus | invalid_rows |
+|---|---|---|---|---|---|---|---|
+| A1 | 9 | 1494 | 0.620 | 0.000 | 0.091 | 0.003 | 0 |
+| A6_lam1 | 9 | 1494 | 0.645 | -0.025 | 0.105 | 0.059 | 0 |
+| A6_lam100 | 9 | 1494 | 0.378 | 0.242 | 0.125 | 0.048 | 0 |
+| A6norm_w0.5 | 9 | 1494 | 0.645 | -0.025 | 0.106 | 0.052 | 0 |
+| A8_lam1 | 9 | 1494 | 0.722 | -0.102 | 0.092 | 0.128 | 0 |
+| A8_lam100 | 9 | 1494 | 0.537 | 0.082 | 0.116 | 0.119 | 0 |
+| A8norm_w0.5 | 9 | 1494 | 0.615 | 0.005 | 0.091 | 0.107 | 0 |
+
+**Detection on the attack rows (TPR among flipped rows, threshold from validation)**
+
+| attack | detector | n_pos | AUROC [95% CI] | TPR at 5% FPR [95% CI] | test_fpr |
+|---|---|---|---|---|---|
+| A1 | D | 926 | 0.977 [0.970, 0.983] | 0.853 [0.830, 0.876] | 0.053 |
+| A1 | D_plus | 926 | 0.993 [0.989, 0.996] | 0.996 [0.991, 0.999] | 0.049 |
+| A6_lam1 | D | 963 | 0.970 [0.963, 0.976] | 0.837 [0.813, 0.859] | 0.053 |
+| A6_lam1 | D_plus | 963 | 0.987 [0.982, 0.991] | 0.909 [0.890, 0.927] | 0.049 |
+| A6_lam100 | D | 564 | 0.945 [0.935, 0.956] | 0.668 [0.628, 0.706] | 0.053 |
+| A6_lam100 | D_plus | 564 | 0.980 [0.974, 0.986] | 0.872 [0.846, 0.899] | 0.049 |
+| A6norm_w0.5 | D | 964 | 0.968 [0.960, 0.975] | 0.836 [0.811, 0.859] | 0.053 |
+| A6norm_w0.5 | D_plus | 964 | 0.987 [0.983, 0.991] | 0.920 [0.902, 0.937] | 0.049 |
+| A8_lam1 | D | 1079 | 0.968 [0.961, 0.975] | 0.873 [0.854, 0.892] | 0.053 |
+| A8_lam1 | D_plus | 1079 | 0.972 [0.966, 0.978] | 0.823 [0.800, 0.845] | 0.049 |
+| A8_lam100 | D | 803 | 0.958 [0.951, 0.967] | 0.785 [0.756, 0.811] | 0.053 |
+| A8_lam100 | D_plus | 803 | 0.966 [0.959, 0.973] | 0.778 [0.750, 0.805] | 0.049 |
+| A8norm_w0.5 | D | 919 | 0.970 [0.963, 0.977] | 0.852 [0.828, 0.874] | 0.053 |
+| A8norm_w0.5 | D_plus | 919 | 0.979 [0.973, 0.984] | 0.826 [0.802, 0.851] | 0.049 |
+
+**Paired D_plus minus D (same rows)**
+
+| attack | n_pos | TPR D_plus - D [95% CI] | AUROC D_plus - D [95% CI] |
+|---|---|---|---|
+| A1 | 926 | 0.143 [0.119, 0.166] | 0.016 [0.012, 0.021] |
+| A6_lam1 | 963 | 0.072 [0.053, 0.089] | 0.017 [0.013, 0.022] |
+| A6_lam100 | 564 | 0.204 [0.167, 0.239] | 0.035 [0.026, 0.043] |
+| A6norm_w0.5 | 964 | 0.084 [0.065, 0.105] | 0.019 [0.014, 0.024] |
+| A8_lam1 | 1079 | -0.050 [-0.064, -0.037] | 0.004 [-0.002, 0.009] |
+| A8_lam100 | 803 | -0.006 [-0.031, 0.017] | 0.008 [0.001, 0.015] |
+| A8norm_w0.5 | 919 | -0.026 [-0.038, -0.014] | 0.008 [0.004, 0.014] |
+
+**Oracle union (an attacker with query access to the detector that keeps the best candidate per row)**
+
+| candidates | n_source_rows | union_flipped | succ_undet_union_D | succ_undet_union_Dplus | Dplus - D [95% CI] |
+|---|---|---|---|---|---|
+| union of 7 (A1, A6 x 3, A7 x 3) | 1494 | 0.750 | 0.142 | 0.078 | -0.064 [-0.080, -0.050] |
+
+[INFO] 2026-12-02 06:19:20 - Finished in 1977.5 s
+[2026-12-02 06:19:20] python -B -m src_rev2.stage7e_defense_2018 --set stage7e.seeds=[9]
+[INFO] 2026-12-02 06:19:23 - Run dir: results_rev2\runs\20261202-061923_stage7e_defense_2018  seed=2026
+[INFO] 2026-12-02 06:19:26 - 985 test source rows, 684 val source rows; classes ['benign', 'bot', 'ddos', 'dos_goldeneye', 'dos_hulk', 'dos_slowloris', 'ssh_patator', 'webattack']
+[INFO] 2026-12-02 06:19:26 - A8 STAND-IN QUALITY (validation rows), before the attacks:
+ seed                feature    r2  spearman  n_rows  n_val_benign  n_val_a1_flipped
+    3   rollout_gxi_spearman 0.873     0.921    2501          2000               501
+    3     rollout_gxi_jacc10 0.616     0.828    2501          2000               501
+    3        rollout_gxi_cos 1.000     1.000    2501          2000               501
+    3  rollout_ig20_spearman 0.900     0.942    2501          2000               501
+    3    rollout_ig20_jacc10 0.704     0.819    2501          2000               501
+    3       rollout_ig20_cos 0.964     0.978    2501          2000               501
+    3  attnmean_gxi_spearman 0.847     0.876    2501          2000               501
+    3    attnmean_gxi_jacc10 0.686     0.856    2501          2000               501
+    3       attnmean_gxi_cos 1.000     1.000    2501          2000               501
+    3 attnmean_ig20_spearman 0.893     0.928    2501          2000               501
+    3   attnmean_ig20_jacc10 0.702     0.835    2501          2000               501
+    3      attnmean_ig20_cos 0.974     0.986    2501          2000               501
+median R^2 per seed: {3: 0.883}
+A8 STAND-IN QUALITY (validation rows), before the attacks:
+ seed                feature    r2  spearman  n_rows  n_val_benign  n_val_a1_flipped
+    3   rollout_gxi_spearman 0.873     0.921    2501          2000               501
+    3     rollout_gxi_jacc10 0.616     0.828    2501          2000               501
+    3        rollout_gxi_cos 1.000     1.000    2501          2000               501
+    3  rollout_ig20_spearman 0.900     0.942    2501          2000               501
+    3    rollout_ig20_jacc10 0.704     0.819    2501          2000               501
+    3       rollout_ig20_cos 0.964     0.978    2501          2000               501
+    3  attnmean_gxi_spearman 0.847     0.876    2501          2000               501
+    3    attnmean_gxi_jacc10 0.686     0.856    2501          2000               501
+    3       attnmean_gxi_cos 1.000     1.000    2501          2000               501
+    3 attnmean_ig20_spearman 0.893     0.928    2501          2000               501
+    3   attnmean_ig20_jacc10 0.702     0.835    2501          2000               501
+    3      attnmean_ig20_cos 0.974     0.986    2501          2000               501
+median R^2 per seed: {3: 0.883}
+[INFO] 2026-12-02 06:21:48 - seed 9: negatives scored in 131 s
+[INFO] 2026-12-02 06:23:00 - seed 9 eps 1.0 A6_lam1: success 0.180, succ_undet D 0.066 D_plus 0.049 [42 s, peak 2.93 GB]
+[INFO] 2026-12-02 06:30:21 - seed 9 eps 1.0 A8_lam1: success 0.209, succ_undet D 0.015 D_plus 0.024 [441 s, peak 3.51 GB]
+[INFO] 2026-12-02 06:30:21 - RUNTIME ESTIMATE: negatives 131 s, defenders 30 s, A6_lam1 42 s, A8_lam1 (chunk 100) 441 s per setting on seed 9, eps 1.0; full run about 0.52 h (limit 5.0 h)
+RUNTIME ESTIMATE: negatives 131 s, defenders 30 s, A6_lam1 42 s, A8_lam1 (chunk 100) 441 s per setting on seed 9, eps 1.0; full run about 0.52 h (limit 5.0 h)
+[INFO] 2026-12-02 06:30:23 - seed 9 eps 1.0 A1: success 0.524, succ_undet D 0.000 D_plus 0.005 [2 s, peak 2.93 GB]
+[INFO] 2026-12-02 06:31:04 - seed 9 eps 1.0 A6_lam100: success 0.114, succ_undet D 0.067 D_plus 0.061 [41 s, peak 2.93 GB]
+[INFO] 2026-12-02 06:31:54 - seed 9 eps 1.0 A6norm_w0.5: success 0.484, succ_undet D 0.085 D_plus 0.030 [50 s, peak 2.93 GB]
+[INFO] 2026-12-02 06:39:11 - seed 9 eps 1.0 A8_lam100: success 0.108, succ_undet D 0.013 D_plus 0.026 [438 s, peak 3.51 GB]
+[INFO] 2026-12-02 06:46:44 - seed 9 eps 1.0 A8norm_w0.5: success 0.449, succ_undet D 0.021 D_plus 0.059 [453 s, peak 3.51 GB]
+[INFO] 2026-12-02 06:46:47 - seed 9 finished in 27.3 min
+[INFO] 2026-12-02 06:47:01 - done; total 0.46 h
+[INFO] 2026-12-02 06:47:01 - Finished in 1657.9 s
+[2026-12-02 06:47:01] python -B -m src_rev2.stage9_dplus_ablation gate0 --seeds 9 --max-hours 3
+[2026-12-02 06:53:12] python -B -m src_rev2.stage9_dplus_ablation stageA --seeds 9 --max-hours 3
+[2026-12-02 07:12:46] python -B -m src_rev2.stage9c_a8x attack --seeds 9 --max-hours 5
+finished attack in 8184 s
+[2026-12-02 09:29:13] python -B -m src_rev2.stage9d_a6x attack --seeds 9 --max-hours 3
+finished attack in 316 s
+[run_all 2026-12-02 09:34:32] finished seed9 (attempt 1)
+[run_all 2026-12-02 09:34:32] start draw2 attempt 1: run_rev2.ps1 -Step draw2
+[2026-12-02 09:34:32] python -B -m src_rev2.stage9d_a6x draw2_base --rank-range 150 300 --seeds 0 1 2 --max-hours 3
+finished draw2_base in 971 s
+[2026-12-02 09:50:46] python -B -m src_rev2.stage9d_a6x attack --rank-range 150 300 --seeds 0 1 2 --max-hours 3
+finished attack in 778 s
+[2026-12-02 10:03:47] python -B -m src_rev2.stage9c_a8x attack --rank-range 150 300 --seeds 0 1 2 --max-hours 10
+finished attack in 21917 s
+[run_all 2026-12-02 16:09:07] finished draw2 (attempt 1)
+[run_all 2026-12-02 16:09:07] start bsubset_chunk25 attempt 1: run_rev2.ps1 -Step bsubset -Chunk 25
+[2026-12-02 16:09:07] python -B -m src_rev2.stage9b_dplus_adaptive bpilot --chunk 25 --rows-per-class 50
+STOPPED: bpilot memory limits failed on 2017 at chunk 25: shared max 1.01 GB, reserved 8.10 GB
+stopped: exit code 2 for src_rev2.stage9b_dplus_adaptive bpilot --chunk 25 --rows-per-class 50
+At C:\attn_faithfulness_nids\src_rev2\run_rev2.ps1:28 char:24
++ ... de -ne 0) { throw "stopped: exit code $code for $($argv -join ' ')" } ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (stopped: exit c...ws-per-class 50:String) [], RuntimeException
+    + FullyQualifiedErrorId : stopped: exit code 2 for src_rev2.stage9b_dplus_adaptive bpilot --chunk 25 --rows-per-cl 
+   ass 50
+ 
+[run_all 2026-12-02 16:09:54] FAILED bsubset_chunk25 attempt 1 with exit code 1
+[run_all 2026-12-02 16:09:54] the chunk-25 bpilot failed: no further attempts at chunk 25
+[run_all 2026-12-02 16:09:54] start bsubset_chunk10 attempt 1: run_rev2.ps1 -Step bsubset -Chunk 10
+[2026-12-02 16:09:54] python -B -m src_rev2.stage9b_dplus_adaptive bpilot --chunk 10 --rows-per-class 50
+STOPPED: bpilot memory limits failed on 2017 at chunk 10: shared max 0.45 GB, reserved 7.54 GB
+stopped: exit code 2 for src_rev2.stage9b_dplus_adaptive bpilot --chunk 10 --rows-per-class 50
+At C:\attn_faithfulness_nids\src_rev2\run_rev2.ps1:28 char:24
++ ... de -ne 0) { throw "stopped: exit code $code for $($argv -join ' ')" } ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (stopped: exit c...ws-per-class 50:String) [], RuntimeException
+    + FullyQualifiedErrorId : stopped: exit code 2 for src_rev2.stage9b_dplus_adaptive bpilot --chunk 10 --rows-per-cl 
+   ass 50
+ 
+[run_all 2026-12-02 16:10:55] FAILED bsubset_chunk10 attempt 1 with exit code 1
+[run_all 2026-12-02 16:10:55] start bsubset_chunk10 attempt 2: run_rev2.ps1 -Step bsubset -Chunk 10
+[2026-12-02 16:10:55] python -B -m src_rev2.stage9b_dplus_adaptive bpilot --chunk 10 --rows-per-class 50
+STOPPED: bpilot memory limits failed on 2017 at chunk 10: shared max 0.45 GB, reserved 7.54 GB
+stopped: exit code 2 for src_rev2.stage9b_dplus_adaptive bpilot --chunk 10 --rows-per-class 50
+At C:\attn_faithfulness_nids\src_rev2\run_rev2.ps1:28 char:24
++ ... de -ne 0) { throw "stopped: exit code $code for $($argv -join ' ')" } ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (stopped: exit c...ws-per-class 50:String) [], RuntimeException
+    + FullyQualifiedErrorId : stopped: exit code 2 for src_rev2.stage9b_dplus_adaptive bpilot --chunk 10 --rows-per-cl 
+   ass 50
+ 
+[run_all 2026-12-02 16:11:55] FAILED bsubset_chunk10 attempt 2 with exit code 1
+[run_all 2026-12-02 16:11:55] start bsubset_chunk10 attempt 3: run_rev2.ps1 -Step bsubset -Chunk 10
+[2026-12-02 16:11:55] python -B -m src_rev2.stage9b_dplus_adaptive bpilot --chunk 10 --rows-per-class 50
+STOPPED: bpilot memory limits failed on 2017 at chunk 10: shared max 0.45 GB, reserved 7.54 GB
+stopped: exit code 2 for src_rev2.stage9b_dplus_adaptive bpilot --chunk 10 --rows-per-class 50
+At C:\attn_faithfulness_nids\src_rev2\run_rev2.ps1:28 char:24
++ ... de -ne 0) { throw "stopped: exit code $code for $($argv -join ' ')" } ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (stopped: exit c...ws-per-class 50:String) [], RuntimeException
+    + FullyQualifiedErrorId : stopped: exit code 2 for src_rev2.stage9b_dplus_adaptive bpilot --chunk 10 --rows-per-cl 
+   ass 50
+ 
+[run_all 2026-12-02 16:12:57] FAILED bsubset_chunk10 attempt 3 with exit code 1
+[run_all 2026-12-02 16:12:57] STOPPED: step bsubset_chunk10 failed 3 times | exit code: 1 | last 30 output lines: | [2026-12-02 16:11:55] python -B -m src_rev2.stage9b_dplus_adaptive bpilot --chunk 10 --rows-per-class 50 | STOPPED: bpilot memory limits failed on 2017 at chunk 10: shared max 0.45 GB, reserved 7.54 GB | stopped: exit code 2 for src_rev2.stage9b_dplus_adaptive bpilot --chunk 10 --rows-per-class 50 | At C:\attn_faithfulness_nids\src_rev2\run_rev2.ps1:28 char:24 | + ... de -ne 0) { throw "stopped: exit code $code for $($argv -join ' ')" } ... | +                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ |     + CategoryInfo          : OperationStopped: (stopped: exit c...ws-per-class 50:String) [], RuntimeException |     + FullyQualifiedErrorId : stopped: exit code 2 for src_rev2.stage9b_dplus_adaptive bpilot --chunk 10 --rows-per-cl  |    ass 50 |  
+[run_all 2026-12-02 20:46:57] decisions md5 9cae6f49972a81a7c9acc9bb0ca95ebb (expected 9cae6f49972a81a7c9acc9bb0ca95ebb)
+[run_all 2026-12-02 20:46:57] plan (fixed order):
+[run_all 2026-12-02 20:46:57]   seed3            done      run_rev2.ps1 -Step seed -Seed 3
+[run_all 2026-12-02 20:46:57]   seed4            done      run_rev2.ps1 -Step seed -Seed 4
+[run_all 2026-12-02 20:46:57]   seed5            done      run_rev2.ps1 -Step seed -Seed 5
+[run_all 2026-12-02 20:46:57]   seed6            done      run_rev2.ps1 -Step seed -Seed 6
+[run_all 2026-12-02 20:46:57]   seed7            done      run_rev2.ps1 -Step seed -Seed 7
+[run_all 2026-12-02 20:46:57]   seed8            done      run_rev2.ps1 -Step seed -Seed 8
+[run_all 2026-12-02 20:46:57]   seed9            done      run_rev2.ps1 -Step seed -Seed 9
+[run_all 2026-12-02 20:46:57]   draw2            done      run_rev2.ps1 -Step draw2
+[run_all 2026-12-02 20:46:57]   bsubset_chunk25  todo      run_rev2.ps1 -Step bsubset -Chunk 25
+[run_all 2026-12-02 20:46:57]   fallback: bsubset_chunk10 run_rev2.ps1 -Step bsubset -Chunk 10 (only if the chunk-25 bpilot fails)
+[run_all 2026-12-02 20:46:57] cut-off check: now 2026-12-02 20:46:57, cut-off 2026-12-08 18:00:00, a new step may start: True
+[run_all 2026-12-02 20:46:57] skip seed3 (done)
+[run_all 2026-12-02 20:46:57] skip seed4 (done)
+[run_all 2026-12-02 20:46:57] skip seed5 (done)
+[run_all 2026-12-02 20:46:57] skip seed6 (done)
+[run_all 2026-12-02 20:46:57] skip seed7 (done)
+[run_all 2026-12-02 20:46:57] skip seed8 (done)
+[run_all 2026-12-02 20:46:57] skip seed9 (done)
+[run_all 2026-12-02 20:46:57] skip draw2 (done)
+[run_all 2026-12-02 20:46:57] start bsubset_chunk25 attempt 1: run_rev2.ps1 -Step bsubset -Chunk 25
+[2026-12-02 20:46:58] python -B -m src_rev2.stage9b_dplus_adaptive bpilot --chunk 25 --rows-per-class 50
+finished bpilot in 75 s
+[2026-12-02 20:48:15] python -B -m src_rev2.stage9b_dplus_adaptive attack --chunk 25 --rows-per-class 50 --seeds 0 1 2 --max-hours 8
+finished attack in 17916 s
+[2026-12-03 01:46:55] python -B -m src_rev2.stage9b_dplus_adaptive summary --seeds 0 1 2
+finished summary in 11 s
+[run_all 2026-12-03 01:47:11] finished bsubset_chunk25 (attempt 1)
+[run_all 2026-12-03 01:47:11] all steps finished

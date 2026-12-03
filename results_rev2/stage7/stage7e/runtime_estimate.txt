@@ -1,0 +1,1 @@
+RUNTIME ESTIMATE: negatives 131 s, defenders 30 s, A6_lam1 42 s, A8_lam1 (chunk 100) 441 s per setting on seed 9, eps 1.0; full run about 0.52 h (limit 5.0 h)

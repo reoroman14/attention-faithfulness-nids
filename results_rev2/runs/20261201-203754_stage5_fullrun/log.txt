@@ -1,0 +1,4 @@
+[INFO] 2026-12-01 20:37:54 - Run dir: results_rev2\runs\20261201-203754_stage5_fullrun  seed=2026
+[INFO] 2026-12-01 20:37:54 - seed 7: 1494 source rows, clean predicted as label: 1494
+[INFO] 2026-12-01 20:38:43 - seed 7 constrained_A1_eps1: success 0.595, valid 1.000 [49 s]
+[INFO] 2026-12-01 20:38:43 - Finished in 49.6 s

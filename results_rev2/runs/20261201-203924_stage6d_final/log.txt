@@ -1,0 +1,54 @@
+[INFO] 2026-12-01 20:39:24 - Run dir: results_rev2\runs\20261201-203924_stage6d_final  seed=2026
+[INFO] 2026-12-01 20:39:33 - Measured: A6 step 0.329 s, A7 step 0.456 s (1494 rows), scoring 1.97 ms/row
+[INFO] 2026-12-01 20:39:33 - RUNTIME ESTIMATE: 0.23 h for seeds [7] (limit 5.0 h)
+[INFO] 2026-12-01 20:42:08 - seed 7: negatives scored in 142 s
+[INFO] 2026-12-01 20:42:58 - seed 7 eps 1.0 A1: success 0.595, succ_undet D 0.001 D_plus 0.001 [3 s]
+[INFO] 2026-12-01 20:44:00 - seed 7 eps 1.0 A6_lam1: success 0.556, succ_undet D 0.082 D_plus 0.010 [62 s]
+[INFO] 2026-12-01 20:44:59 - seed 7 eps 1.0 A6_lam100: success 0.331, succ_undet D 0.091 D_plus 0.009 [59 s]
+[INFO] 2026-12-01 20:46:11 - seed 7 eps 1.0 A6norm_w0.5: success 0.598, succ_undet D 0.041 D_plus 0.017 [72 s]
+[INFO] 2026-12-01 20:46:14 - [progress entry, not written]
+
+---
+
+## 2026-12-01 20:46: Stage 6 FINAL: seed 7 finished (7 min this session)
+
+**Defenders (validation only)**
+
+| seed | eps | n_val_pos | val_auroc_D | val_auroc_Dplus | thr_D | thr_Dplus | D_coef_msp | D_coef_margin | D_coef_mahalanobis_benign | D_coef_knn5_benign | Dplus_coef_abs_sum_consistency | Dplus_coef_abs_sum_baselines |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 7 | 1.000 | 659 | 0.991 | 0.997 | -0.922 | -2.293 | -0.148 | 0.820 | 1.529 | 1.943 | 17.072 | 3.711 |
+
+**A7 surrogate fit: R^2 of each consistency feature on the rollout vs grad x input cosine (validation rows)**
+
+| seed | eps | rollout_gxi_spearman | rollout_gxi_jacc10 | rollout_gxi_cos | rollout_ig20_spearman | rollout_ig20_jacc10 | rollout_ig20_cos | attnmean_gxi_spearman | attnmean_gxi_jacc10 | attnmean_gxi_cos | attnmean_ig20_spearman | attnmean_ig20_jacc10 | attnmean_ig20_cos |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 7 | 1.000 | 0.001 | 0.015 | 1.000 | 0.031 | 0.065 | 0.067 | 0.001 | 0.023 | 0.670 | 0.038 | 0.094 | 0.009 |
+
+Spearman correlation of each consistency feature with the surrogate (validation rows):
+
+| seed | eps | rollout_gxi_spearman | rollout_gxi_jacc10 | rollout_gxi_cos | rollout_ig20_spearman | rollout_ig20_jacc10 | rollout_ig20_cos | attnmean_gxi_spearman | attnmean_gxi_jacc10 | attnmean_gxi_cos | attnmean_ig20_spearman | attnmean_ig20_jacc10 | attnmean_ig20_cos |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 7 | 1.000 | 0.037 | -0.133 | 1.000 | -0.107 | -0.284 | 0.192 | 0.071 | -0.182 | 0.763 | -0.115 | -0.326 | 0.053 |
+
+**Attacks: success, success AND undetected, cost vs A1 (0 invalid rows everywhere; the run stops otherwise)**
+
+| eps | attack | seeds | n_rows | evasion_success | cost_vs_A1 | succ_undet_D | succ_undet_Dplus | median_margin_flipped | invalid_rows |
+|---|---|---|---|---|---|---|---|---|---|
+| 1.000 | A1 | 7 | 1494 | 0.595 | 0.000 | 0.001 | 0.001 | 8.974 | 0 |
+| 1.000 | A6norm_w0.5 | 7 | 1494 | 0.598 | -0.003 | 0.041 | 0.017 | 8.952 | 0 |
+| 1.000 | A6_lam1 | 7 | 1494 | 0.556 | 0.039 | 0.082 | 0.010 | 8.796 | 0 |
+| 1.000 | A6_lam100 | 7 | 1494 | 0.331 | 0.264 | 0.091 | 0.009 | 9.052 | 0 |
+
+**Detection on test (negatives = 1,000 benign test rows per seed)**
+
+| eps | attack | detector | n_pos | AUROC [95% CI] | TPR at 5% FPR [95% CI] | test_fpr |
+|---|---|---|---|---|---|---|
+| 1.000 | A1 | D | 889 | 0.990 [0.985, 0.994] | 0.998 [0.994, 1.000] | 0.049 |
+| 1.000 | A1 | D_plus | 889 | 0.998 [0.995, 1.000] | 0.999 [0.997, 1.000] | 0.049 |
+| 1.000 | A6norm_w0.5 | D | 893 | 0.978 [0.971, 0.983] | 0.931 [0.913, 0.946] | 0.049 |
+| 1.000 | A6norm_w0.5 | D_plus | 893 | 0.992 [0.988, 0.995] | 0.972 [0.961, 0.983] | 0.049 |
+| 1.000 | A6_lam1 | D | 830 | 0.973 [0.965, 0.980] | 0.852 [0.828, 0.876] | 0.049 |
+| 1.000 | A6_lam1 | D_plus | 830 | 0.990 [0.986, 0.994] | 0.982 [0.971, 0.990] | 0.049 |
+| 1.000 | A6_lam100 | D | 495 | 0.967 [0.959, 0.975] | 0.725 [0.685, 0.764] | 0.049 |
+| 1.000 | A6_lam100 | D_plus 
+[INFO] 2026-12-01 20:46:17 - Finished in 412.5 s

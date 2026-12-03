@@ -1,0 +1,41 @@
+{
+  "n_boot": 10000,
+  "seconds": {
+    "E": 2.6470654010772705,
+    "A0": 0.1812419891357422,
+    "A": 8.122444868087769,
+    "B": 2.8895630836486816,
+    "C": 9.957313776016235,
+    "D": 3.757546901702881
+  },
+  "total_seconds": 28.092357397079468,
+  "n_input_files": 517,
+  "written": [
+    "E_row_counts.csv",
+    "E_missing_values.csv",
+    "E_thresholds.csv",
+    "E_source_row_sets.csv",
+    "E_draw2_checks.csv",
+    "E_bsubset_checks.csv",
+    "A0_regression_check_seeds0-2.csv",
+    "A_headline.csv",
+    "A_per_seed.csv",
+    "A_variance_components.csv",
+    "A_exclusions_per_seed_class.csv",
+    "B_second_draw.csv",
+    "B_second_draw_per_seed.csv",
+    "B_second_draw_per_class.csv",
+    "B_draw_agreement.csv",
+    "C_bsubset_rates.csv",
+    "C_bsubset_unions.csv",
+    "C_bsubset_differences.csv",
+    "D_fpr5_all_detectors_per_seed.csv",
+    "D_fpr5_all_detectors_summary.csv",
+    "D_thresholds_targets.csv",
+    "D_fpr_targets_per_seed.csv",
+    "D_fpr_targets_summary.csv",
+    "D_delta_at_targets.csv",
+    "D_delta_at_targets_per_seed.csv",
+    "E_input_md5.csv"
+  ]
+}

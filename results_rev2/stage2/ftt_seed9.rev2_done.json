@@ -1,0 +1,10 @@
+{
+  "seed": 9,
+  "best_epoch": 11,
+  "val_macro_f1": 0.9810935356145088,
+  "epochs_run": 16,
+  "n_params": 239723,
+  "peak_gpu_mem_gb": 3.914,
+  "nonfinite_steps": 0,
+  "test_macro_f1": 0.9420982269181454
+}

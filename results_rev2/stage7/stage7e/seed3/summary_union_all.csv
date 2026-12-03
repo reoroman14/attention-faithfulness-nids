@@ -1,0 +1,2 @@
+eps,seeds,candidates,n_source_rows,union_flipped,succ_undet_union_D,succ_undet_union_Dplus,Dplus_minus_D,ci_lo,ci_hi
+1.0,seed 3,A1 + A6 x 3 + A8 x 3 (both detectors face all 7),985,0.8852791878172589,0.03147208121827411,0.05583756345177665,0.024365482233502538,0.014213197969543144,0.03451776649746193

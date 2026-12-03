@@ -1,0 +1,35 @@
+{
+  "preprocess": {
+    "n_log1p": 60,
+    "clip": 10.0,
+    "train": {
+      "n_values": 65302632,
+      "n_clipped": 3335,
+      "n_negative_into_log1p": 0
+    },
+    "val": {
+      "n_values": 21767688,
+      "n_clipped": 602,
+      "n_negative_into_log1p": 0
+    },
+    "test": {
+      "n_values": 21767544,
+      "n_clipped": 1257,
+      "n_negative_into_log1p": 0
+    }
+  },
+  "ftt": [
+    {
+      "seed": 9,
+      "best_epoch": 11,
+      "val_macro_f1": 0.9810935356145088,
+      "epochs_run": 16,
+      "n_params": 239723,
+      "peak_gpu_mem_gb": 3.914,
+      "nonfinite_steps": 0,
+      "test_macro_f1": 0.9420982269181454
+    }
+  ],
+  "elapsed_s": 1072.1,
+  "finished": "2026-12-02T05:30:22"
+}

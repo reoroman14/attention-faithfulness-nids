@@ -1,0 +1,168 @@
+[2026-12-01 02:48:53] start stageA ['2017', '2018'] seeds [3] eps [1.0] cap 3.0 h
+[2026-12-01 02:50:46] 2017 seed 3 neg_val_train: b vectors for 20000 rows in 109 s
+[2026-12-01 02:55:20] 2017 seed 3 neg_val_held: b vectors for 50000 rows in 273 s
+[2026-12-01 02:55:25] 2017 seed 3 neg_test: b vectors for 1000 rows in 6 s
+[2026-12-01 02:55:29] 2017 seed 3 pos_eps1: b vectors for 712 rows in 4 s
+[2026-12-01 02:55:37] 2017 seed 3 att_eps1_A1: b vectors for 1494 rows in 8 s
+[2026-12-01 02:55:37] 2017 seed 3: occlusion and GradientSHAP vectors in 400 s
+[2026-12-01 02:56:47] 2017 seed 3 eps 1.0 A6_lam1: attack 59 s, vectors 11 s
+[2026-12-01 02:58:01] 2017 seed 3 eps 1.0 A6_lam100: attack 63 s, vectors 11 s
+[2026-12-01 02:59:27] 2017 seed 3 eps 1.0 A6norm_w0.5: attack 75 s, vectors 11 s
+[2026-12-01 02:59:49] 2017 seed 3: variants fitted and scored in 22 s
+[2026-12-01 02:59:49] 2017: stage A done [656 s]
+[2026-12-01 03:01:41] 2018 seed 3 neg_val_train: b vectors for 20000 rows in 108 s
+[2026-12-01 03:06:10] 2018 seed 3 neg_val_held: b vectors for 50000 rows in 269 s
+[2026-12-01 03:06:15] 2018 seed 3 neg_test: b vectors for 1000 rows in 6 s
+[2026-12-01 03:06:18] 2018 seed 3 pos_eps1: b vectors for 500 rows in 3 s
+[2026-12-01 03:06:24] 2018 seed 3 att_eps1_A1: b vectors for 985 rows in 5 s
+[2026-12-01 03:06:24] 2018 seed 3: occlusion and GradientSHAP vectors in 391 s
+[2026-12-01 03:07:12] 2018 seed 3 eps 1.0 A6_lam1: attack 41 s, vectors 7 s
+[2026-12-01 03:07:59] 2018 seed 3 eps 1.0 A6_lam100: attack 40 s, vectors 7 s
+[2026-12-01 03:08:58] 2018 seed 3 eps 1.0 A6norm_w0.5: attack 52 s, vectors 7 s
+[2026-12-01 03:09:21] 2018 seed 3: variants fitted and scored in 22 s
+[2026-12-01 03:09:21] 2018: stage A done [571 s]
+[2026-12-01 03:09:21] finished stageA in 1228 s
+[2026-12-01 07:33:43] start stageA ['2017', '2018'] seeds [4] eps [1.0] cap 3.0 h
+[2026-12-01 07:35:34] 2017 seed 4 neg_val_train: b vectors for 20000 rows in 108 s
+[2026-12-01 07:40:03] 2017 seed 4 neg_val_held: b vectors for 50000 rows in 268 s
+[2026-12-01 07:40:08] 2017 seed 4 neg_test: b vectors for 1000 rows in 6 s
+[2026-12-01 07:40:12] 2017 seed 4 pos_eps1: b vectors for 784 rows in 4 s
+[2026-12-01 07:40:21] 2017 seed 4 att_eps1_A1: b vectors for 1494 rows in 8 s
+[2026-12-01 07:40:21] 2017 seed 4: occlusion and GradientSHAP vectors in 394 s
+[2026-12-01 07:41:29] 2017 seed 4 eps 1.0 A6_lam1: attack 57 s, vectors 11 s
+[2026-12-01 07:42:39] 2017 seed 4 eps 1.0 A6_lam100: attack 60 s, vectors 11 s
+[2026-12-01 07:44:02] 2017 seed 4 eps 1.0 A6norm_w0.5: attack 72 s, vectors 11 s
+[2026-12-01 07:44:25] 2017 seed 4: variants fitted and scored in 23 s
+[2026-12-01 07:44:25] 2017: stage A done [641 s]
+[2026-12-01 07:46:16] 2018 seed 4 neg_val_train: b vectors for 20000 rows in 108 s
+[2026-12-01 07:50:45] 2018 seed 4 neg_val_held: b vectors for 50000 rows in 268 s
+[2026-12-01 07:50:50] 2018 seed 4 neg_test: b vectors for 1000 rows in 6 s
+[2026-12-01 07:50:52] 2018 seed 4 pos_eps1: b vectors for 269 rows in 1 s
+[2026-12-01 07:50:57] 2018 seed 4 att_eps1_A1: b vectors for 985 rows in 5 s
+[2026-12-01 07:50:57] 2018 seed 4: occlusion and GradientSHAP vectors in 389 s
+[2026-12-01 07:51:47] 2018 seed 4 eps 1.0 A6_lam1: attack 43 s, vectors 7 s
+[2026-12-01 07:52:39] 2018 seed 4 eps 1.0 A6_lam100: attack 45 s, vectors 7 s
+[2026-12-01 07:53:40] 2018 seed 4 eps 1.0 A6norm_w0.5: attack 54 s, vectors 7 s
+[2026-12-01 07:54:03] 2018 seed 4: variants fitted and scored in 22 s
+[2026-12-01 07:54:03] 2018: stage A done [578 s]
+[2026-12-01 07:54:03] finished stageA in 1219 s
+[2026-12-01 12:24:20] start stageA ['2017', '2018'] seeds [5] eps [1.0] cap 3.0 h
+[2026-12-01 12:26:11] 2017 seed 5 neg_val_train: b vectors for 20000 rows in 107 s
+[2026-12-01 12:30:39] 2017 seed 5 neg_val_held: b vectors for 50000 rows in 268 s
+[2026-12-01 12:30:45] 2017 seed 5 neg_test: b vectors for 1000 rows in 6 s
+[2026-12-01 12:30:48] 2017 seed 5 pos_eps1: b vectors for 706 rows in 4 s
+[2026-12-01 12:30:56] 2017 seed 5 att_eps1_A1: b vectors for 1494 rows in 8 s
+[2026-12-01 12:30:56] 2017 seed 5: occlusion and GradientSHAP vectors in 393 s
+[2026-12-01 12:32:09] 2017 seed 5 eps 1.0 A6_lam1: attack 61 s, vectors 11 s
+[2026-12-01 12:33:19] 2017 seed 5 eps 1.0 A6_lam100: attack 59 s, vectors 11 s
+[2026-12-01 12:34:40] 2017 seed 5 eps 1.0 A6norm_w0.5: attack 70 s, vectors 11 s
+[2026-12-01 12:35:02] 2017 seed 5: variants fitted and scored in 22 s
+[2026-12-01 12:35:02] 2017: stage A done [643 s]
+[2026-12-01 12:36:53] 2018 seed 5 neg_val_train: b vectors for 20000 rows in 107 s
+[2026-12-01 12:41:24] 2018 seed 5 neg_val_held: b vectors for 50000 rows in 271 s
+[2026-12-01 12:41:30] 2018 seed 5 neg_test: b vectors for 1000 rows in 6 s
+[2026-12-01 12:41:32] 2018 seed 5 pos_eps1: b vectors for 248 rows in 1 s
+[2026-12-01 12:41:37] 2018 seed 5 att_eps1_A1: b vectors for 985 rows in 5 s
+[2026-12-01 12:41:37] 2018 seed 5: occlusion and GradientSHAP vectors in 391 s
+[2026-12-01 12:42:30] 2018 seed 5 eps 1.0 A6_lam1: attack 46 s, vectors 7 s
+[2026-12-01 12:43:23] 2018 seed 5 eps 1.0 A6_lam100: attack 45 s, vectors 7 s
+[2026-12-01 12:44:22] 2018 seed 5 eps 1.0 A6norm_w0.5: attack 52 s, vectors 7 s
+[2026-12-01 12:44:43] 2018 seed 5: variants fitted and scored in 21 s
+[2026-12-01 12:44:43] 2018: stage A done [581 s]
+[2026-12-01 12:44:43] finished stageA in 1223 s
+[2026-12-01 17:15:04] start stageA ['2017', '2018'] seeds [6] eps [1.0] cap 3.0 h
+[2026-12-01 17:16:55] 2017 seed 6 neg_val_train: b vectors for 20000 rows in 108 s
+[2026-12-01 17:21:23] 2017 seed 6 neg_val_held: b vectors for 50000 rows in 268 s
+[2026-12-01 17:21:29] 2017 seed 6 neg_test: b vectors for 1000 rows in 6 s
+[2026-12-01 17:21:32] 2017 seed 6 pos_eps1: b vectors for 580 rows in 3 s
+[2026-12-01 17:21:40] 2017 seed 6 att_eps1_A1: b vectors for 1494 rows in 8 s
+[2026-12-01 17:21:40] 2017 seed 6: occlusion and GradientSHAP vectors in 393 s
+[2026-12-01 17:22:47] 2017 seed 6 eps 1.0 A6_lam1: attack 56 s, vectors 11 s
+[2026-12-01 17:23:56] 2017 seed 6 eps 1.0 A6_lam100: attack 57 s, vectors 11 s
+[2026-12-01 17:25:20] 2017 seed 6 eps 1.0 A6norm_w0.5: attack 73 s, vectors 11 s
+[2026-12-01 17:25:42] 2017 seed 6: variants fitted and scored in 22 s
+[2026-12-01 17:25:42] 2017: stage A done [638 s]
+[2026-12-01 17:27:34] 2018 seed 6 neg_val_train: b vectors for 20000 rows in 108 s
+[2026-12-01 17:32:02] 2018 seed 6 neg_val_held: b vectors for 50000 rows in 268 s
+[2026-12-01 17:32:08] 2018 seed 6 neg_test: b vectors for 1000 rows in 6 s
+[2026-12-01 17:32:09] 2018 seed 6 pos_eps1: b vectors for 221 rows in 1 s
+[2026-12-01 17:32:14] 2018 seed 6 att_eps1_A1: b vectors for 985 rows in 5 s
+[2026-12-01 17:32:14] 2018 seed 6: occlusion and GradientSHAP vectors in 389 s
+[2026-12-01 17:33:01] 2018 seed 6 eps 1.0 A6_lam1: attack 39 s, vectors 7 s
+[2026-12-01 17:33:46] 2018 seed 6 eps 1.0 A6_lam100: attack 38 s, vectors 7 s
+[2026-12-01 17:34:47] 2018 seed 6 eps 1.0 A6norm_w0.5: attack 54 s, vectors 7 s
+[2026-12-01 17:35:09] 2018 seed 6: variants fitted and scored in 22 s
+[2026-12-01 17:35:09] 2018: stage A done [567 s]
+[2026-12-01 17:35:09] finished stageA in 1205 s
+[2026-12-01 22:09:35] start stageA ['2017', '2018'] seeds [7] eps [1.0] cap 3.0 h
+[2026-12-01 22:11:32] 2017 seed 7 neg_val_train: b vectors for 20000 rows in 109 s
+[2026-12-01 22:16:16] 2017 seed 7 neg_val_held: b vectors for 50000 rows in 284 s
+[2026-12-01 22:16:22] 2017 seed 7 neg_test: b vectors for 1000 rows in 6 s
+[2026-12-01 22:16:26] 2017 seed 7 pos_eps1: b vectors for 659 rows in 4 s
+[2026-12-01 22:16:35] 2017 seed 7 att_eps1_A1: b vectors for 1494 rows in 9 s
+[2026-12-01 22:16:35] 2017 seed 7: occlusion and GradientSHAP vectors in 413 s
+[2026-12-01 22:17:56] 2017 seed 7 eps 1.0 A6_lam1: attack 70 s, vectors 11 s
+[2026-12-01 22:19:20] 2017 seed 7 eps 1.0 A6_lam100: attack 72 s, vectors 11 s
+[2026-12-01 22:20:59] 2017 seed 7 eps 1.0 A6norm_w0.5: attack 87 s, vectors 12 s
+[2026-12-01 22:21:21] 2017 seed 7: variants fitted and scored in 22 s
+[2026-12-01 22:21:21] 2017: stage A done [706 s]
+[2026-12-01 22:23:16] 2018 seed 7 neg_val_train: b vectors for 20000 rows in 110 s
+[2026-12-01 22:27:49] 2018 seed 7 neg_val_held: b vectors for 50000 rows in 273 s
+[2026-12-01 22:27:55] 2018 seed 7 neg_test: b vectors for 1000 rows in 6 s
+[2026-12-01 22:27:58] 2018 seed 7 pos_eps1: b vectors for 534 rows in 3 s
+[2026-12-01 22:28:04] 2018 seed 7 att_eps1_A1: b vectors for 985 rows in 6 s
+[2026-12-01 22:28:04] 2018 seed 7: occlusion and GradientSHAP vectors in 399 s
+[2026-12-01 22:29:05] 2018 seed 7 eps 1.0 A6_lam1: attack 53 s, vectors 7 s
+[2026-12-01 22:30:12] 2018 seed 7 eps 1.0 A6_lam100: attack 60 s, vectors 7 s
+[2026-12-01 22:31:17] 2018 seed 7 eps 1.0 A6norm_w0.5: attack 58 s, vectors 7 s
+[2026-12-01 22:31:38] 2018 seed 7: variants fitted and scored in 21 s
+[2026-12-01 22:31:38] 2018: stage A done [617 s]
+[2026-12-01 22:31:38] finished stageA in 1323 s
+[2026-12-02 02:31:21] start stageA ['2017', '2018'] seeds [8] eps [1.0] cap 3.0 h
+[2026-12-02 02:33:11] 2017 seed 8 neg_val_train: b vectors for 20000 rows in 107 s
+[2026-12-02 02:37:38] 2017 seed 8 neg_val_held: b vectors for 50000 rows in 267 s
+[2026-12-02 02:37:43] 2017 seed 8 neg_test: b vectors for 1000 rows in 6 s
+[2026-12-02 02:37:47] 2017 seed 8 pos_eps1: b vectors for 647 rows in 3 s
+[2026-12-02 02:37:55] 2017 seed 8 att_eps1_A1: b vectors for 1494 rows in 8 s
+[2026-12-02 02:37:55] 2017 seed 8: occlusion and GradientSHAP vectors in 391 s
+[2026-12-02 02:38:57] 2017 seed 8 eps 1.0 A6_lam1: attack 52 s, vectors 11 s
+[2026-12-02 02:39:59] 2017 seed 8 eps 1.0 A6_lam100: attack 51 s, vectors 11 s
+[2026-12-02 02:41:16] 2017 seed 8 eps 1.0 A6norm_w0.5: attack 66 s, vectors 11 s
+[2026-12-02 02:41:35] 2017 seed 8: variants fitted and scored in 19 s
+[2026-12-02 02:41:35] 2017: stage A done [614 s]
+[2026-12-02 02:43:26] 2018 seed 8 neg_val_train: b vectors for 20000 rows in 107 s
+[2026-12-02 02:47:52] 2018 seed 8 neg_val_held: b vectors for 50000 rows in 267 s
+[2026-12-02 02:47:58] 2018 seed 8 neg_test: b vectors for 1000 rows in 5 s
+[2026-12-02 02:48:00] 2018 seed 8 pos_eps1: b vectors for 462 rows in 2 s
+[2026-12-02 02:48:06] 2018 seed 8 att_eps1_A1: b vectors for 985 rows in 5 s
+[2026-12-02 02:48:06] 2018 seed 8: occlusion and GradientSHAP vectors in 387 s
+[2026-12-02 02:48:51] 2018 seed 8 eps 1.0 A6_lam1: attack 39 s, vectors 7 s
+[2026-12-02 02:49:36] 2018 seed 8 eps 1.0 A6_lam100: attack 38 s, vectors 7 s
+[2026-12-02 02:50:28] 2018 seed 8 eps 1.0 A6norm_w0.5: attack 45 s, vectors 7 s
+[2026-12-02 02:50:46] 2018 seed 8: variants fitted and scored in 18 s
+[2026-12-02 02:50:46] 2018: stage A done [551 s]
+[2026-12-02 02:50:46] finished stageA in 1165 s
+[2026-12-02 06:53:15] start stageA ['2017', '2018'] seeds [9] eps [1.0] cap 3.0 h
+[2026-12-02 06:55:05] 2017 seed 9 neg_val_train: b vectors for 20000 rows in 107 s
+[2026-12-02 06:59:32] 2017 seed 9 neg_val_held: b vectors for 50000 rows in 267 s
+[2026-12-02 06:59:37] 2017 seed 9 neg_test: b vectors for 1000 rows in 5 s
+[2026-12-02 06:59:40] 2017 seed 9 pos_eps1: b vectors for 622 rows in 3 s
+[2026-12-02 06:59:48] 2017 seed 9 att_eps1_A1: b vectors for 1494 rows in 8 s
+[2026-12-02 06:59:48] 2017 seed 9: occlusion and GradientSHAP vectors in 391 s
+[2026-12-02 07:00:53] 2017 seed 9 eps 1.0 A6_lam1: attack 54 s, vectors 11 s
+[2026-12-02 07:01:57] 2017 seed 9 eps 1.0 A6_lam100: attack 53 s, vectors 11 s
+[2026-12-02 07:03:13] 2017 seed 9 eps 1.0 A6norm_w0.5: attack 66 s, vectors 11 s
+[2026-12-02 07:03:32] 2017 seed 9: variants fitted and scored in 19 s
+[2026-12-02 07:03:32] 2017: stage A done [617 s]
+[2026-12-02 07:05:22] 2018 seed 9 neg_val_train: b vectors for 20000 rows in 107 s
+[2026-12-02 07:09:49] 2018 seed 9 neg_val_held: b vectors for 50000 rows in 267 s
+[2026-12-02 07:09:55] 2018 seed 9 neg_test: b vectors for 1000 rows in 6 s
+[2026-12-02 07:09:57] 2018 seed 9 pos_eps1: b vectors for 365 rows in 2 s
+[2026-12-02 07:10:02] 2018 seed 9 att_eps1_A1: b vectors for 985 rows in 5 s
+[2026-12-02 07:10:02] 2018 seed 9: occlusion and GradientSHAP vectors in 387 s
+[2026-12-02 07:10:48] 2018 seed 9 eps 1.0 A6_lam1: attack 38 s, vectors 7 s
+[2026-12-02 07:11:33] 2018 seed 9 eps 1.0 A6_lam100: attack 38 s, vectors 7 s
+[2026-12-02 07:12:27] 2018 seed 9 eps 1.0 A6norm_w0.5: attack 48 s, vectors 7 s
+[2026-12-02 07:12:46] 2018 seed 9: variants fitted and scored in 18 s
+[2026-12-02 07:12:46] 2018: stage A done [554 s]
+[2026-12-02 07:12:46] finished stageA in 1171 s

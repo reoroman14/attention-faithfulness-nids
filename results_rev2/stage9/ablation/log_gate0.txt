@@ -1,0 +1,98 @@
+[2026-12-01 02:41:59] start gate0 ['2017', '2018'] seeds [3] eps [1.0] cap 3.0 h
+[2026-12-01 02:42:56] 2017 seed 3 val_train: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 02:44:35] 2017 seed 3 val_held: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 02:44:37] 2017 seed 3 test: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 02:44:38] 2017 seed 3: negatives and banks in 142 s (bank 20000 rows)
+[2026-12-01 02:45:23] 2017 seed 3 eps 1.0: positives 712 (saved 712), thr D 0.0e+00, D+ 0.0e+00, A1 score_Dplus 0.0e+00 [45 s]
+[2026-12-01 02:45:24] 2017: gate 0 PASS (0 failed checks) [204 s]
+[2026-12-01 02:46:19] 2018 seed 3 val_train: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 02:48:03] 2018 seed 3 val_held: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 02:48:05] 2018 seed 3 test: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 02:48:07] 2018 seed 3: negatives and banks in 147 s (bank 20000 rows)
+[2026-12-01 02:48:50] 2018 seed 3 eps 1.0: positives 500 (saved 500), thr D 0.0e+00, D+ 0.0e+00, A1 score_Dplus 0.0e+00 [43 s]
+[2026-12-01 02:48:50] 2018: gate 0 PASS (0 failed checks) [206 s]
+[2026-12-01 02:48:50] finished gate0 in 411 s
+[2026-12-01 07:27:08] start gate0 ['2017', '2018'] seeds [4] eps [1.0] cap 3.0 h
+[2026-12-01 07:28:03] 2017 seed 4 val_train: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 07:29:42] 2017 seed 4 val_held: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 07:29:44] 2017 seed 4 test: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 07:29:45] 2017 seed 4: negatives and banks in 141 s (bank 20000 rows)
+[2026-12-01 07:30:29] 2017 seed 4 eps 1.0: positives 784 (saved 784), thr D 0.0e+00, D+ 0.0e+00, A1 score_Dplus 0.0e+00 [45 s]
+[2026-12-01 07:30:29] 2017: gate 0 PASS (0 failed checks) [202 s]
+[2026-12-01 07:31:23] 2018 seed 4 val_train: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 07:33:01] 2018 seed 4 val_held: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 07:33:03] 2018 seed 4 test: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 07:33:04] 2018 seed 4: negatives and banks in 140 s (bank 20000 rows)
+[2026-12-01 07:33:40] 2018 seed 4 eps 1.0: positives 269 (saved 269), thr D 0.0e+00, D+ 0.0e+00, A1 score_Dplus 0.0e+00 [36 s]
+[2026-12-01 07:33:40] 2018: gate 0 PASS (0 failed checks) [191 s]
+[2026-12-01 07:33:40] finished gate0 in 392 s
+[2026-12-01 12:17:40] start gate0 ['2017', '2018'] seeds [5] eps [1.0] cap 3.0 h
+[2026-12-01 12:18:36] 2017 seed 5 val_train: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 12:20:15] 2017 seed 5 val_held: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 12:20:17] 2017 seed 5 test: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 12:20:18] 2017 seed 5: negatives and banks in 142 s (bank 20000 rows)
+[2026-12-01 12:21:02] 2017 seed 5 eps 1.0: positives 706 (saved 706), thr D 0.0e+00, D+ 0.0e+00, A1 score_Dplus 0.0e+00 [44 s]
+[2026-12-01 12:21:02] 2017: gate 0 PASS (0 failed checks) [203 s]
+[2026-12-01 12:21:56] 2018 seed 5 val_train: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 12:23:36] 2018 seed 5 val_held: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 12:23:38] 2018 seed 5 test: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 12:23:39] 2018 seed 5: negatives and banks in 142 s (bank 20000 rows)
+[2026-12-01 12:24:16] 2018 seed 5 eps 1.0: positives 248 (saved 248), thr D 0.0e+00, D+ 0.0e+00, A1 score_Dplus 0.0e+00 [37 s]
+[2026-12-01 12:24:16] 2018: gate 0 PASS (0 failed checks) [194 s]
+[2026-12-01 12:24:16] finished gate0 in 397 s
+[2026-12-01 17:08:26] start gate0 ['2017', '2018'] seeds [6] eps [1.0] cap 3.0 h
+[2026-12-01 17:09:22] 2017 seed 6 val_train: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 17:11:01] 2017 seed 6 val_held: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 17:11:03] 2017 seed 6 test: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 17:11:04] 2017 seed 6: negatives and banks in 141 s (bank 20000 rows)
+[2026-12-01 17:11:47] 2017 seed 6 eps 1.0: positives 580 (saved 580), thr D 0.0e+00, D+ 0.0e+00, A1 score_Dplus 0.0e+00 [44 s]
+[2026-12-01 17:11:47] 2017: gate 0 PASS (0 failed checks) [201 s]
+[2026-12-01 17:12:41] 2018 seed 6 val_train: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 17:14:20] 2018 seed 6 val_held: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 17:14:23] 2018 seed 6 test: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 17:14:24] 2018 seed 6: negatives and banks in 142 s (bank 20000 rows)
+[2026-12-01 17:15:01] 2018 seed 6 eps 1.0: positives 221 (saved 221), thr D 0.0e+00, D+ 0.0e+00, A1 score_Dplus 0.0e+00 [37 s]
+[2026-12-01 17:15:01] 2018: gate 0 PASS (0 failed checks) [194 s]
+[2026-12-01 17:15:01] finished gate0 in 395 s
+[2026-12-01 22:02:21] start gate0 ['2017', '2018'] seeds [7] eps [1.0] cap 3.0 h
+[2026-12-01 22:03:17] 2017 seed 7 val_train: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 22:05:01] 2017 seed 7 val_held: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 22:05:03] 2017 seed 7 test: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 22:05:04] 2017 seed 7: negatives and banks in 146 s (bank 20000 rows)
+[2026-12-01 22:05:53] 2017 seed 7 eps 1.0: positives 659 (saved 659), thr D 0.0e+00, D+ 0.0e+00, A1 score_Dplus 0.0e+00 [49 s]
+[2026-12-01 22:05:53] 2017: gate 0 PASS (0 failed checks) [213 s]
+[2026-12-01 22:06:51] 2018 seed 7 val_train: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 22:08:48] 2018 seed 7 val_held: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 22:08:50] 2018 seed 7 test: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-01 22:08:51] 2018 seed 7: negatives and banks in 162 s (bank 20000 rows)
+[2026-12-01 22:09:31] 2018 seed 7 eps 1.0: positives 534 (saved 534), thr D 0.0e+00, D+ 0.0e+00, A1 score_Dplus 0.0e+00 [40 s]
+[2026-12-01 22:09:31] 2018: gate 0 PASS (0 failed checks) [218 s]
+[2026-12-01 22:09:31] finished gate0 in 430 s
+[2026-12-02 02:25:09] start gate0 ['2017', '2018'] seeds [8] eps [1.0] cap 3.0 h
+[2026-12-02 02:26:02] 2017 seed 8 val_train: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-02 02:27:36] 2017 seed 8 val_held: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-02 02:27:38] 2017 seed 8 test: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-02 02:27:39] 2017 seed 8: negatives and banks in 135 s (bank 20000 rows)
+[2026-12-02 02:28:18] 2017 seed 8 eps 1.0: positives 647 (saved 647), thr D 0.0e+00, D+ 0.0e+00, A1 score_Dplus 0.0e+00 [39 s]
+[2026-12-02 02:28:18] 2017: gate 0 PASS (0 failed checks) [189 s]
+[2026-12-02 02:29:09] 2018 seed 8 val_train: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-02 02:30:43] 2018 seed 8 val_held: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-02 02:30:45] 2018 seed 8 test: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-02 02:30:46] 2018 seed 8: negatives and banks in 134 s (bank 20000 rows)
+[2026-12-02 02:31:18] 2018 seed 8 eps 1.0: positives 462 (saved 462), thr D 0.0e+00, D+ 0.0e+00, A1 score_Dplus 0.0e+00 [33 s]
+[2026-12-02 02:31:18] 2018: gate 0 PASS (0 failed checks) [181 s]
+[2026-12-02 02:31:18] finished gate0 in 370 s
+[2026-12-02 06:47:03] start gate0 ['2017', '2018'] seeds [9] eps [1.0] cap 3.0 h
+[2026-12-02 06:47:57] 2017 seed 9 val_train: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-02 06:49:30] 2017 seed 9 val_held: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-02 06:49:32] 2017 seed 9 test: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-02 06:49:33] 2017 seed 9: negatives and banks in 134 s (bank 20000 rows)
+[2026-12-02 06:50:12] 2017 seed 9 eps 1.0: positives 622 (saved 622), thr D 0.0e+00, D+ 0.0e+00, A1 score_Dplus 0.0e+00 [39 s]
+[2026-12-02 06:50:12] 2017: gate 0 PASS (0 failed checks) [188 s]
+[2026-12-02 06:51:02] 2018 seed 9 val_train: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-02 06:52:36] 2018 seed 9 val_held: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-02 06:52:38] 2018 seed 9 test: max |diff| all 0.00e+00, cons12 0.00e+00
+[2026-12-02 06:52:39] 2018 seed 9: negatives and banks in 133 s (bank 20000 rows)
+[2026-12-02 06:53:12] 2018 seed 9 eps 1.0: positives 365 (saved 365), thr D 0.0e+00, D+ 0.0e+00, A1 score_Dplus 0.0e+00 [33 s]
+[2026-12-02 06:53:12] 2018: gate 0 PASS (0 failed checks) [180 s]
+[2026-12-02 06:53:12] finished gate0 in 369 s

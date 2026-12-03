@@ -1,0 +1,41 @@
+% Figure legends (Task 46; revision 2, Task 59: "non-adaptive" removed from the Figure 1 legend, plan 51 section 7
+% item 1; Figure 2 legend for the layout across the training seeds). At most 350 words each. Every number is a macro.
+\section*{Figure legends}
+\label{sec:legends}
+
+\noindent\textbf{Figure~\mainFigPipeline.}
+Study design.
+FT-Transformer classifiers (\nSeedsAll{} seeds) and an XGBoost reference were trained on LYCOS-IDS2017 and
+LycoS-Unicas-IDS2018.
+Clean explanations compare three attention variants with IG, GradientSHAP, occlusion and TreeSHAP by agreement and by
+deletion and insertion faithfulness.
+Constrained attacks (A0 random control, A1 evasion, A1b targeted, A2 attention, A3 evasion and attention) change only
+the controls of a flow within their budgets, recompute the derived features and are checked by a separate validity
+checker; their effect on attention and on faithfulness is measured on the attacked rows.
+These analyses use \rvSeedsOld.
+The detectors D (confidence and distance scores) and D$_+$ (D plus \nConsistency{} attention-attribution consistency
+scores) are evaluated on all seeds against A6, which optimises the exact score of D (adaptive to D) but is unaware of
+the added consistency scores; against A6x (A6 with the iterate selection of A8x); and against the attackers of D$_+$,
+A8 (differentiable stand-ins for the consistency scores) and A8x (the exact score of D$_+$, with surrogate gradients
+only for the \nRankScores{} rank-based scores).
+\nControlsAll{} control detectors are evaluated on \rvSeedsOld{} against an attacker of each control that models its
+own scores (control b on a subset of the source rows), all compared under the equal-effort union.
+
+\medskip
+\noindent\textbf{Figure~\mainFigHeadline.}
+D$_+$ minus D in the share of successful and undetected source rows under the equal-effort union at
+$\epsilon = \paramEpsHead$ on the primary row set V1, per dataset, across the \nSeedsAll{} training seeds.
+A positive value means that D$_+$ left more attack rows successful and undetected than D.
+Top row: D$_+$ faces A1 and the three settings of the stand-in attacker A8, D faces A1 and A6.
+Bottom row: D$_+$ faces A1 and the three settings of the exact-objective attacker A8x, D faces A1 and A6; with A6x
+instead of A6 the values are identical in every seed.
+Open marks: the difference of each seed.
+Filled marks: the mean over the seeds; light bar: \paramCILevel{} interval across seeds (two-way crossed bootstrap over
+seeds and source rows, \rvBoot{} replicates); dark bar: interval conditional on the trained seeds (source rows
+resampled with the seeds fixed), which does not show that an effect holds across initialisations.
+The printed values are the mean, the interval across seeds and the number of seeds above and below zero.
+A8x uses surrogate gradients for the \nRankScores{} rank-based consistency scores.
+On LycoS-Unicas-IDS2018, D alone left only \rvHeadVoneEighteenD{} of the source rows successful and undetected, so the
+difference there sits near a floor.
+Source rows per seed: \nSrcVoneSeventeen{} on LYCOS-IDS2017 and \nSrcVoneEighteen{} on LycoS-Unicas-IDS2018, minus the
+rows a seed misclassified (\rvExclRowsSeventeen{} and \rvExclRowsEighteen{} over all seeds).

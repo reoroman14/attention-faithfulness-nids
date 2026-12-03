@@ -1,0 +1,7 @@
+dataset,seed,rows_per_setting,per_class,same_pos_all_settings_and_seeds,rows_base_subset_outcomes_equal_full_rows_base,max_abs_score_diff_vs_full,rows_score_diff_gt_1e-9,n_missing,thr_b_constant,ok
+2017,0,350,"{""bot"": 50, ""ddos"": 50, ""dos_goldeneye"": 50, ""dos_hulk"": 50, ""dos_slowloris"": 50, ""ssh_patator"": 50, ""webattack"": 50}",True,True,3.552713678800501e-15,{},0,True,True
+2017,1,350,"{""bot"": 50, ""ddos"": 50, ""dos_goldeneye"": 50, ""dos_hulk"": 50, ""dos_slowloris"": 50, ""ssh_patator"": 50, ""webattack"": 50}",True,True,7.105427357601002e-15,{},0,True,True
+2017,2,350,"{""bot"": 50, ""ddos"": 50, ""dos_goldeneye"": 50, ""dos_hulk"": 50, ""dos_slowloris"": 50, ""ssh_patator"": 50, ""webattack"": 50}",True,True,5.329070518200751e-15,{},0,True,True
+2018,0,350,"{""bot"": 50, ""ddos"": 50, ""dos_goldeneye"": 50, ""dos_hulk"": 50, ""dos_slowloris"": 50, ""ssh_patator"": 50, ""webattack"": 50}",True,True,0.08194557534307023,"{""b"": 1}",0,True,True
+2018,1,350,"{""bot"": 50, ""ddos"": 50, ""dos_goldeneye"": 50, ""dos_hulk"": 50, ""dos_slowloris"": 50, ""ssh_patator"": 50, ""webattack"": 50}",True,True,7.105427357601002e-15,{},0,True,True
+2018,2,350,"{""bot"": 50, ""ddos"": 50, ""dos_goldeneye"": 50, ""dos_hulk"": 50, ""dos_slowloris"": 50, ""ssh_patator"": 50, ""webattack"": 50}",True,True,1.4210854715202004e-14,{},0,True,True

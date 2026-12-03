@@ -1,0 +1,2 @@
+year,rows,chunk,steps,attack_s,scoring_s,max_reserved_gb,max_allocated_gb,shared_gb_max,est_min_per_run,est_hours_9_runs,pass_shared,pass_reserved
+2017,350,10,5,46.45300841331482,4.43207573890686,7.5390625,3.630277156829834,0.451171875,26.13916709423065,3.9208750641345977,True,False

@@ -1,0 +1,7 @@
+model,split,metric,n_seeds,mean,std,per_seed
+ftt,test,macro_f1,1,0.9191229098693356,,0.9191
+ftt,test,weighted_f1,1,0.996891765111021,,0.9969
+ftt,test,accuracy,1,0.9967320153343896,,0.9967
+ftt,val,macro_f1,1,0.979443517363498,,0.9794
+ftt,val,weighted_f1,1,0.9990889653966885,,0.9991
+ftt,val,accuracy,1,0.9990738566263905,,0.9991

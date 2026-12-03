@@ -1,0 +1,90 @@
+% Discussion (Task 46, Scientific Reports; revision 2, Task 59: conclusions across the training seeds, A6 wording of
+% plan 51 section 7, items 8 and 9, and the limitations the editor asked to state plainly). No subheadings. The
+% limitation detail that does not stay here is in the Supplementary Information.
+\section*{Discussion}
+\label{sec:discussion}
+
+On both datasets, rollout attention agreed weakly to moderately with attribution methods and kept most of its
+top-\paramTopK{} mass under the feature constraints, yet it was less faithful than IG and occlusion by deletion and
+insertion AUC.
+An analyst who reads rollout attention as feature importance on these models would therefore see a stable picture that
+only partly reflects what drives the prediction; when a decision rests on feature importance, IG or occlusion were the
+more faithful choice on both datasets.
+The stiffness of attention is a statement about the constraints and budgets we used, not a security property: among
+the clean top-\paramTopK{} IG features that A2 targets, on average \topImmIGSeventeen{} on 2017 and \topImmIGEighteen{}
+on 2018 were immutable, so the stiffness is partly structural, and the unconstrained reference moved attention
+further.
+The faithfulness loss after an evasion appeared for most explanation methods, including static class-mean rankings that
+do not depend on the input, so any explanation of a row that an attack has flipped is less faithful than on clean
+traffic; a plausible reading is that adversarial rows sit where the model's output depends on the features
+differently, but this mechanism was not tested.
+
+The consistency scores helped against an attacker adaptive to the base detector but unaware of them, but that gain was
+not specific to attention: controls that used other attribution methods instead of attention, or statistics of the
+logits and distances, obtained most or all of it, and the shuffled-attention control a1 still carries the class
+information of the true label.
+Against attackers that optimised the exact score, the scores gave no gain or loss that held across training seeds: on
+2017 the mean favoured the attacker by \rvHeadVoneSeventeenAbs, with the difference above zero in
+\rvHeadVoneSeventeenAbove{} and below in \rvHeadVoneSeventeenBelow{} of the \nSeedsAll{} seeds, and on 2018 it was
+\rvHeadVoneEighteen.
+The small gain that D$_+$ had shown against the stand-in attacker A8 was not established across seeds either, but A8x
+found more undetected rows for D$_+$ than A8 in every 2017 seed: an evaluation with stand-ins alone understated the
+attacker, which is the general point made about adaptive attacks on detectors of adversarial examples
+\cite{tramer2020}, shown here for consistency monitoring.
+The variation between training seeds is itself a finding: the undetected share of D alone ranged from
+\rvHeadDSeventeenMin{} to \rvHeadDSeventeenMax{} over the 2017 seeds, and the seed term carried
+\rvSeedShareSeventeen{} of the variance of the mean difference, so a comparison of detectors on a few training seeds,
+with intervals over source rows only, can show a difference that does not hold across initialisations.
+We did not test why the difference varied so much between seeds or why its sign changed with the operating threshold.
+For a defender, we do not recommend these consistency scores as an addition to a confidence-and-distance detector
+against adaptive attackers: they helped only against an attacker unaware of them, that help was available without
+attention, and against attackers that modelled them exactly they gave no gain that held across seeds at the
+\paramFPR{} operating point.
+For anyone evaluating an explanation-based attack detector, the attacker should optimise the detector's exact score
+wherever a gradient exists and select its iterates by the true score, and the comparison should be repeated over
+training seeds with intervals that include the variation between them.
+
+The difference between the datasets in detector strength was larger than the difference between D and D$_+$, and on
+each dataset a single class dominated the successful and undetected rows.
+Conclusions about learned attack detectors on these benchmarks should therefore be reported per dataset and per class,
+and on 2018 the detector comparisons have little room to differ, because D alone left only \rvHeadVoneEighteenD{} of
+the source rows successful and undetected.
+Near duplicates between the training and test sets were common in both datasets and made the affected rows easier for
+both detectors on 2017; removing them did not change any conclusion here, but evaluations on these benchmarks that keep
+them may report detectors as stronger than they are on new traffic.
+Across the seeds, the 2017 difference under the exact-objective attacker was positive on all three row sets, but its
+crossed bootstrap interval excluded zero only on V0, the set that keeps near duplicates, and no seed t interval
+excluded zero.
+
+Several limitations bound these conclusions.
+With \nSeedsAll{} training seeds the headline difference is not established on either dataset, and the per-seed spread
+suggests that its sign depends on the trained model.
+The explanation analyses, the constrained attacks, the per-class results, the near-duplicate analysis and the adaptive
+controls rest on \rvSeedsOld, with intervals over source rows within seed that do not capture variation between seeds.
+A8x used surrogate gradients, soft ranks with an annealed temperature, for the \nRankScores{} rank-based consistency
+scores; a better search on these terms could only increase the share for D$_+$.
+The equal-effort protocol equalises candidates, steps and settings, not optimiser quality, and whether A6 is as strong
+an attack on D as A8x is on D$_+$ was not measured.
+The attackers of the controls a1, a2 and b used weak stand-ins like A8, so their results may understate how easily
+these controls can be evaded; b was attacked only on a class-balanced subset on \rvSeedsOld.
+The results at false-positive rates of \rvFprLow{} and \rvFprHigh{} are not fully adaptive attacks at those
+thresholds, because the candidates were optimised for the \paramFPR{} threshold.
+The source rows are attack rows that \rvSeedsOld{} classified correctly, which kept only \rvEligSlowSeventeen{} of the
+2017 DoS Slowloris test rows, and the near-duplicate filter and the class mix of the source set shape every share.
+All attacks changed flow features, not packets, and a feature vector that our checker accepts may still not correspond
+to traffic that an attacker can produce; the attackers knew the weights of the model and, where stated, of the
+detector.
+The attackers A8x and A6x were designed after the earlier results were known; their outcome rules, the design of this
+revision and its amendments were recorded before the runs they concern.
+We studied two datasets and one model family, without human evaluation or deployment, and both datasets carry known
+design and labelling issues of benchmark NIDS data \cite{flood2024,lanvin2022}.
+Further limitations on the constraint model, the detectors and the data are in Supplementary
+Note~\suppNoteLimits.
+
+In summary, attention in this flow classifier was stable under protocol-constrained attacks but only a partial
+explanation, and attention-attribution consistency scores did not make a confidence-and-distance detector harder to
+evade, in a way that held across training seeds, for attackers that optimised its exact score.
+Evaluations of explanation-based attack detectors need such attackers and need to report the variation between training
+seeds; on our two datasets the consistency scores did not pass that test.
+The rank-based scores under an exact search, the relative optimiser strength of the attackers, fully adaptive attacks
+at other false-positive rates and the attribution-only control on all source rows remain open.

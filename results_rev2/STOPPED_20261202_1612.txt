@@ -1,0 +1,16 @@
+stopped: 2026-12-02 16:12:57
+step bsubset_chunk10 failed 3 times
+exit code: 1
+last 30 output lines:
+[2026-12-02 16:11:55] python -B -m src_rev2.stage9b_dplus_adaptive bpilot --chunk 10 --rows-per-class 50
+STOPPED: bpilot memory limits failed on 2017 at chunk 10: shared max 0.45 GB, reserved 7.54 GB
+stopped: exit code 2 for src_rev2.stage9b_dplus_adaptive bpilot --chunk 10 --rows-per-class 50
+At C:\attn_faithfulness_nids\src_rev2\run_rev2.ps1:28 char:24
++ ... de -ne 0) { throw "stopped: exit code $code for $($argv -join ' ')" } ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (stopped: exit c...ws-per-class 50:String) [], RuntimeException
+    + FullyQualifiedErrorId : stopped: exit code 2 for src_rev2.stage9b_dplus_adaptive bpilot --chunk 10 --rows-per-cl 
+   ass 50
+ 
+finished steps: seed3, seed4, seed5, seed6, seed7, seed8, seed9, draw2
+unfinished steps: bsubset_chunk25

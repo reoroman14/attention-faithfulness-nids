@@ -1,0 +1,25 @@
+[INFO] 2026-12-01 10:36:59 - Run dir: results_rev2\runs\20261201-103659_stage7b_prepare_train_2018  seed=2026
+[INFO] 2026-12-01 10:37:02 - RUNTIME ESTIMATE (upper bound, 20 epochs per seed): 0.66 h
+[INFO] 2026-12-01 10:37:03 - [ftt seed=5] params=239,432 steps/epoch=1070 amp=True
+[INFO] 2026-12-01 10:38:23 - [ftt seed=5] epoch  1 loss=0.2103 val_macroF1=0.9660 (70.4s) *
+[INFO] 2026-12-01 10:39:43 - [ftt seed=5] epoch  2 loss=0.0104 val_macroF1=0.9446 (70.1s)
+[INFO] 2026-12-01 10:41:02 - [ftt seed=5] epoch  3 loss=0.0081 val_macroF1=0.9574 (70.1s)
+[INFO] 2026-12-01 10:42:22 - [ftt seed=5] epoch  4 loss=0.0071 val_macroF1=0.9697 (70.1s) *
+[INFO] 2026-12-01 10:43:41 - [ftt seed=5] epoch  5 loss=0.0066 val_macroF1=0.9843 (70.0s) *
+[INFO] 2026-12-01 10:45:01 - [ftt seed=5] epoch  6 loss=0.0061 val_macroF1=0.9844 (70.1s) *
+[INFO] 2026-12-01 10:46:20 - [ftt seed=5] epoch  7 loss=0.0056 val_macroF1=0.9843 (70.1s)
+[INFO] 2026-12-01 10:47:40 - [ftt seed=5] epoch  8 loss=0.0060 val_macroF1=0.9826 (70.1s)
+[INFO] 2026-12-01 10:48:59 - [ftt seed=5] epoch  9 loss=0.0056 val_macroF1=0.9727 (70.1s)
+[INFO] 2026-12-01 10:50:20 - [ftt seed=5] epoch 10 loss=0.0053 val_macroF1=0.9851 (71.0s) *
+[INFO] 2026-12-01 10:51:41 - [ftt seed=5] epoch 11 loss=0.0049 val_macroF1=0.9871 (71.6s) *
+[INFO] 2026-12-01 10:53:01 - [ftt seed=5] epoch 12 loss=0.0051 val_macroF1=0.9870 (70.2s)
+[INFO] 2026-12-01 10:54:21 - [ftt seed=5] epoch 13 loss=0.0049 val_macroF1=0.9877 (71.0s) *
+[INFO] 2026-12-01 10:55:42 - [ftt seed=5] epoch 14 loss=0.0050 val_macroF1=0.9870 (70.7s)
+[INFO] 2026-12-01 10:57:02 - [ftt seed=5] epoch 15 loss=0.0049 val_macroF1=0.9864 (70.9s)
+[INFO] 2026-12-01 10:58:23 - [ftt seed=5] epoch 16 loss=0.0048 val_macroF1=0.9871 (71.7s)
+[INFO] 2026-12-01 10:59:43 - [ftt seed=5] epoch 17 loss=0.0048 val_macroF1=0.9877 (70.4s)
+[INFO] 2026-12-01 11:01:04 - [ftt seed=5] epoch 18 loss=0.0048 val_macroF1=0.9877 (70.9s)
+[INFO] 2026-12-01 11:01:04 - [ftt seed=5] early stop at epoch 18 (best epoch 13)
+[INFO] 2026-12-01 11:01:04 - [ftt seed=5] best epoch 13 val macro-F1 0.9877, peak GPU mem 4.00 GB
+[INFO] 2026-12-01 11:01:23 - seed 5: test macro-F1 0.9873 (1441 s)
+[INFO] 2026-12-01 11:01:23 - Finished in 1463.8 s
